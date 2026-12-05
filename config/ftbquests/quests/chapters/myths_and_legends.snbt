@@ -565,6 +565,7 @@
 		}
 		{
 			id: "64F10DA8BDEC2D0E"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"

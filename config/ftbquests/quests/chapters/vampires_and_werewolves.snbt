@@ -3570,6 +3570,7 @@
 		}
 		{
 			id: "6E8732EE0DA793D9"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"

@@ -88,4 +88,11 @@
 	quest.7C007B4220170217.quest_desc: ["This &cTome&r will make your Projectiles and Balls a &cRed Color&r."]
 	quest.7C007B4220170217.quest_subtitle: "Rubrum"
 	quest.7C007B4220170217.title: "&cRed"
+	quest.E71BD8F7D098D046.quest_desc: [
+		"This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. "
+		""
+		"As all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. "
+		""
+		"This quest is intentionally hidden, if you're seeing this, you're in editing mode."
+	]
 }

@@ -875,6 +875,7 @@
 		}
 		{
 			id: "378698BCA1B42EC8"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"

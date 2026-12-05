@@ -38,8 +38,8 @@
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_gorgon.png width:150 height:100 align:center}"
 	]
 	quest.121DE9824813D558.title: "&2Gorgon Temple"
-	quest.131164DA08BB87B3.quest_desc: ["Hippogryths can be Tamed! \\n\\nJust from a distance with Rabbit Feet. Toss some Rabbit Feet near them and they will Eat it. \\n\\nThey are like most Tame by Food Mobs, who knows how many they need! They might only want 1 Rabbit Foot while another might need an entire Stack of Rabbits Feet! \\n\\nOnce they lay down, that is how you know they are Tamed. Then, you can Shift Right Click it to open its Inventory. Now we can give it Saddles to Ride it, Chests to Store Items, and even Armor! \\n\\nWhen Flying you can use Space Bar to Fly up, this needs time to accelerate. WASD to move forward, back, left, or right. And (X) to go down. \\n\\nWe can even use (G) to Attack Mobs like with a &eDeath Worm&r!"]
-	quest.131164DA08BB87B3.title: "Rule the &bSkys&r with the Hippogryth"
+	quest.131164DA08BB87B3.quest_desc: ["Hippogryphs can be Tamed! \\n\\nJust from a distance with Rabbit Feet. Toss some Rabbit Feet near them and they will Eat it. \\n\\nThey are like most Tame by Food Mobs, who knows how many they need! They might only want 1 Rabbit Foot while another might need an entire Stack of Rabbits Feet! \\n\\nOnce they lay down, that is how you know they are Tamed. Then, you can Shift Right Click it to open its Inventory. Now we can give it Saddles to Ride it, Chests to Store Items, and even Armor! \\n\\nWhen Flying you can use Space Bar to Fly up, this needs time to accelerate. WASD to move forward, back, left, or right. And (X) to go down. \\n\\nWe can even use (G) to Attack Mobs like with a &eDeath Worm&r!"]
+	quest.131164DA08BB87B3.title: "Rule the &bSkys&r with the Hippogryph"
 	quest.136C40D8350651DC.quest_desc: [
 		"&cSiren Islands&r show up within &9Oceans&r and on Beaches. \\n\\nThey are pretty much just little Islands made of &7Stone Blocks&r, the only real unique part of them is the &cSirens&r! \\n\\nYou might want to wear Earplugs first... their Songs are pretty catchy!"
 		"{image:atm:textures/questpics/iceandfire/iaf_struct_siren.png width:200 height:100 align:center}"
@@ -121,7 +121,7 @@
 	quest.33321AEEBBED1DFD.quest_desc: ["Welcome to &b&lIce &fand &cFire&r! \\n\\nThis Mod adds countless Monsters and Mobs, all either related to some form of Mythology or some are entirely unique to the Mod! \\n\\nYou'll find these Monsters all over your World, but be careful, not all of them are friendly! \\n\\n&7Manuscripts&r will be your starting point to &b&lIce &fand &cFire&r, they spawn in every Structure from this Mod and even some others! \\n\\nDefinitely collect them so you can Craft the..."]
 	quest.33321AEEBBED1DFD.title: "&b&lIce &fand &cFire&r"
 	quest.37DB7871590921CF.quest_desc: ["&bHippocampus&r can be Tamed! By Feeding it Kelp. \\n\\nOnce Tamed, we can Right Click them with a Saddle, to be able to Ride them like a Horse. \\n\\nThey can Crawl slowly on land or Swim quickly &9Underwater&r. When &9Underwater&r on their Back, you'll get &9Water Breathing&r! \\n\\nThey can even Jump! Just not too high..."]
-	quest.37DB7871590921CF.title: "&mMantee&r &bHippocampus&r Taming"
+	quest.37DB7871590921CF.title: "&mManatee&r &bHippocampus&r Taming"
 	quest.3804364077F4BAD4.quest_desc: ["Very rarely &dPixies&r might lose their &dWings&r on Death. They won't need them anymore, they're Dead... but you should still feel bad for Killing them! \\n\\nOr instead of grieving the loss of innocent life you can Craft a Weapon with their remains! \\n\\nMan, you are such a monster. \\n\\nThe &dPixie Wand&r will use up &dPixie Dust&r to Shoot a &dPixe Beam&r! These will Damage and give Levitation and Glowing to whatever they Hit."]
 	quest.3804364077F4BAD4.title: "&dPixie Wand"
 	quest.38CAB3EF0D89B8F4.quest_desc: [
@@ -243,7 +243,7 @@
 	]
 	quest.661114AFCBBD5F28.title: "&aGraveyard"
 	quest.666FFDFDB7C869F5.quest_desc: [
-		"&8Stymphalian Birds&r are apparently angry Birds made of &8Metal&r. Atleast that is my presumptions from being near and Attacked by them. \\n\\nThey are Brown Birds with &8Grey beaks &fand &8talons&r. They also move in groups and are all Hostile. \\n\\n&8Stymphalian Birds&r have 12 &4Hearts &fand 4 &7Armor Points&r. \\n\\nThey have 2 Attacks: 1. is a very basic Attack of just spamming their &8Feathers&r at you. They don't do much Damage but have horrible Knockback and are fast! 2. is just a simple Bite which will do more Damage than &8Feathers&r. \\n\\nThey can also fly at you or retreat very quickly! \\n\\nOne &8Bird&r by itself isn't much of a problem, but they don't usually come by themselves! It is best to take them on one at a time and quickly get close to them."
+		"&8Stymphalian Birds&r are apparently angry Birds made of &8Metal&r. At least, that is my presumption from being near and attacked by them. \\n\\nThey are Brown Birds with &8Grey beaks &fand &8talons&r. They also move in groups and are all Hostile. \\n\\n&8Stymphalian Birds&r have 12 &4Hearts &fand 4 &7Armor Points&r. \\n\\nThey have 2 Attacks: 1. is a very basic Attack of just spamming their &8Feathers&r at you. They don't do much Damage but have horrible Knockback and are fast! 2. is just a simple Bite which will do more Damage than &8Feathers&r. \\n\\nThey can also fly at you or retreat very quickly! \\n\\nOne &8Bird&r by itself isn't much of a problem, but they don't usually come by themselves! It is best to take them on one at a time and quickly get close to them."
 		"{image:atm:textures/questpics/iceandfire/iaf_bird.png width:200 height:100 align:center}"
 	]
 	quest.666FFDFDB7C869F5.title: "&8Stymphalian Birds"

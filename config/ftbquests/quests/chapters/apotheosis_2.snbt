@@ -248,6 +248,7 @@
 		}
 		{
 			id: "2FE4B7B70D90A455"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"
@@ -345,6 +346,7 @@
 			id: "6D68D9941049E806"
 			rewards: [{
 				id: "2B334A14FC74C8DD"
+				table_id: 200232888538235059L
 				type: "random"
 			}]
 			tasks: [{

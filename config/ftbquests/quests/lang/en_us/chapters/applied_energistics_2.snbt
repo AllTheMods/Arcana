@@ -18,7 +18,7 @@
 	quest.16299B9AE87257DC.quest_subtitle: "This is what you're here for"
 	quest.16299B9AE87257DC.title: "Wireless Terminals"
 	quest.1710B3D05215A71E.quest_desc: [
-		"&bP2P&f (peer-to-peer) is a powerful system within AE2, allowing for the transfer of items, fluids and even more without the need for any intermediary ME storage. "
+		"&bP2P&f (point-to-point) is a powerful system within AE2, allowing for the transfer of items, fluids and even more without the need for any intermediary ME storage. "
 		""
 		"Right-clicking on a P2P tunnel with certain items will &eattune&f the tunnel into one capable of transferring something else, such as items through pipes, energy through cables, redstone signals and (by default) even ME connections themselves. "
 		""
@@ -63,7 +63,7 @@
 	quest.2F16B6A173525277.quest_desc: [
 		"The last piece of the puzzle for any large ME network is the &bME Controller&f. "
 		""
-		"A controller supplies an ME Network with a far larger number of channels than the standard 8 channels for ad-hoc networks, providing 32 channels out of each face of the block for a total of 216 channels. "
+		"A controller supplies an ME Network with a far larger number of channels than the standard 8 channels for ad-hoc networks, providing 32 channels out of each face of the block for a total of 192 channels. "
 		""
 		"That's only for a single-block controller, however, since the ME Controller is in fact a multi-block structure. The controller can be up to 7x7x7 blocks in size and can come in any freeform arrangement within that maximum size. Each individual block can then provide its own separate set of channels, so long as no single controller block is surrounded by 4 other blocks along the same plane. "
 		""
@@ -75,7 +75,7 @@
 	quest.2FB231069D2E4E77.title: "Creating your first Storage Cell"
 	quest.3195A7AA874163CD.quest_desc: ["The &bEqual Distribution Card&f is an upgrade for storage cells that pre-allocates a certain amount of items that can be taken up by any individual type.\n\nThis behaviour is comparable to something like a Functional Storage drawer, wherein each compartment holds a set number of stacks as opposed to allowing items from one compartment to leak into the others and crowd other kinds of items out."]
 	quest.3195A7AA874163CD.quest_subtitle: "ME Storage &mCells&r Drawers"
-	quest.33ADE41526C39AFD.quest_desc: ["This behaviour is comparable to something like a Functional Storage drawer, wherein each compartment holds a set number of stacks as opposed to allowing items from one compartment to leak into the others and crowd other kinds of items out."]
+	quest.33ADE41526C39AFD.quest_desc: ["This card is pretty much the Void Upgrade from any Sophisticated Mod. \\n\\nWhenever a Card this is assigned to is Full, all Items that come into it will be Voided. \\n\\nThis is very helpful for when you don't want autofarms filling up your Storage past capacity."]
 	quest.361CCBD353D6FF34.quest_desc: [
 		"With the 1k Storage Component, you can now craft yourself a 1k ME Item Storage Cell to start your digital item storage system. You'll most likely want the majority of your storage to be for items, so you'll probably want to make a few &bME Item Storage Cells&f. "
 		""

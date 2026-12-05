@@ -1262,5 +1262,18 @@
 			x: 4.0d
 			y: 8.5d
 		}
+		{
+			id: "E71BD8F7D098D046"
+			tags: ["arr"]
+			invisible: true
+			optional: true
+			shape: "circle"
+			tasks: [{
+				id: "C92E9A5D2C46508F"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
 	]
 }

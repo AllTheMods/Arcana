@@ -4613,6 +4613,7 @@
 		}
 		{
 			id: "23C36E4B5DCEBFDD"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"

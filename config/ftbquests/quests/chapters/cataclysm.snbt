@@ -2705,6 +2705,7 @@
 		}
 		{
 			id: "00307A898A639191"
+			tags: ["arr"]
 			invisible: true
 			optional: true
 			shape: "circle"
@@ -3085,6 +3086,7 @@
 				{
 					exclude_from_claim_all: true
 					id: "7DFC39278AB7E425"
+					table_id: 5564196992594175882L
 					type: "random"
 				}
 				{
