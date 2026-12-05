@@ -114,6 +114,61 @@ ServerEvents.tags(`item`, ATM => {
         ATM.remove(pumpkinItemTags[p], /chromacarvings/)
     }
 
+    ATM.add(`allthemods:planks_with_bookshelf`, [
+        /^productivetrees:.*_planks$/,
+        `#allthemodium:ancient_planks`,
+        `#allthemodium:demonic_planks`,
+        `#allthemodium:soul_planks`
+    ])
+
+    ATM.add(`c:nuggets/steel`, `hazennstuff:steel_nugget`)
+    ATM.add(`c:nuggets/nether_star`, [`silentgear:nether_star_fragment`, `hazennstuff:nether_star_fragment`])
+    ATM.add(`c:storage_blocks/sapphire`, `iceandfire:sapphire_block`)
+    ATM.add(`c:nuggets/coal`, [`utilitarian:tiny_coal`, `malum:coal_fragment`])
+    ATM.add(`c:nuggets/charcoal`, [`utilitarian:tiny_charcoal`, `malum:charcoal_fragment`])
+
+    ATM.add(`allthemods:planks_with_chest`, [
+        `#hexerei:mahogany_planks`,
+        `#hexerei:willow_planks`,
+        `#hexerei:witch_hazel_planks`
+    ])
+
+    ATM.remove(`hazentouvelib:armors/pure/pure_chestplate`, `hazennstuff:flesh_mass_leggings`)
+
+    ATM.add(`allthemods:planks_with_drawers`, [
+        `minecraft:acacia_planks`,
+        `minecraft:bamboo_planks`,
+        `minecraft:birch_planks`,
+        `minecraft:cherry_planks`,
+        `minecraft:crimson_planks`,
+        `minecraft:dark_oak_planks`,
+        `minecraft:jungle_planks`,
+        `minecraft:mangrove_planks`,
+        `minecraft:spruce_planks`,
+        `minecraft:warped_planks`,
+        `twilightforest:canopy_planks`,
+        `twilightforest:dark_planks`,
+        `twilightforest:mangrove_planks`,
+        `twilightforest:mining_planks`,
+        `twilightforest:sorting_planks`,
+        `twilightforest:time_planks`,
+        `twilightforest:transformation_planks`,
+        `twilightforest:twilight_oak_planks`
+    ])
+
+    ATM.add(`allthemods:slabs_with_drawers`, [
+        `minecraft:acacia_slab`,
+        `minecraft:bamboo_slab`,
+        `minecraft:birch_slab`,
+        `minecraft:cherry_slab`,
+        `minecraft:crimson_slab`,
+        `minecraft:dark_oak_slab`,
+        `minecraft:jungle_slab`,
+        `minecraft:mangrove_slab`,
+        `minecraft:spruce_slab`,
+        `minecraft:warped_slab`
+    ])
+
     let yieldJson = JsonIO.read("kubejs/server_scripts/enchantableblocks/yield_blacklist.json")
     if (yieldJson) {
         yieldJson.index.forEach(item => {

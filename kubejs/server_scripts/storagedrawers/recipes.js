@@ -11,7 +11,9 @@ ServerEvents.recipes(ATM => {
         drawer.json.add('pattern',pattern)
         let regex = key["/"].item.match(/minecraft:oak_(plank|slab)/)
         if (regex) {
-            key["/"] = {tag:`minecraft:${regex[1] == "plank" ? "planks" : "wooden_slabs"}`}
+            key["/"] = JSON.parse(Ingredient.of(regex[1] == "plank" ? "#minecraft:planks" : "#minecraft:wooden_slabs")
+                .except(regex[1] == "plank" ? "#allthemods:planks_with_drawers" : "#allthemods:slabs_with_drawers")
+                .toJson().toString())
             drawer.json.add('key',key)
         }
     })
