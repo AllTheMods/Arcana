@@ -5,6 +5,9 @@
 */
 RecipeViewerEvents.removeEntriesCompletely(`item`, ATM => {
     ATM.remove('ars_elemental:glyph_nullify_defense');
+
+    ATM.remove('sauce:grand_experience_gem');
+    ATM.remove('sauce:supreme_experience_gem');
 })
 
 /*
