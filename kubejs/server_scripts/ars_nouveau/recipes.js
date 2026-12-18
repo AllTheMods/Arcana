@@ -4,6 +4,9 @@
 *    As all AllTheMods packs are licensed under All Rights Reserved, this file is not allowed to be used in any public packs not released by the AllTheMods Team, without explicit permission.
 */
 ServerEvents.recipes(ATM => {
+    ATM.remove({ id: 'sauce:grand_experience_gem' });
+    ATM.remove({ id: 'sauce:supreme_experience_gem' });
+
     $ArsNouveau$EnchantingApparatus(
         ATM,
         'allthemodium:unobtainium_allthemodium_alloy_ingot',
