@@ -797,11 +797,9 @@
 			tasks: [
 				{
 					id: "2B3243CDFF3A412E"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "vampirism:hunter_table"
-					type: "observation"
+					interaction_type: "block"
+					to_interact: "vampirism:hunter_table"
+					type: "interaction"
 				}
 				{
 					id: "0B5EAD7C496147D0"
@@ -1543,11 +1541,9 @@
 			tasks: [
 				{
 					id: "74BC65B67B9C30CF"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "vampirism:hunter_table"
-					type: "observation"
+					interaction_type: "block"
+					to_interact: "vampirism:hunter_table"
+					type: "interaction"
 				}
 				{
 					id: "0C0D1012E12FEFAF"
@@ -1739,11 +1735,9 @@
 			tasks: [
 				{
 					id: "67149325367C1F5D"
-					observation_type: "block"
-					observe_type: 0
-					timer: 0L
-					to_observe: "vampirism:hunter_table"
-					type: "observation"
+					interaction_type: "block"
+					to_interact: "vampirism:hunter_table"
+					type: "interaction"
 				}
 				{
 					id: "69A6010A00B63B3D"
@@ -2507,11 +2501,9 @@
 			size: 2.0d
 			tasks: [{
 				id: "6CE4633F6A5A78A0"
-				observation_type: "block"
-				observe_type: 0
-				timer: 0L
-				to_observe: "vampirism:altar_infusion"
-				type: "observation"
+				interaction_type: "block"
+				to_interact: "vampirism:altar_infusion"
+				type: "interaction"
 			}]
 			x: 16.5d
 			y: 2.5d
