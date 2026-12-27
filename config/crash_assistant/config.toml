@@ -16,7 +16,7 @@
 	#   - mclo.gs: copies the original mclo.gs link.
 	#   - gnomebot.dev: wraps the mclo.gs link through gnomebot.dev.
 	#   - kostromdan.dev (recommended): wraps the mclo.gs link through paste.kostromdan.dev and copies the short p.kdan.dev link.
-	wrap_link = "gnomebot.dev"
+	wrap_link = "kostromdan.dev"
 	#If enabled, Crash Assistant sends metadata about uploaded logs to api.kostromdan.dev after upload.
 	#This does not upload log contents to our server: logs are still uploaded to mclo.gs.
 	#This metadata is needed so paste.kostromdan.dev can switch between logs uploaded from the same crash in the browser,
