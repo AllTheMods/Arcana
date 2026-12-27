@@ -4,6 +4,9 @@
 */
 ServerEvents.recipes(ATM => {
     ATM.stonecutting('ars_nouveau:sourcestone', 'ars_nouveau:smooth_sourcestone').id('ars_nouveau:smooth_sourcestone_to_sourcestone')
+
+    ATM.remove({ id: 'sauce:grand_experience_gem' })
+    ATM.remove({ id: 'sauce:supreme_experience_gem' })
 })
 
 /*
