@@ -1,0 +1,2072 @@
+{
+	autofocus_id: "7D0F5B7A52A97BC3"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "astral_sorcery"
+	group: "0C9C9B01123A3A54"
+	icon: {
+		id: "astralsorcery:tome"
+	}
+	id: "1931DE0D8015F7FF"
+	images: [
+		{
+			height: 7.0d
+			id: "22A243CF58D4C71E"
+			image: "astralsorcery:textures/screen/tome/cluster_shimmer.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "537F6D28BDC438A5"
+			image: "astralsorcery:textures/screen/tome/cluster_illumination.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "4F798A888CB6E2A9"
+			image: "astralsorcery:textures/screen/tome/cluster_resonance.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "12F9BAF7E11C270D"
+			image: "astralsorcery:textures/screen/tome/cluster_luminance.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 35.5d
+			y: 0.0d
+		}
+		{
+			height: 7.0d
+			id: "7981C8B16FC2158A"
+			image: "astralsorcery:textures/screen/tome/cluster_radiance.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 43.0d
+			y: 0.0d
+		}
+	]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "astralsorcery:tome"
+			}
+			id: "7D0F5B7A52A97BC3"
+			rewards: [
+				{
+					id: "52190CD6B2190562"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5102041CE4280769"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "502B3C62BEA15938"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D0F5B7A52A97BC3"]
+			icon: {
+				id: "astralsorcery:aquamarine"
+			}
+			id: "796D0881086BC4D2"
+			rewards: [
+				{
+					id: "698B0D4985B0CA9E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "617C9F5FD0BAB993"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4450526EB6194B16"
+					item: { count: 1, id: "astralsorcery:aquamarine" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D0F5B7A52A97BC3"]
+			icon: {
+				id: "astralsorcery:marble_raw"
+			}
+			id: "235686A9D03684F9"
+			rewards: [
+				{
+					id: "37D05931ACC4AD51"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 16
+					id: "69F1BF1F7EC73DF4"
+					item: {
+						count: 1
+						id: "astralsorcery:marble_raw"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 32L
+					id: "290760D627195B86"
+					item: { count: 1, id: "astralsorcery:marble_raw" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["235686A9D03684F9"]
+			icon: {
+				id: "astralsorcery:sooty_marble_raw"
+			}
+			id: "1CAFF336F4B07420"
+			rewards: [
+				{
+					id: "2663BFA6C1AB34C8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 16
+					id: "1167FE71BBE0B6EE"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "3C11EA1C4262401C"
+					item: { count: 1, id: "astralsorcery:sooty_marble_raw" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["796D0881086BC4D2"]
+			icon: {
+				id: "astralsorcery:tome"
+			}
+			id: "17F0241AABA6D6AA"
+			rewards: [
+				{
+					id: "346211E8E824B0A0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CB3EFE29E925CC7"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3156E1F60BB3FA0A"
+					item: { count: 1, id: "astralsorcery:tome" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17F0241AABA6D6AA"]
+			icon: {
+				id: "astralsorcery:constellation_paper"
+			}
+			id: "43DF4F70E2CCD51D"
+			rewards: [
+				{
+					id: "1DB2F9C71A0CF93E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 4
+					id: "37EC69D4A3B2AADB"
+					item: {
+						count: 1
+						id: "astralsorcery:parchment"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "46C685456E081B24"
+					item: { count: 1, id: "astralsorcery:constellation_paper" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["17F0241AABA6D6AA"]
+			icon: {
+				id: "astralsorcery:astrolabe"
+			}
+			id: "39A8252FC0C05AE6"
+			rewards: [
+				{
+					id: "1E2CFA3849C9C11D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59102FC6EBE2BF16"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "56189DAA00EED703"
+					item: { count: 1, id: "astralsorcery:astrolabe" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"39A8252FC0C05AE6"
+				"43DF4F70E2CCD51D"
+			]
+			icon: {
+				id: "astralsorcery:constellation_paper"
+			}
+			id: "3F33086ED69EA728"
+			rewards: [
+				{
+					id: "67B5FDC5FD4A4623"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "398EDC6D5626E2EF"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "astralsorcery:constellation"
+					criterion: ""
+					id: "625258A859B0A461"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["39A8252FC0C05AE6"]
+			icon: {
+				id: "astralsorcery:astrolabe"
+			}
+			id: "43E8293E48C72D41"
+			rewards: [
+				{
+					id: "7B52555199422F96"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37E86DB88C20ABD0"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "astralsorcery:focal_point"
+					criterion: ""
+					id: "2FD8523249445BAA"
+					type: "advancement"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43E8293E48C72D41"]
+			icon: {
+				id: "astralsorcery:wand"
+			}
+			id: "53E7150CE6F9CF33"
+			rewards: [
+				{
+					id: "25C0B8F4855855A0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "5A54756FE7CB8060"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4415C4634F86DC4B"
+					item: { count: 1, id: "astralsorcery:wand" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53E7150CE6F9CF33"]
+			icon: {
+				id: "astralsorcery:rock_crystal"
+			}
+			id: "3AFB8CCB4A6E2BC0"
+			rewards: [
+				{
+					id: "20F78B7C036EDBD9"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "607746D70E5AAF05"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "5C1879C89AB79BD6"
+					item: { count: 1, id: "astralsorcery:rock_crystal" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["53E7150CE6F9CF33"]
+			icon: {
+				id: "astralsorcery:altar_illumination"
+			}
+			id: "30FAB2D1019EA47C"
+			rewards: [
+				{
+					id: "21633E7F3E817AEC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6527FF8D984BFFFF"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "6D1F07BE235FC864"
+					item: { count: 1, id: "astralsorcery:altar_illumination" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30FAB2D1019EA47C"]
+			icon: {
+				components: {
+					"astralsorcery:artifact": { conditionCount: -1, conditions: [ ], failureEffects: [ ], lastPulseGameTick: -1L, seed: -1L, stability: 0, stats: { emptyTriggers: 0, partialTriggers: 0, pulses: 0 }, type: "astralsorcery:sidereal" }
+				}
+				id: "astralsorcery:artifact"
+			}
+			id: "68F654CB8662B068"
+			rewards: [
+				{
+					id: "37E093CF28DF937F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4722ED20B83F431B"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "497180D1E3121B9A"
+					item: { count: 1, id: "astralsorcery:artifact" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["68F654CB8662B068"]
+			icon: {
+				id: "astralsorcery:akashic_singularity"
+			}
+			id: "7F0D0A30AF03A24B"
+			rewards: [
+				{
+					id: "52167383DF6800FB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38A8E09FE42C74E6"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7D6B2DC7E7BC6C6D"
+					item: { count: 1, id: "astralsorcery:akashic_singularity" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["30FAB2D1019EA47C"]
+			icon: {
+				id: "astralsorcery:crystal_pickaxe"
+			}
+			id: "517ADCB75BAB6E7F"
+			rewards: [
+				{
+					id: "160DB4B8239148DD"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "449C013564D147CC"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "298E30D84C6D000F"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:crystal_pickaxe)item(astralsorcery:crystal_axe)item(astralsorcery:crystal_shovel)item(astralsorcery:crystal_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["30FAB2D1019EA47C"]
+			icon: {
+				id: "astralsorcery:starmetal_ingot"
+			}
+			id: "48EFA319FCE79C1A"
+			rewards: [
+				{
+					id: "22AE35C6F8F01D87"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "58758DA8AC32938C"
+					item: {
+						count: 1
+						id: "minecraft:raw_iron"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "623FAE83AF7B9B35"
+					item: { count: 1, id: "astralsorcery:starmetal_ingot" }
+					type: "item"
+				}
+			]
+			x: 13.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["48EFA319FCE79C1A"]
+			icon: {
+				id: "astralsorcery:chisel"
+			}
+			id: "6BBA221EDB06C8A7"
+			rewards: [
+				{
+					id: "4A2B578AA7FD3E9D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "646AD2F76D205964"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2A6520B2CA42E958"
+					item: { count: 1, id: "astralsorcery:chisel" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6BBA221EDB06C8A7"]
+			icon: {
+				id: "astralsorcery:stardust"
+			}
+			id: "7809EB639B5F5309"
+			rewards: [
+				{
+					id: "21256EE61B41C073"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "428AAD2AE3D81DE7"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "1D73963BFE77E071"
+					item: { count: 1, id: "astralsorcery:stardust" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7809EB639B5F5309"]
+			icon: {
+				id: "astralsorcery:celestial_crystal"
+			}
+			id: "3D733CFBF52CD68A"
+			rewards: [
+				{
+					id: "50F01007B5A56FA4"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32F934000FA93FBE"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "28CFE17E11E1FD6C"
+					item: { count: 1, id: "astralsorcery:celestial_crystal" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7809EB639B5F5309"]
+			icon: {
+				id: "astralsorcery:architect_wand"
+			}
+			id: "641D1FBBEE35968A"
+			rewards: [
+				{
+					id: "6647241057F01205"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 64
+					id: "4076AD6B37FB5D83"
+					item: {
+						count: 1
+						id: "astralsorcery:marble_raw"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "27E616FD4758C6E8"
+					item: { count: 1, id: "astralsorcery:architect_wand" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7809EB639B5F5309"]
+			icon: {
+				id: "astralsorcery:exchange_wand"
+			}
+			id: "46B682B2D2EA9A5A"
+			rewards: [
+				{
+					id: "4EC07B470B00FAD1"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 64
+					id: "4A9F721E27C2718A"
+					item: {
+						count: 1
+						id: "astralsorcery:marble_raw"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BAFB2640CA4B45D"
+					item: { count: 1, id: "astralsorcery:exchange_wand" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7809EB639B5F5309"]
+			icon: {
+				id: "astralsorcery:knowledge_share"
+			}
+			id: "2AD13007926BB5B7"
+			rewards: [
+				{
+					id: "23007F89C14D6B44"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "310A9C41E2021A22"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "706C7A71D0A9AB0B"
+					item: { count: 1, id: "astralsorcery:knowledge_share" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["30FAB2D1019EA47C"]
+			icon: {
+				id: "astralsorcery:lightwell"
+			}
+			id: "7021069711E3FD0E"
+			rewards: [
+				{
+					id: "71753CCCBD27488A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "692274C214D1B42B"
+					item: {
+						count: 1
+						id: "astralsorcery:aquamarine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F4D57D1B6C3285F"
+					item: { count: 1, id: "astralsorcery:lightwell" }
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7021069711E3FD0E"]
+			icon: {
+				id: "astralsorcery:liquid_starlight_bucket"
+			}
+			id: "61FA11A86DA5F52D"
+			rewards: [
+				{
+					id: "3611732F03D1CE42"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "4A02EC646827249A"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "74102B29A5D037DD"
+					item: { count: 1, id: "astralsorcery:liquid_starlight_bucket" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61FA11A86DA5F52D"]
+			icon: {
+				id: "astralsorcery:illumination_powder"
+			}
+			id: "40A6D578C61FA9B7"
+			rewards: [
+				{
+					id: "595CCD1132EB8BC4"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "41A4473AC1BB75E1"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "7D8865B8E2192E99"
+					item: { count: 1, id: "astralsorcery:illumination_powder" }
+					type: "item"
+				}
+				{
+					id: "7D51C612CB7F80C1"
+					item: { count: 1, id: "astralsorcery:nocturnal_powder" }
+					type: "item"
+				}
+				{
+					id: "418C3DF25E0AA448"
+					item: { count: 1, id: "astralsorcery:vivid_powder" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["40A6D578C61FA9B7"]
+			icon: {
+				id: "astralsorcery:cave_illuminator"
+			}
+			id: "2A69CE33CF48387E"
+			rewards: [
+				{
+					id: "7034611FB9BF5243"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "111FAB8E2A98F9D7"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "5CB787E0F88C5114"
+					item: { count: 1, id: "astralsorcery:cave_illuminator" }
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["61FA11A86DA5F52D"]
+			icon: {
+				id: "astralsorcery:infused_wood"
+			}
+			id: "352A91615607D855"
+			rewards: [
+				{
+					id: "3607E2D875DFE453"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "2B95899C6AB3997D"
+					item: {
+						count: 1
+						id: "astralsorcery:infused_wood"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "7C1C87A7E453948A"
+					item: { count: 1, id: "astralsorcery:infused_wood" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["352A91615607D855"]
+			icon: {
+				id: "astralsorcery:focus_relay"
+			}
+			id: "238109FB4FDEAE19"
+			rewards: [
+				{
+					id: "6867565DA6BFD4AB"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "3B39D93A61A1CFA8"
+					item: {
+						count: 1
+						id: "astralsorcery:glass_lens"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "245A7A94DD4C9ADE"
+					item: { count: 1, id: "astralsorcery:focus_relay" }
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["238109FB4FDEAE19"]
+			icon: {
+				id: "astralsorcery:altar_resonance"
+			}
+			id: "6A0A73DEF02F5A5F"
+			rewards: [
+				{
+					id: "30AA24B0FCE77FC1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20FD9A91EE7F74BF"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "26BC1B75662D5258"
+					item: { count: 1, id: "astralsorcery:altar_resonance" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A0A73DEF02F5A5F"]
+			icon: {
+				id: "astralsorcery:grappling_wand"
+			}
+			id: "3BD3765170C8E43E"
+			rewards: [
+				{
+					id: "2F680151631B660F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "6E8D8C5838C16D3E"
+					item: {
+						count: 1
+						id: "minecraft:lead"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "78ABF4D0D1A12C94"
+					item: { count: 1, id: "astralsorcery:grappling_wand" }
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6A0A73DEF02F5A5F"]
+			icon: {
+				id: "astralsorcery:celestial_gateway"
+			}
+			id: "380460B952ED4FF3"
+			rewards: [
+				{
+					id: "7CD89E265DC79692"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7724944E80F825CD"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "55682E32A41B7416"
+					item: { count: 1, id: "astralsorcery:celestial_gateway" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6A0A73DEF02F5A5F"]
+			icon: {
+				id: "astralsorcery:infuser"
+			}
+			id: "6BEA7145165CD7A2"
+			rewards: [
+				{
+					id: "77FF575B48742765"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E971AFB5F6C12FE"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "662C2442C18AA253"
+					item: { count: 1, id: "astralsorcery:infuser" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6BEA7145165CD7A2"]
+			icon: {
+				id: "astralsorcery:resonating_gem"
+			}
+			id: "74C833031985A7FD"
+			rewards: [
+				{
+					id: "6CB09CBA55B08888"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "78EF563386A26F86"
+					item: {
+						count: 1
+						id: "astralsorcery:aquamarine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "67A7BF1B3F6F1E6E"
+					item: { count: 1, id: "astralsorcery:resonating_gem" }
+					type: "item"
+				}
+			]
+			x: 28.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74C833031985A7FD"]
+			icon: {
+				id: "astralsorcery:blink_wand"
+			}
+			id: "569A149207BCB521"
+			rewards: [
+				{
+					id: "128AF489C6B95654"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 8
+					id: "6A6C8642438CA6FD"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "490EDF3FA070B5C1"
+					item: { count: 1, id: "astralsorcery:blink_wand" }
+					type: "item"
+				}
+			]
+			x: 28.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["74C833031985A7FD"]
+			icon: {
+				id: "astralsorcery:chalice"
+			}
+			id: "4658513B36F358F5"
+			rewards: [
+				{
+					id: "145AEBD7A650506C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "1EB9C65F01359E80"
+					item: {
+						count: 1
+						id: "minecraft:bucket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BC1186F85E31B8E"
+					item: { count: 1, id: "astralsorcery:chalice" }
+					type: "item"
+				}
+			]
+			x: 30.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["74C833031985A7FD"]
+			icon: {
+				id: "astralsorcery:tree_beacon"
+			}
+			id: "6AA07BCBA98CB36F"
+			rewards: [
+				{
+					id: "40CD68402A844D15"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "455FAEE7C22B5769"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C1A8CF4020B5622"
+					item: { count: 1, id: "astralsorcery:tree_beacon" }
+					type: "item"
+				}
+			]
+			x: 30.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6A0A73DEF02F5A5F"]
+			icon: {
+				id: "astralsorcery:attunement_altar"
+			}
+			id: "73C8734543F6E5B0"
+			rewards: [
+				{
+					id: "3A650BA65BF89713"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "7B43CA61A4FC6C96"
+					item: {
+						count: 1
+						id: "astralsorcery:focus_relay"
+					}
+					type: "item"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "2077B648DEFA0A7B"
+					item: { count: 1, id: "astralsorcery:attunement_altar" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73C8734543F6E5B0"]
+			icon: {
+				id: "astralsorcery:attunement_altar"
+			}
+			id: "32AC1AF29407710A"
+			rewards: [
+				{
+					id: "77054EE9AF875D55"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FE7793E33CB6B64"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "astralsorcery:attune_player"
+					criterion: ""
+					id: "6183429AF5F15B81"
+					type: "advancement"
+				}
+			]
+			x: 26.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73C8734543F6E5B0"]
+			icon: {
+				id: "astralsorcery:attuned_rock_crystal"
+			}
+			id: "45FF85293AAFBCCE"
+			rewards: [
+				{
+					id: "58E54B115903C18F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5CD8D557F87468CA"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "astralsorcery:attune_crystal"
+					criterion: ""
+					id: "491BCF6CEA1BA6A6"
+					type: "advancement"
+				}
+			]
+			x: 24.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["32AC1AF29407710A"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "42A4C06E6E31DB9B"
+			rewards: [
+				{
+					id: "1B03963EDF49A5FC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38843CF24E62987F"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "astralsorcery:perk_level_10"
+					criterion: ""
+					id: "2A4A88DF44136F33"
+					type: "advancement"
+				}
+			]
+			x: 28.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["42A4C06E6E31DB9B"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "7A8AE0A71DF19225"
+			rewards: [
+				{
+					id: "561852E0D00B90B8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D32CBF3AD68CD28"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "astralsorcery:perk_level_20"
+					criterion: ""
+					id: "30F34F55F453EBBF"
+					type: "advancement"
+				}
+			]
+			x: 30.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7A8AE0A71DF19225"]
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "5CA37D58C665108D"
+			rewards: [
+				{
+					id: "60D847227BEE187E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20780C75BEC182F1"
+					table_id: 5564196992594175882L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					advancement: "astralsorcery:perk_level_30"
+					criterion: ""
+					id: "3A3B2969DEBF8632"
+					type: "advancement"
+				}
+			]
+			x: 32.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32AC1AF29407710A"]
+			icon: {
+				id: "astralsorcery:dynamism_gem_sky"
+			}
+			id: "13E20545746547DE"
+			rewards: [
+				{
+					id: "2FC36033CB8E876C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11BF6665851E5ECA"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4B4B3430E2109E4D"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:dynamism_gem_day)item(astralsorcery:dynamism_gem_night)item(astralsorcery:dynamism_gem_sky))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					advancement: "astralsorcery:socket_gem"
+					criterion: ""
+					id: "1A8FCAF1A9AE1F70"
+					type: "advancement"
+				}
+			]
+			x: 26.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["32AC1AF29407710A"]
+			icon: {
+				id: "astralsorcery:perk_seal"
+			}
+			id: "4FBA383D82AE46FE"
+			rewards: [
+				{
+					id: "14F28820B6043E90"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C9ADDEB52EBC646"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7A60D0A5C240858E"
+					item: { count: 1, id: "astralsorcery:perk_seal" }
+					type: "item"
+				}
+				{
+					id: "2FC2008301FF6AEA"
+					item: { count: 1, id: "astralsorcery:perk_nullifier" }
+					type: "item"
+				}
+			]
+			x: 28.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["32AC1AF29407710A"]
+			icon: {
+				id: "astralsorcery:shifting_star"
+			}
+			id: "1BE02B2A7599FB7E"
+			rewards: [
+				{
+					id: "2C152305BFCACB8E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					exclude_from_claim_all: true
+					id: "170C0742DAC4D61C"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "704418174B8503C7"
+					item: { count: 1, id: "astralsorcery:shifting_star" }
+					type: "item"
+				}
+			]
+			x: 30.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6A0A73DEF02F5A5F"]
+			icon: {
+				id: "astralsorcery:hyacinth"
+			}
+			id: "3654565B5AB34DD7"
+			rewards: [
+				{
+					id: "10874FF08AE9AAE4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "56DADE28100FE167"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4D68B01E3BF9BFC3"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:hyacinth)item(astralsorcery:orchid)item(astralsorcery:thistle)item(astralsorcery:protea)item(astralsorcery:iris))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3654565B5AB34DD7"]
+			icon: {
+				id: "astralsorcery:lumen_array"
+			}
+			id: "2D3AFDB36EA94F20"
+			rewards: [
+				{
+					id: "58096F5159DE3BD4"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "529F3D59521C0469"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "43C026AB70980F65"
+					item: { count: 1, id: "astralsorcery:lumen_array" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2D3AFDB36EA94F20"]
+			icon: {
+				id: "astralsorcery:lumen_filament"
+			}
+			id: "2F28ECD1F4A3BE93"
+			rewards: [
+				{
+					id: "37A06B8A5A4094BA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26FAB526CC84D4B9"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "18C602F380B1118E"
+					item: { count: 1, id: "astralsorcery:lumen_filament" }
+					type: "item"
+				}
+			]
+			x: 28.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2F28ECD1F4A3BE93"]
+			icon: {
+				id: "astralsorcery:lumen_crystallizer"
+			}
+			id: "63415A2CFE54A5FF"
+			rewards: [
+				{
+					id: "7CD2B11C8F492B13"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54B5F49BB2F6F28C"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "45F55ACE97472867"
+					item: { count: 1, id: "astralsorcery:lumen_crystallizer" }
+					type: "item"
+				}
+				{
+					id: "2B9BEB3917A6F993"
+					item: { count: 1, id: "astralsorcery:lumen_crystal" }
+					type: "item"
+				}
+			]
+			x: 30.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["63415A2CFE54A5FF"]
+			icon: {
+				id: "astralsorcery:stardew"
+			}
+			id: "12FE015B1179DBBE"
+			rewards: [
+				{
+					id: "5730361D47C39172"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A2CE2AACCAF6323"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "11CB9CC8FE3FDED1"
+					type: "checkmark"
+				}
+				{
+					id: "3310316140293B94"
+					item: { count: 1, id: "astralsorcery:stardew" }
+					type: "item"
+				}
+			]
+			x: 32.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4658513B36F358F5"]
+			icon: {
+				id: "astralsorcery:altar_luminance"
+			}
+			id: "1B89C61913004C31"
+			rewards: [
+				{
+					id: "1746E312A79D9101"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D7FE33FF9BA4C94"
+					table_id: 5564196992594175882L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					id: "534DE97EC88A887C"
+					item: { count: 1, id: "astralsorcery:altar_luminance" }
+					type: "item"
+				}
+			]
+			x: 33.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B89C61913004C31"]
+			icon: {
+				id: "astralsorcery:illumination_wand"
+			}
+			id: "4FD8009FD4C4EC36"
+			rewards: [
+				{
+					id: "49D758E43B8FF906"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "237D22BC9A34E754"
+					item: {
+						count: 1
+						id: "minecraft:glowstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5CAE1B0447BE22FD"
+					item: { count: 1, id: "astralsorcery:illumination_wand" }
+					type: "item"
+				}
+			]
+			x: 33.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B89C61913004C31"]
+			icon: {
+				id: "astralsorcery:iridescent_crystal_pickaxe"
+			}
+			id: "7853A55937D0721F"
+			rewards: [
+				{
+					id: "6BBA29EC414B21ED"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F59EF8BD47BE00F"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "42EC2F7C2AA1AA20"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:iridescent_crystal_pickaxe)item(astralsorcery:iridescent_crystal_axe)item(astralsorcery:iridescent_crystal_shovel)item(astralsorcery:iridescent_crystal_sword))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 35.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B89C61913004C31"]
+			icon: {
+				id: "astralsorcery:enchantment_amulet"
+			}
+			id: "3C451095E937587C"
+			rewards: [
+				{
+					id: "4831A714D7759243"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "617F2FA92643D2B5"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "2A56F0657EA23B18"
+					item: { count: 1, id: "astralsorcery:enchantment_amulet" }
+					type: "item"
+				}
+			]
+			x: 37.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B89C61913004C31"]
+			icon: {
+				id: "astralsorcery:shifting_star_vicio"
+			}
+			id: "7E248CD86E25EF8C"
+			rewards: [
+				{
+					id: "23170980ABB9755C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32D377C50DA468A0"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "318125E462D7A0A2"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:shifting_star_aevitas)item(astralsorcery:shifting_star_armara)item(astralsorcery:shifting_star_discidia)item(astralsorcery:shifting_star_evorsio)item(astralsorcery:shifting_star_vicio))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 35.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1B89C61913004C31"]
+			icon: {
+				id: "astralsorcery:linking_tool"
+			}
+			id: "4BE571F32FB68A23"
+			rewards: [
+				{
+					id: "34DD927099C70E11"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D762910B874E267"
+					table_id: 487623848494439020L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "593C94FC10A1584D"
+					item: { count: 1, id: "astralsorcery:linking_tool" }
+					type: "item"
+				}
+			]
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BE571F32FB68A23"]
+			icon: {
+				id: "astralsorcery:starlight_focus_rock_crystal"
+			}
+			id: "41C264C9E997C3F9"
+			rewards: [
+				{
+					id: "2BE4BD01D823B052"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A08F20067BEB2DD"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "5AD0A939DAAF3415"
+					item: { components: { "ftbfiltersystem:filter": "or(item(astralsorcery:starlight_focus_rock_crystal)item(astralsorcery:starlight_focus_celestial_crystal))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 38.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41C264C9E997C3F9"]
+			icon: {
+				id: "astralsorcery:lens"
+			}
+			id: "1F760FC8ABD5C1C4"
+			rewards: [
+				{
+					id: "47657A51622FC3A7"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51711247E787DC77"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1FA6B00B48C1FD2B"
+					item: { count: 1, id: "astralsorcery:lens" }
+					type: "item"
+				}
+				{
+					id: "5A17A68CC094D587"
+					item: { count: 1, id: "astralsorcery:prism" }
+					type: "item"
+				}
+			]
+			x: 40.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12FE015B1179DBBE"]
+			icon: {
+				id: "astralsorcery:lumen_alchemy_array"
+			}
+			id: "6CCD784C56131257"
+			rewards: [
+				{
+					id: "44BC1BE8E40C8A59"
+					type: "xp"
+					xp: 250
+				}
+				{
+					exclude_from_claim_all: true
+					id: "609F5562A034F833"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "29F28CE35AF89EE5"
+					item: { count: 1, id: "astralsorcery:lumen_alchemy_array" }
+					type: "item"
+				}
+				{
+					advancement: "astralsorcery:lumen"
+					criterion: ""
+					id: "54E4AC027DD52123"
+					type: "advancement"
+				}
+			]
+			x: 36.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6CCD784C56131257"]
+			icon: {
+				components: {
+					"astralsorcery:lumen": "astralsorcery:prismatic"
+				}
+				id: "astralsorcery:lumen_crystal"
+			}
+			id: "60417967DCD93E26"
+			rewards: [
+				{
+					id: "6F5BA23365946BCE"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24B1766D4F01B2D0"
+					table_id: 5564196992594175882L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "astralsorcery:lumen_prismatic"
+					criterion: ""
+					id: "7590BC1B709028DD"
+					type: "advancement"
+				}
+			]
+			x: 39.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1F760FC8ABD5C1C4"]
+			icon: {
+				id: "astralsorcery:altar_radiance"
+			}
+			id: "7D7ECA24FE94F105"
+			rewards: [
+				{
+					id: "609F20C1DDEBDDA1"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F9E9F9F23935439"
+					table_id: 5564196992594175882L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5E150A8EEB531D79"
+					item: { count: 1, id: "astralsorcery:altar_radiance" }
+					type: "item"
+				}
+			]
+			x: 43.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7D7ECA24FE94F105"]
+			icon: {
+				id: "astralsorcery:stellar_filament"
+			}
+			id: "575B266F0346F3F4"
+			rewards: [
+				{
+					id: "3AFB6B92EB4A3896"
+					type: "xp"
+					xp: 500
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1AB2F98E78AA753B"
+					table_id: 4196188979167302596L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2E01230022812854"
+					item: { count: 1, id: "astralsorcery:stellar_filament" }
+					type: "item"
+				}
+			]
+			x: 45.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7D7ECA24FE94F105"]
+			icon: {
+				components: {
+					"astralsorcery:artifact": { conditionCount: -1, conditions: [ ], failureEffects: [ ], lastPulseGameTick: -1L, seed: -1L, stability: 0, stats: { emptyTriggers: 0, partialTriggers: 0, pulses: 0 }, type: "astralsorcery:luminous" }
+				}
+				id: "astralsorcery:artifact"
+			}
+			id: "14BF3425ACCF4012"
+			rewards: [
+				{
+					id: "54CB6052B83CB001"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55723BD3825BFF1E"
+					table_id: 5564196992594175882L
+					type: "random"
+				}
+			]
+			size: 1.25d
+			tasks: [
+				{
+					id: "3370285243749A0C"
+					type: "checkmark"
+				}
+			]
+			x: 45.5d
+			y: 1.5d
+		}
+		{
+			id: "1D78EAC9026DA98B"
+			invisible: true
+			optional: true
+			shape: "circle"
+			tags: ["arr"]
+			tasks: [
+				{
+					id: "6A9E9ED9C3EAF8C5"
+					type: "checkmark"
+				}
+				{
+					id: "72A534820B5A76D3"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: -4.5d
+		}
+	]
+}

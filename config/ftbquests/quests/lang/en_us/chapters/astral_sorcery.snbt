@@ -1,0 +1,139 @@
+{
+	quest.12FE015B1179DBBE.quest_desc: ["Throw a &bLumen Crystal&r, some &bStardust&r and an item into a pool of &bLiquid Starlight&r to bind that lumen to the item. It works on armour, weapons and mining tools, one kind at a time.\\n\\nUsing the item drains its charge. Throw it back in with another crystal of the same kind to refill it.\\n\\n&bStardew&r is a flask you fill from a water cauldron. It keeps every lumen you bind to it, so you can mix your own drinks."]
+	quest.12FE015B1179DBBE.title: "Bound in Light"
+	quest.13E20545746547DE.quest_desc: ["Throw &bIllumination Powder&r and a crystal into &bLiquid Starlight&r to start a gem cluster. The time of day when it finishes growing decides what you get:\\n\\n&eDay&r - &bIlium&r, more qualities but weaker\\n&eNight&r - &bFengarum&r, fewer but stronger\\n&eDawn or dusk&r - &bOurium&r, in between\\n\\nThen right-click an unlocked socket on the perk map to put it in."]
+	quest.13E20545746547DE.title: "Dynamism Gems"
+	quest.14BF3425ACCF4012.quest_desc: ["Throw a &esettled&r &dArtifact&r on the ground by the &bIridescent Crafting Altar&r, with plenty of &dPrismatic Lumen&r and &bLiquid Starlight&r on hand.\\n\\nIt can raise the enchantments on an item, or add a bonus to a &bResplendent Prism&r or a &bDynamism Gem&r. The result gets a name and a rarity of its own, and can never be enhanced again.\\n\\nThat's everything the stars have to teach."]
+	quest.14BF3425ACCF4012.title: "One of a Kind"
+	quest.17F0241AABA6D6AA.quest_desc: ["The &bTome&r is your guide to everything in this mod. You get one when you first join. If you lose it, craft another from a &bBook&r and an &bAquamarine&r.\\n\\nIt grows with you: new pages open each time you reach a new crafting table. Any structure you need to build is shown there, block by block."]
+	quest.17F0241AABA6D6AA.title: "The Tome"
+	quest.1B89C61913004C31.quest_desc: ["To upgrade the &bResonating Crafting Table&r you need the &efull outer ring&r of relays, &bStardust&r thrown on the ground and &bLiquid Starlight&r in chalices nearby. Have all three ready.\\n\\nThen build the larger structure from your &bTome&r. This altar also has a slot for a &dconstellation focus&r, which is what your &bAttuned Crystals&r are for."]
+	quest.1B89C61913004C31.title: "&6Luminous Crafting Altar"
+	quest.1BE02B2A7599FB7E.quest_desc: ["Hold right-click with a &bShifting Star&r to undo your attunement so you can choose again.\\n\\n&cIt also wipes every perk and all your perk experience.&r The next altar can make better stars that let you keep it."]
+	quest.1BE02B2A7599FB7E.title: "Starting Over"
+	quest.1CAFF336F4B07420.quest_desc: ["Craft &bMarble&r with coal to get &bSooty Marble&r. The bigger altars stand on floors of it, and nothing else will do."]
+	quest.1CAFF336F4B07420.title: "Rubbed With Coal"
+	quest.1D78EAC9026DA98B.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
+	quest.1D78EAC9026DA98B.title: "AllRightsReserved"
+	quest.1F760FC8ABD5C1C4.quest_desc: ["To send starlight further or around corners, pass it along. A &bLens&r sends everything on to one target. A &bPrism&r splits it evenly between as many as you like.\\n\\nHere &epurity&r is what counts. Impure crystals lose a bit of light at every stop."]
+	quest.1F760FC8ABD5C1C4.title: "Lenses and Prisms"
+	quest.235686A9D03684F9.quest_desc: ["&bMarble&r forms pale veins in ordinary stone, from deep underground up into the hills. Any pickaxe will do.\\n\\nEvery structure in this mod is built from it, so keep a stack or two around. It cuts into bricks, pillars, chiseled, engraved and runed forms, and the structures care about which one you use."]
+	quest.235686A9D03684F9.title: "A Stone That Listens"
+	quest.238109FB4FDEAE19.quest_desc: ["A &bFocus Relay&r holds one item in the air, and an altar can use it as an extra ingredient. Right-click to place or take an item, and keep the space above it clear.\\n\\nYou don't link them to anything. The altar finds them by position, so put them exactly where the structure in your &bTome&r shows."]
+	quest.238109FB4FDEAE19.title: "Focus Relays"
+	quest.2A69CE33CF48387E.quest_desc: ["Place the &bCave Illuminator&r where it can see the sky and it fills the dark caves below with lights, layer by layer. No more monsters under your base.\\n\\nThe lights stay behind if you remove it."]
+	quest.2A69CE33CF48387E.title: "Cave Illuminator"
+	quest.2AD13007926BB5B7.quest_desc: ["Playing with friends? &eSneak + right-click&r with a blank &bScroll of Written Expertise&r to write down what you know.\\n\\nAnyone else who reads it learns your constellations, focal points and crafting progress. It isn't used up, so one scroll can teach the whole team."]
+	quest.2AD13007926BB5B7.title: "Written Expertise"
+	quest.2D3AFDB36EA94F20.quest_desc: ["&dLumen&r is starlight with a single nature. Fill a &bLumen Array&r with &bLiquid Starlight&r, add a &bConstellation Flower&r, and it starts making that flower's lumen.\\n\\nAn array only ever makes one kind, so build one for each. It runs fastest when about half full. The flower wears out in time."]
+	quest.2D3AFDB36EA94F20.title: "Lumen Array"
+	quest.2F28ECD1F4A3BE93.quest_desc: ["Lumen doesn't travel through pipes. It jumps through the open air between devices that can see each other. Place &bLumen Filaments&r in between to carry it further."]
+	quest.2F28ECD1F4A3BE93.title: "Lumen Filament"
+	quest.30FAB2D1019EA47C.quest_desc: ["Throw a &bCrafting Table&r and &e4 Marble&r together at a &dfocal point&r to make the &bIlluminated Crafting Table&r, the first of four. Holding it opens new pages in your &bTome&r.\\n\\nIt works anywhere with a good view of the sky and needs no structure. Lay out the recipe, wait for &enight&r, then right-click the table with your &bResonating Wand&r."]
+	quest.30FAB2D1019EA47C.title: "&bIlluminated Crafting Table"
+	quest.32AC1AF29407710A.quest_desc: ["When the pattern lights up, stand on the altar at night without sneaking. You must have &ediscovered&r that constellation first.\\n\\nThe starlight settles into you and you are &dattuned&r, which opens the &ePerks&r section of your &bTome&r.\\n\\nEach path earns experience in its own way:\\n\\n&aAevitas&r - building\\n&7Armara&r - taking damage\\n&cDiscidia&r - dealing damage\\n&6Evorsio&r - breaking blocks\\n&bVicio&r - travelling\\n\\nYou can only do this once, unless you undo it later, so choose the one that suits how you play."]
+	quest.32AC1AF29407710A.title: "Bound to the Stars"
+	quest.352A91615607D855.quest_desc: ["Throw logs into a pool of &bLiquid Starlight&r and they float back up as &bInfused Wood&r. The pool isn't used up, so do a big batch."]
+	quest.352A91615607D855.title: "Infused Wood"
+	quest.3654565B5AB34DD7.quest_desc: ["Plant a small flower at a &dfocal point&r and it slowly takes on that point's constellation:\\n\\n&aHyacinth&r - Aevitas\\n&7Orchid&r - Armara\\n&cThistle&r - Discidia\\n&6Protea&r - Evorsio\\n&bIris&r - Vicio\\n\\nYou'll need a &dfocal point&r of each kind to collect all five."]
+	quest.3654565B5AB34DD7.title: "Constellation Flowers"
+	quest.380460B952ED4FF3.quest_desc: ["Build two &bCelestial Gateways&r on their structures under open sky and you can travel between them, even across dimensions.\\n\\nStep on one and the other gateways appear as &ecoloured stars&r. Look at one and hold &eSneak&r or right-click to go there. It costs nothing.\\n\\nRename or dye a gateway before placing it so you can tell them apart."]
+	quest.380460B952ED4FF3.title: "Celestial Gateway"
+	quest.39A8252FC0C05AE6.quest_desc: ["The &bAstrolabe&r lets you read the sky. Craft it from a &bSpyglass&r, &bAquamarine&r, gold and glass panes.\\n\\nWhile looking through it, scroll the &emouse wheel&r to move the marker on the left edge. You'll need that angle to find what comes next."]
+	quest.39A8252FC0C05AE6.title: "Through the Glass"
+	quest.3AFB8CCB4A6E2BC0.quest_desc: ["&bRock Crystal Ore&r sits right at the bottom of the world and is always buried. Walk the deepest levels holding your &bResonating Wand&r and dig towards the sparkles.\\n\\nBreak the ore &eyourself&r with an iron pickaxe or better, or the crystals are lost.\\n\\nEvery crystal has its own size and quality. Keep the best ones."]
+	quest.3AFB8CCB4A6E2BC0.title: "Never Seen the Sun"
+	quest.3BD3765170C8E43E.quest_desc: ["Right-click to throw a hook with the &bImpulsion Wand&r. It pulls you to the block or creature it hits, and you take no fall damage while it does. The hook drops as it flies, so aim high."]
+	quest.3BD3765170C8E43E.title: "Impulsion Wand"
+	quest.3C451095E937587C.quest_desc: ["Wear the &bResplendent Prism&r around your neck and it boosts the enchantments on everything else you hold and wear. It can even add ones an item doesn't have.\\n\\nThe bonuses are random. Not happy with them? Put it back on the altar to roll again."]
+	quest.3C451095E937587C.title: "Resplendent Prism"
+	quest.3D733CFBF52CD68A.quest_desc: ["Throw &bStardust&r and any crystal into a pool of &bLiquid Starlight&r with solid ground beneath it. The pool boils away and leaves a small &bCelestial Crystal Cluster&r.\\n\\nIt grows on its own under open sky, fastest at night and faster still on top of &bStarmetal Ore&r. Wait until it &eshimmers&r before breaking it, or you'll only get dust.\\n\\n&bCelestial Crystals&r start out better than any Rock Crystal and can grow much further."]
+	quest.3D733CFBF52CD68A.title: "Grown Under Starlight"
+	quest.3F33086ED69EA728.quest_desc: ["On a clear night, look up through the &bAstrolabe&r and hold &eSneak&r to start drawing. Drag a line from star to star until it matches the drawing on your &bConstellation Paper&r.\\n\\nGet it right and the constellation is &ddiscovered&r for good. If nothing happens, let go of Sneak and try again, or check that the moon is in the right phase."]
+	quest.3F33086ED69EA728.title: "Connect the Stars"
+	quest.40A6D578C61FA9B7.quest_desc: ["Three powders, all made to be thrown:\\n\\n&bIllumination Powder&r leaves a floating light.\\n&bVivid Powder&r speeds up nearby plants and harvests ripe crops.\\n&bNocturnal Powder&r blinds, puts out every light around it and calls up monsters.\\n\\nKeep that last one well away from home."]
+	quest.40A6D578C61FA9B7.title: "Throwable Powders"
+	quest.41C264C9E997C3F9.quest_desc: ["Place a &bStarlight Focus Crystal&r in the column of a &dfocal point&r with the &esame constellation&r. At night, while that constellation is up, it sends out starlight you can link to altars, &bTree Beacons&r and growing crystals.\\n\\nSize and cut decide how strong it is, so use your best &bAttuned Crystal&r.\\n\\nIt also lets anyone standing nearby &efly&r."]
+	quest.41C264C9E997C3F9.title: "Starlight Focus Crystal"
+	quest.42A4C06E6E31DB9B.quest_desc: ["Reach &eperk level 10&r. Every level gives you a point to spend on the perk map in your &bTome&r. The five paths start apart and meet further out."]
+	quest.42A4C06E6E31DB9B.title: "It Ain't Much"
+	quest.43DF4F70E2CCD51D.quest_desc: ["&bConstellation Paper&r turns up in old chests: strongholds, temples, shipwrecks and buried treasure are good places to look.\\n\\nPick one up and a drawing appears of a &dconstellation&r you haven't seen yet. Right-click the paper to study its stars, and note the &emoon phases&r. Not every constellation is in the sky every night."]
+	quest.43DF4F70E2CCD51D.title: "Scraps of Sky"
+	quest.43E8293E48C72D41.quest_desc: ["Scattered across the world are &dfocal points&r, places where the light of one constellation reaches the ground. By day you can spot them by a &ebare patch in the grass&r.\\n\\nAt night, look through the &bAstrolabe&r and scroll the marker until a column of light appears. Look straight at it to record it.\\n\\nWrite down where it is. You'll be coming back a lot."]
+	quest.43E8293E48C72D41.title: "Where the Light Falls"
+	quest.45FF85293AAFBCCE.quest_desc: ["Drop a &bRock Crystal&r or &bCelestial Crystal&r on the lit altar and it becomes an &bAttuned Crystal&r of that constellation.\\n\\nMany recipes at the next altar need one as a &dfocus&r, and some of them destroy it. Make a few spares."]
+	quest.45FF85293AAFBCCE.title: "A Crystal With a Name"
+	quest.4658513B36F358F5.quest_desc: ["A &bContainment Chalice&r holds a lot of one liquid. It pulls &bLiquid Starlight&r from nearby &bLightwells&r by itself, and altars and infusers drink from it.\\n\\nPlace two filled with different liquids in view of each other and they react. &bLiquid Starlight&r and lava give you sand and &bAquamarine Shale&r."]
+	quest.4658513B36F358F5.title: "Containment Chalice"
+	quest.46B682B2D2EA9A5A.quest_desc: ["The &bConversion Wand&r swaps connected blocks of one kind for another from your inventory, and gives you the old ones back.\\n\\n&eSneak + right-click&r a block to pick what to place, then &eright-click&r the blocks you want to replace.\\n&eSneak + right-click&r the air to change how many it swaps at once."]
+	quest.46B682B2D2EA9A5A.title: "Conversion Wand"
+	quest.48EFA319FCE79C1A.quest_desc: ["Leave &bIron Ore&r at a &dfocal point&r and it turns into &bStarmetal Ore&r. You can place it as a block or drop it on the ground. Raw iron works too, but more slowly.\\n\\nSmelt the result into &bStarmetal Ingots&r."]
+	quest.48EFA319FCE79C1A.title: "Iron Under Starlight"
+	quest.4BE571F32FB68A23.quest_desc: ["The &bLinking Tool&r connects anything that sends starlight to anything that uses it. Right-click the source, then right-click the target. Do it again to remove the link.\\n\\nLinks only reach a short way and need a clear line of sight."]
+	quest.4BE571F32FB68A23.title: "Linking Tool"
+	quest.4FBA383D82AE46FE.quest_desc: ["A &bPerk Seal&r switches a perk off but keeps the path through it open. A &bPerk Nullifier&r removes the perk and gives you the point back.\\n\\nDrag either one from the corner of the Perks page onto a perk."]
+	quest.4FBA383D82AE46FE.title: "Changing Your Mind"
+	quest.4FD8009FD4C4EC36.quest_desc: ["Right-click to place a small light with the &bIllumination Wand&r, as often as you like. Craft it with a dye to change the colour.\\n\\n&eSneak + right-click&r a solid block to turn it see-through, and again to turn it back. Use it on a &bCave Illuminator&r to make that work much faster for a while."]
+	quest.4FD8009FD4C4EC36.title: "Illumination Wand"
+	quest.517ADCB75BAB6E7F.quest_desc: ["&bRock Crystals&r make fine tools that mine as deep as diamond. The better the crystals you use, the better the tool, so a large and well-cut one is worth saving up for."]
+	quest.517ADCB75BAB6E7F.title: "Crystal Tools"
+	quest.53E7150CE6F9CF33.quest_desc: ["At a &dfocal point&r, throw &e2 Marble, 2 Aquamarine and an Ender Pearl&r on the ground in one pile, then step back and wait. If you disturb the pile, the work is lost.\\n\\nThe &bResonating Wand&r starts your crafts, and right-clicking an altar with it shows a ghost of any missing structure blocks. Hold it underground and nearby &bRock Crystals&r sparkle through the stone."]
+	quest.53E7150CE6F9CF33.title: "A Tuning Fork for Starlight"
+	quest.569A149207BCB521.quest_desc: ["The &bTraversal Wand&r has two modes. &eSneak + right-click&r switches between them.\\n\\nIn the first, hold right-click and release to &elaunch yourself&r where you're looking, with a safe landing. In the second, it &eteleports&r you straight there.\\n\\nFill it with &dVicio&r lumen to go much further."]
+	quest.569A149207BCB521.title: "Traversal Wand"
+	quest.575B266F0346F3F4.quest_desc: ["Place four &bStellar Filaments&r around a &bStarlight Focus Crystal&r, all on the same level, to make its beam brighter and wider. Every correct layer adds more, until you can see it from far away.\\n\\nEach constellation has its own rule for where they go. Your &bTome&r has the details."]
+	quest.575B266F0346F3F4.title: "Stellar Filament"
+	quest.5CA37D58C665108D.quest_desc: ["Reach &eperk level 30&r. By now your perk map should look like a constellation of its own."]
+	quest.5CA37D58C665108D.title: "All So Different"
+	quest.60417967DCD93E26.quest_desc: ["Combine &dHyle, Dynamis, Aion and Akasha&r and you get &dPrismatic Lumen&r, starlight with every kind restored.\\n\\nBound alongside another lumen, it makes that one stronger and costs nothing to keep. The final altar runs on it."]
+	quest.60417967DCD93E26.title: "Every Colour at Once"
+	quest.61FA11A86DA5F52D.quest_desc: ["Collect &bLiquid Starlight&r from the &bLightwell&r with a bucket. Then pour it out and start throwing things in:\\n\\n- &eOne crystal&r grows a size and uses up the pool\\n- &eTwo crystals&r merge into a better one\\n- &eLogs&r become &bInfused Wood&r\\n\\nWhere it touches lava it makes sand, and now and then &bAquamarine Shale&r."]
+	quest.61FA11A86DA5F52D.title: "Liquid Starlight"
+	quest.63415A2CFE54A5FF.quest_desc: ["The &bLumen Crystallizer&r grows lumen into solid &bLumen Crystals&r. It needs &bLiquid Starlight&r, an array nearby and a catalyst that picks the kind:\\n\\n&aSapling&r - Aevitas\\n&7Ingot&r - Armara\\n&cArrow&r - Discidia\\n&6Stone&r - Evorsio\\n&bFeather&r - Vicio\\n\\nUse a &bLumen Crystal&r as the catalyst and it never wears out."]
+	quest.63415A2CFE54A5FF.title: "Lumen Crystallizer"
+	quest.641D1FBBEE35968A.quest_desc: ["The &bFormation Wand&r places blocks from your inventory in lines, walls, floors and spheres.\\n\\n&eSneak + right-click&r a block to pick it. Pick several and it mixes them at random.\\n&eSneak + right-click&r the air to change shape.\\n&eSneak + left-click&r clears your choice."]
+	quest.641D1FBBEE35968A.title: "Formation Wand"
+	quest.68F654CB8662B068.quest_desc: ["Around midnight, watch for a &eshooting star&r. Follow it the same night, because whatever lands is gone by dawn. Among the pieces you may find an &dArtifact&r.\\n\\nAn &dArtifact&r sleeps in your inventory and wakes when you drop it. It then sets you riddles: bring it what it wants before its light fades. Solve enough and it settles for good. Leave it unsettled and it gets dangerous."]
+	quest.68F654CB8662B068.title: "A Star Falls"
+	quest.6A0A73DEF02F5A5F.quest_desc: ["Put a bucket of &bLiquid Starlight&r in the &bIlluminated Crafting Table&r with &bMarble&r and a crystal, and the table upgrades itself on the spot.\\n\\nThis one only works inside its &estructure&r: sooty marble below, runed marble around it and a ring of &bFocus Relays&r. Right-click it with your wand to see what's missing.\\n\\nSome recipes also use &eitems thrown on the ground&r nearby. A larger version with a second ring of relays is needed for the bigger crafts."]
+	quest.6A0A73DEF02F5A5F.title: "&dResonating Crafting Table"
+	quest.6AA07BCBA98CB36F.quest_desc: ["Grow a tree inside the ring of light around a &bTree Beacon&r. The beacon takes the tree in and keeps producing its wood, leaves and drops from then on.\\n\\nMore trees mean more output, and starlight at night adds extra. Break the beacon and you get the trees back."]
+	quest.6AA07BCBA98CB36F.title: "Tree Beacon"
+	quest.6BBA221EDB06C8A7.quest_desc: ["The &bStarmetal Chisel&r works on items lying on the ground. Drop one, hold the chisel and hit it.\\n\\n- &bStarmetal Ingots&r turn into &bStardust&r\\n- &bCrystals&r split in two\\n- &dArtifacts&r lose a shard\\n\\nThe recipe needs &bInfused Wood Planks&r, so you'll want &bLiquid Starlight&r first. &dFortune&r on the chisel means fewer losses."]
+	quest.6BBA221EDB06C8A7.title: "Splitting Hairs"
+	quest.6BEA7145165CD7A2.quest_desc: ["The &bStarlight Infuser&r pushes &bLiquid Starlight&r into an item. It works day or night, even indoors.\\n\\nBuild its structure, fill every pool in the ring, place your item and start it with the &bResonating Wand&r. Each craft uses up one pool, so top it up between crafts."]
+	quest.6BEA7145165CD7A2.title: "Starlight Infuser"
+	quest.6CCD784C56131257.quest_desc: ["Made at the &6Luminous Crafting Altar&r, the &bLumen Alchemy Array&r blends lumen into new kinds. The arrays feeding it must stand close by, because &bLumen Filaments&r can't reach it.\\n\\nThe five basic kinds make &dVirel, Solyn, Caldor and Nullae&r. Combine those again for &dHyle, Dynamis, Aion and Akasha&r. Each has its own, stronger bindings, all listed in your &bTome&r."]
+	quest.6CCD784C56131257.title: "Lumen Alchemy Array"
+	quest.7021069711E3FD0E.quest_desc: ["Place an &bAquamarine&r or a crystal in the &bLightwell&r and it slowly gives off &bLiquid Starlight&r.\\n\\nYou can't take it back out, and it breaks after a while. Better crystals last longer and give more. Leave the space above the well empty, or it shatters right away."]
+	quest.7021069711E3FD0E.title: "The Lightwell"
+	quest.73C8734543F6E5B0.quest_desc: ["Until now you've used the light of every star at once. The &bAttunement Altar&r filters it down to &done constellation&r.\\n\\nIt needs a wide plaza of &bSooty Marble&r under open sky. On top of that, place &bFocus Relays&r in the shape of your constellation. Hold its &bConstellation Paper&r near the altar at night and the floor shows you where each one goes."]
+	quest.73C8734543F6E5B0.title: "Attunement Altar"
+	quest.74C833031985A7FD.quest_desc: ["Infuse &bAquamarine&r in the &bStarlight Infuser&r to make &bResonating Gems&r. You'll need them for the next altar and most of what comes after."]
+	quest.74C833031985A7FD.title: "Resonating Gem"
+	quest.7809EB639B5F5309.quest_desc: ["Drop a &bStarmetal Ingot&r and hit it with the &bStarmetal Chisel&r to get &bStardust&r. The ingot usually breaks, so bring plenty.\\n\\nAlmost everything from here on uses it."]
+	quest.7809EB639B5F5309.title: "Stardust"
+	quest.7853A55937D0721F.quest_desc: ["Each &bCrystal Tool&r can be upgraded with a focus of the right constellation. The focus is destroyed.\\n\\n&bPickaxe&r - mines a wide area and can reveal nearby ores\\n&bAxe&r - fells whole trees\\n&bShovel&r - digs whole veins\\n&bSword&r - charges up a slash or a strike from the sky\\n\\nHold &eSneak&r with the axe or shovel to break just one block."]
+	quest.7853A55937D0721F.title: "Iridescent Tools"
+	quest.796D0881086BC4D2.quest_desc: ["&bAquamarine&r is where it all starts. Look along &eriverbeds and shallow shores&r for single blocks of pale &bAquamarine Shale&r sitting in the sand. A stone shovel or better will dig them up."]
+	quest.796D0881086BC4D2.title: "Gifts of the River"
+	quest.7A8AE0A71DF19225.quest_desc: ["Reach &eperk level 20&r."]
+	quest.7A8AE0A71DF19225.title: "It's Honest Work"
+	quest.7D0F5B7A52A97BC3.quest_desc: ["&bAstral Sorcery&r is the magic of starlight. You collect it, turn it into a liquid, shape it into crystals and, in the end, bind it to yourself.\\n\\nMost of the work happens at &enight&r under an open sky, so a clear view of the stars matters more than a big base.\\n\\nThe mod has five stages, and each one opens with a new crafting table. This chapter follows them from left to right."]
+	quest.7D0F5B7A52A97BC3.title: "&bAstral Sorcery"
+	quest.7D7ECA24FE94F105.quest_desc: ["The last upgrade uses everything you've built:\\n\\n- All &efive basic lumen&r from nearby arrays\\n- &dArmara&r starlight sent through your links\\n- An &dArmara&r focus, which won't survive\\n- &bStardust&r and powders thrown on the ground\\n- &bLiquid Starlight&r in chalices\\n- A &bCelestial Crystal&r\\n\\nFew recipes need this altar, but they are the best in the mod."]
+	quest.7D7ECA24FE94F105.title: "&bIridescent Crafting Altar"
+	quest.7E248CD86E25EF8C.quest_desc: ["These refined stars move you straight to a new constellation and let you &ekeep all your perk experience&r. You choose your perks again on the new path.\\n\\nYou need to have discovered the constellation first."]
+	quest.7E248CD86E25EF8C.title: "A Gentler Change"
+	quest.7F0D0A30AF03A24B.quest_desc: ["Hit an &dArtifact&r on the ground with a &bStarmetal Chisel&r to knock off a shard. Combine enough shards with &bStardust&r and &bAquamarine&r into an &bAkashic Singularity&r.\\n\\nThen keep right-clicking it until it has given up everything inside."]
+	quest.7F0D0A30AF03A24B.title: "Everything Inside"
+	task.11CB9CC8FE3FDED1.title: "Bind lumen to an item"
+	task.298E30D84C6D000F.title: "Any Crystal Tool"
+	task.318125E462D7A0A2.title: "Any Refined Shifting Star"
+	task.3370285243749A0C.title: "Enhance an item with an Artifact"
+	task.42EC2F7C2AA1AA20.title: "Any Iridescent Tool"
+	task.4B4B3430E2109E4D.title: "Any Dynamism Gem"
+	task.4D68B01E3BF9BFC3.title: "Any Constellation Flower"
+	task.502B3C62BEA15938.title: "Look up"
+	task.5AD0A939DAAF3415.title: "Any Starlight Focus Crystal"
+}
