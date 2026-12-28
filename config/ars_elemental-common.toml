@@ -114,6 +114,36 @@ frame_skip_recipe = false
 	# Range: > 1
 	chainLensLimit = 15
 
-[Mobs-Disabled]
+["Hexlicht Disenchanting"]
+	#How much source hexlicht consume to attempt enchantment extraction. Base value is multiplied by enchantment level and doubled for treasure enchantments
+	# Default: 500
+	# Range: 1 ~ 1000000
+	disenchantBaseCost = 500
+	#How much each soul fracture reduce the success chance of enchantment extraction.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	soul_fracture_penalty = 0.25
+	#How much missing durability percentage reduce the success chance of enchantment extraction.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	durability_penalty = 0.25
+	#Minimum success chance guaranteed despite the penalties on the item
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	minimum_success_rate = 0.15
+	#In case of failure with durability loss, how much max durability is consumed from the item.
+	# Default: 0.33
+	# Range: 0.0 ~ 1.0
+	durability_loss_failure = 0.33
+	#In case of failure, first to roll. Chance for the item to be destroyed and turned into experience gems
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	destroyed_failure_chance = 0.5
+	#In case of failure, second to roll, leftover chances end up in cursed books. Chance for the enchantment to be lost and the item damaged.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	durability_loss_failure_chance = 0.3
+
+[Mobs]
 	#If true, the wandering mages will target players too, unless they wear the focus of the same school.
 	magesAggro = true

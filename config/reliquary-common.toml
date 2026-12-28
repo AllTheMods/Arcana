@@ -4,6 +4,10 @@ chestLootEnabled = true
 dropCraftingRecipesEnabled = false
 #Whether mobs drop the Reliquary mob drops. This won't remove mob drop items from registry and replace them with something else, but allows to turn off the additional drops when mobs are killed by player. If this is turned off the mob drop crafting recipes turned on by the other setting can be used.
 mobDropsEnabled = true
+#Internal config migration version. Do not change manually.
+# Default: 0
+# Range: > 0
+configVersion = 2
 
 #Disable sections of the mod
 [disable]
@@ -68,11 +72,11 @@ mobDropsEnabled = true
 	[items.destructionCatalyst]
 		#List of mundane blocks the catalyst will break
 		mundaneBlocks = ["minecraft:dirt", "minecraft:coarse_dirt", "minecraft:podzol", "minecraft:mycelium", "minecraft:grass_block", "minecraft:gravel", "minecraft:cobblestone", "minecraft:stone", "minecraft:granite", "minecraft:diorite", "minecraft:andesite", "minecraft:sand", "minecraft:sandstone", "minecraft:snow", "minecraft:soul_sand", "minecraft:netherrack", "minecraft:end_stone", "minecraft:deepslate", "minecraft:tuff"]
-		#Number of gunpowder it costs per catalyst use
+		#Charge points consumed per catalyst use
 		# Default: 3
 		# Range: 0 ~ 10
 		gunpowderCost = 3
-		#Number of gunpowder that gets added to catalyst per one that's consumed from player's inventory
+		#Charge points supplied by each gunpowder consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		gunpowderWorth = 1
@@ -98,15 +102,15 @@ mobDropsEnabled = true
 
 	#Ender Staff settings
 	[items.enderStaff]
-		#Number of ender pearls per use
+		#Charge points consumed per use
 		# Default: 1
 		# Range: 0 ~ 3
 		enderPearlCastCost = 1
-		#Number of ender pearls per teleportation to the wraith node
+		#Charge points consumed per teleportation to the wraith node
 		# Default: 1
 		# Range: 0 ~ 3
 		enderPearlNodeWarpCost = 1
-		#Number of ender pearls that get added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each ender pearl consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 10
 		enderPearlWorth = 1
@@ -136,11 +140,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		snowballLimit = 250
-		#Number of snowballs it costs when the staff is used
+		#Charge points consumed per staff use
 		# Default: 1
 		# Range: 0 ~ 3
 		snowballCost = 1
-		#Number of snowballs that get added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each snowball consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		snowballWorth = 1
@@ -170,11 +174,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		boneMealLimit = 250
-		#Number of bonemeal consumed per use
+		#Charge points consumed per use
 		# Default: 1
 		# Range: 0 ~ 3
 		boneMealCost = 1
-		#Number of bonemeal that gets added to the rod per one that's consumed from player's inventory
+		#Charge points supplied by each bonemeal consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		boneMealWorth = 1
@@ -228,11 +232,11 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		snowballLimit = 250
-		#Number of snowballs it costs when the rod is used
+		#Charge points consumed per rod use
 		# Default: 1
 		# Range: 0 ~ 3
 		snowballCost = 1
-		#Number of snowballs that get added to the rod per one that's consumed from player's inventory
+		#Charge points supplied by each snowball consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		snowballWorth = 1
@@ -296,11 +300,11 @@ mobDropsEnabled = true
 	[items.midasTouchstone]
 		#Gold items that can be repaired by the touchstone
 		goldItems = []
-		#Number of glowstone that the repair costs
+		#Charge points consumed per repair
 		# Default: 1
 		# Range: 0 ~ 3
 		glowstoneCost = 1
-		#Number of glowstone that gets added to the touchstone per one in player's inventory
+		#Charge points supplied by each glowstone dust consumed from the player's inventory
 		# Default: 4
 		# Range: 1 ~ 12
 		glowstoneWorth = 4
@@ -331,8 +335,8 @@ mobDropsEnabled = true
 		# Default: 21
 		# Range: 10 ~ 100
 		pedestalRange = 21
-		#List of hostile entities that are not supposed to have mob charms registered for them
-		entityBlockList = ["minecraft:ender_dragon", "minecraft:wither"]
+		#List of hostile entities or entity tags that are not supposed to have dynamically registered mob charms. Prefix tags with '#', for example '#reliquary:not_charmable'.
+		entityBlockList = ["#reliquary:not_charmable"]
 
 	#Mob Charm Fragment Settings
 	[items.mobCharmFragment]
@@ -376,15 +380,15 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		fireChargeLimit = 250
-		#Number of fire charges used when the staff is fired
+		#Fire charge points consumed when the staff is fired
 		# Default: 1
 		# Range: 0 ~ 3
 		fireChargeCost = 1
-		#Number of fire charges that get added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each fire charge consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		fireChargeWorth = 1
-		#Number of fire charges added to the staff per one that was shot by ghast and gets absorbed by the staff
+		#Fire charge points supplied by each absorbed ghast fireball
 		# Default: 1
 		# Range: 0 ~ 3
 		ghastAbsorbWorth = 1
@@ -392,15 +396,15 @@ mobDropsEnabled = true
 		# Default: 250
 		# Range: 0 ~ 9999
 		blazePowderLimit = 250
-		#Number of blaze powder used when staff is fired
+		#Blaze powder charge points consumed when staff is fired
 		# Default: 1
 		# Range: 0 ~ 3
 		blazePowderCost = 1
-		#Number of blaze powder that gets added to the staff per one that's consumed from player's inventory
+		#Charge points supplied by each blaze powder consumed from the player's inventory
 		# Default: 1
 		# Range: 1 ~ 3
 		blazePowderWorth = 1
-		#Number of blaze powder added to the staff per one fireball that was shot by blaze and gets absorbed by the staff
+		#Blaze powder charge points supplied by each absorbed blaze fireball
 		# Default: 1
 		# Range: 0 ~ 3
 		blazeAbsorbWorth = 1
@@ -411,15 +415,15 @@ mobDropsEnabled = true
 		# Default: 300
 		# Range: > 0
 		chargeLimit = 30000
-		#Number of feathers used when the rending gale is cast in flight mode
+		#Charge points consumed per use tick in flight, push and pull modes
 		# Default: 1
 		# Range: 0 ~ 3
 		castChargeCost = 1
-		#Number of feathers used to cast a lightning bolt
+		#Charge points consumed to cast a lightning bolt
 		# Default: 100
 		# Range: 0 ~ 250
 		boltChargeCost = 100
-		#Number of feathers that get added to the rending gale per one that's consumed from player's inventory
+		#Charge points supplied by each feather consumed from the player's inventory
 		# Default: 100
 		# Range: 1 ~ 250
 		chargeFeatherWorth = 100
@@ -437,14 +441,18 @@ mobDropsEnabled = true
 		# Default: 30
 		# Range: 10 ~ 100
 		pedestalFlightRange = 30
-		#Cost per second of buffing players with flight
+		#Charge points consumed per second of buffing players with flight
 		# Default: 2
 		# Range: 1 ~ 20
 		pedestalCostPerSecond = 2
-		#List of entities that are banned from being pushed by the Rending Gale
+		#Deprecated; use pushableEntitiesBlockList instead. This value is copied once during migration and later changes are ignored. Removal planned in 26.3.
 		pushableEntitiesBlacklist = []
-		#List of projectiles that are banned from being pushed by the Rending Gale
+		#Deprecated; use pushableProjectilesBlockList instead. This value is copied once during migration and later changes are ignored. Removal planned in 26.3.
 		pushableProjectilesBlacklist = []
+		#List of entities or entity tags that cannot be pushed by the Rending Gale. Prefix tags with '#', for example '#reliquary:not_pushable_by_rending_gale'.
+		pushableEntitiesBlockList = ["#reliquary:not_pushable_by_rending_gale"]
+		#List of projectiles or entity tags that cannot be pushed by the Rending Gale. Prefix tags with '#', for example '#reliquary:not_pushable_by_rending_gale'.
+		pushableProjectilesBlockList = ["#reliquary:not_pushable_by_rending_gale"]
 
 	#Rod of Lyssa settings
 	[items.rodOfLyssa]
@@ -466,13 +474,15 @@ mobDropsEnabled = true
 		angerOnStealFailure = true
 		#Allows switching stealing from player on and off
 		stealFromPlayers = false
-		#List of entities on which lyssa rod doesn't work - full registry name is required here
+		#List of entities or entity tags on which the Rod of Lyssa does not work. Prefix tags with '#', for example '#reliquary:immune_to_rod_of_lyssa'.
 		entityBlockList = ["minecraft:villager", "minecraft:wandering_trader", "ars_nouveau:wilden_boss", "cataclysm:ancient_remnant", "cataclysm:ender_guardian", "cataclysm:ignis", "cataclysm:maledictus", "cataclysm:netherite_monstrosity", "cataclysm:scylla", "cataclysm:the_harbinger", "cataclysm:the_leviathan", "eternal_starlight:lunar_monstrosity", "eternal_starlight:solar_creeper", "eternal_starlight:starlight_golem", "eternal_starlight:the_gatekeeper", "gametechbcs_spellbooks:hard_dead_king", "irons_spellbooks:dead_king", "irons_spellbooks:fire_boss", "minecraft:ender_dragon", "minecraft:wither", "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:frostmaw", "mowziesmobs:sculptor", "mowziesmobs:umvuthi", "primalmagick:inner_demon", "the_bumblezone:cosmic_crystal_entity", "twilightforest:alpha_yeti", "twilightforest:hydra", "twilightforest:knight_phantom", "twilightforest:lich", "twilightforest:minoshroom", "twilightforest:naga", "twilightforest:plateau_boss", "twilightforest:snow_queen", "twilightforest:ur_ghast", "undergarden:forgotten_guardian"]
 
 	#Seeker Shot settings
 	[items.seekerShot]
-		#Entities that are banned from being tracked by seeker shot
+		#Deprecated; use huntableEntitiesBlockList instead. This value is copied once during migration and later changes are ignored. Removal planned in 26.3.
 		huntableEntitiesBlacklist = []
+		#Entities or entity tags that cannot be tracked by Seeker Shot. Prefix tags with '#', for example '#reliquary:not_huntable_by_seeker_shot'.
+		huntableEntitiesBlockList = ["#reliquary:not_huntable_by_seeker_shot"]
 
 	#Sojourner Staff settings
 	[items.sojournerStaff]
@@ -566,10 +576,14 @@ mobDropsEnabled = true
 		pushRadius = 5
 		#Whether the torch can push projectiles
 		canPushProjectiles = false
-		#List of entities that are banned from being pushed by the torch
+		#Deprecated; use pushableEntitiesBlockList instead. This value is copied once during migration and later changes are ignored. Removal planned in 26.3.
 		pushableEntitiesBlacklist = []
-		#List of projectiles that are banned from being pushed by the torch
+		#Deprecated; use pushableProjectilesBlockList instead. This value is copied once during migration and later changes are ignored. Removal planned in 26.3.
 		pushableProjectilesBlacklist = []
+		#List of entities or entity tags that cannot be pushed by the torch. Prefix tags with '#', for example '#reliquary:ignored_by_interdiction_torch'.
+		pushableEntitiesBlockList = ["#reliquary:ignored_by_interdiction_torch"]
+		#List of projectiles or entity tags that cannot be pushed by the torch. Prefix tags with '#', for example '#reliquary:ignored_by_interdiction_torch'.
+		pushableProjectilesBlockList = ["#reliquary:ignored_by_interdiction_torch"]
 
 	#Pedestal related settings
 	[blocks.pedestal]

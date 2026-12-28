@@ -5,7 +5,7 @@
 		ALARM_BARRIER_MANA_COST = 1
 		#This is how often the boundary drains mana
 		# Default: 10
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		ALARM_BARRIER_MANA_CYCLE = 10
 		#This is the range of the boundary
 		# Default: 10
@@ -13,7 +13,7 @@
 		ALARM_BARRIER_RADIUS = 10
 		#This is how often the boundary does it's thing
 		# Default: 20
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		ALARM_BARRIER_CYCLE = 20
 		#Messages are sent to Action Bar as opposed to the Chat window
 		ALARM_ACTION_BAR_MESSAGES = false
@@ -25,7 +25,7 @@
 		DISPLACEMENT_BARRIER_MANA_COST = 1
 		#This is how often the boundary drains mana
 		# Default: 5
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		DISPLACEMENT_BARRIER_MANA_CYCLE = 5
 		#This is the range of the boundary
 		# Default: 11
@@ -33,7 +33,7 @@
 		DISPLACEMENT_BARRIER_RADIUS = 11
 		#This is how often the boundary does it's thing
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		DISPLACEMENT_BARRIER_CYCLE = 4
 
 	[boundary."drain life"]
@@ -47,7 +47,7 @@
 		DRAIN_LIFE_AFFECTED_LIMIT = 100000
 		#This is how often the boundary drains mana
 		# Default: 1
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		DRAIN_LIFE_BARRIER_MANA_CYCLE = 1
 		#This is the range of the boundary
 		# Default: 10
@@ -55,7 +55,7 @@
 		DRAIN_LIFE_BARRIER_RADIUS = 10
 		#This is how often the boundary does it's thing
 		# Default: 20
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		DRAIN_LIFE_BARRIER_CYCLE = 20
 		#This is whether the boundary ignores hunger when refilling
 		DRAIN_LIFE_IGNORE_HUNGER = false
@@ -85,7 +85,7 @@
 		GRAVITY_BARRIER_MANA_COST = 1
 		#This is how often the boundary drains mana
 		# Default: 2
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		GRAVITY_BARRIER_MANA_CYCLE = 2
 		#This is the range of the boundary
 		# Default: 10
@@ -93,7 +93,7 @@
 		GRAVITY_BARRIER_RADIUS = 10
 		#This is how often the boundary does it's thing
 		# Default: 1
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		GRAVITY_BARRIER_CYCLE = 1
 		#This is a multiplicative inrease in downward velocity
 		# Default: 1.4
@@ -125,7 +125,7 @@
 		TANGIBLE_BARRIER_MANA_COST = 1
 		#This is how often the boundary drains mana
 		# Default: 3
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		TANGIBLE_BARRIER_MANA_CYCLE = 3
 		#This is the range of the boundary
 		# Default: 10
@@ -133,13 +133,13 @@
 		TANGIBLE_BARRIER_RADIUS = 10
 		#This is how often the boundary does it's thing
 		# Default: 20
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		TANGIBLE_BARRIER_CYCLE = 20
 
 	[displacement.ascension]
 		#This is how often the circle checks for things to teleport
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		ASCENSION_BLOCK_CYCLE = 4
 		#This is the cost of using the scroll (also the cost per teleport if not a scroll)
 		# Default: 30
@@ -149,7 +149,7 @@
 	[displacement.equivalent]
 		#This is how often the circle checks for things to teleport
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		EQUIVALENT_DISPLACEMENT_BLOCK_CYCLE = 4
 		#This is the cooldown between teleports (so you don't get shot back and forth rapidly)
 		# Default: 40
@@ -185,7 +185,7 @@
 	[displacement.ordered]
 		#This is how often the circle checks for things to teleport
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		ORDERED_DISPLACEMENT_BLOCK_CYCLE = 4
 		#This is the cooldown between teleports (so you don't get shot back and forth rapidly)
 		# Default: 15
@@ -217,7 +217,7 @@
 		SCRYING_DURATION = 1200
 		#This is how often a Scrying tile entity will send updates
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		SCRYING_BLOCK_CYCLE = 4
 		#This is whether the scrying circle can scry non players
 		SCRY_NON_PLAYERS = true
@@ -251,7 +251,7 @@
 		TREASURY_PROJECTION_GAUNTLET_MANA_COST = 120
 		#This is the delay between projectiles of the gauntlet
 		# Default: 10
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		TREASURY_PROJECTION_COOLDOWN = 10
 		#This is the cost per chain when using the gauntlet in Chains mode
 		# Default: 120
@@ -259,11 +259,11 @@
 		TREASURY_PROJECTION_CHAINS_MANA_COST = 120
 		#This is the delay between chains of the gauntlet in Chains mode
 		# Default: 10
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		TREASURY_PROJECTION_CHAINS_COOLDOWN = 10
 		#How many initial chains to spawn
 		# Default: 16
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 120
 		TREASURY_PROJECTION_CHAINS_COUNT = 16
 		#How much damage chains do on contact
 		# Default: 1.0
@@ -275,7 +275,7 @@
 		TREASURY_PROJECTION_AOE_MANA_COST = 120
 		#This is the delay between weapons of the gauntlet in AOE mode
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		TREASURY_PROJECTION_AOE_COOLDOWN = 4
 		#This is the max distance between the target and the projectile spawn
 		# Default: 20
@@ -291,7 +291,7 @@
 		TREASURY_PROJECTION_SPEED = 30.0
 		#Ignore whitelist; allow everything
 		TREASURY_PROJECTION_ALLOW_ALL = false
-		#Ignore whitelist & blacklist; allow everything
+		#Disable the default equipment categories; the whitelist and ALLOW_ALL can still allow items, and the blacklist always rejects them
 		TREASURY_PROJECTION_DENY_ALL = false
 		#A list of additional registry names which will be considered for selection in Treasury Projection
 		TREASURY_PROJECTION_WHITELIST = []
@@ -303,7 +303,7 @@
 		TREASURY_PROJECTION_SPEED_INCREASE_PER_SWORD = 1.0
 		#Treasury Projection Speed Minimum
 		# Default: 10.0
-		# Range: 0.0 ~ 100000.0
+		# Range: 1.0 ~ 100000.0
 		TREASURY_PROJECTION_SPEED_MIN = 10.0
 		#Treasury Projection Cooldown Increase Per Available Sword
 		# Default: 1.0
@@ -311,11 +311,11 @@
 		TREASURY_PROJECTION_COOLDOWN_INCREASE_PER_SWORD = 1.0
 		#Treasury Projection Cooldown Minimum
 		# Default: 3.0
-		# Range: 0.0 ~ 100000.0
+		# Range: 1.0 ~ 100000.0
 		TREASURY_PROJECTION_COOLDOWN_MIN = 3.0
 		#Treasury Projection AOE Mode Max Spawns Per Tick
 		# Default: 3.0
-		# Range: 0.0 ~ 100000.0
+		# Range: 1.0 ~ 100000.0
 		TREASURY_PROJECTION_AOE_MAX_SPAWNS = 3.0
 		#Treasury Projection AOE Mode Swords Per Spawn
 		# Default: 5.0
@@ -345,21 +345,17 @@
 		# Default: 4000
 		# Range: 0 ~ 100000000
 		MARBLE_MANA_COST = 4000
-		#If you have dimension conflicts, change this to something else
-		# Default: -1
-		# Range: -1000000 ~ 100000000
-		MARBLE_DIMENSION = -1
 		#Durability of swords spawned in the Marble Dimension
 		# Default: 3
 		# Range: 0 ~ 100000000
 		MARBLE_DIMENSION_DURABILITY = 3
 		#Distance between swords spawned in the Marble Dimension
 		# Default: 13
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		MARBLE_DIMENSION_SPAWN_RATE = 13
 		#Probability of sword spawn
 		# Default: 0.8
-		# Range: 0.0 ~ 1.0E8
+		# Range: 0.0 ~ 1.0
 		MARBLE_DIMENSION_SPAWN_CHANCE = 0.8
 		#These will spawn in the Reality Marble as entities.. No guarantees on functionality if you change this.
 		MARBLE_SWORD_SPAWN_LIST = ["minecraft:iron_sword", "minecraft:diamond_sword", "minecraft:stone_sword"]
@@ -409,7 +405,7 @@
 		POWER_CONSOLIDATION_LAKE_MANA_COST = 30
 		#This is how often the lake does it's thing to make a lake
 		# Default: 20
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		POWER_CONSOLIDATION_LAKE_CYCLE = 20
 		#This is the max radius of the lake
 		# Default: 12
@@ -695,7 +691,7 @@
 		NOBU_MAX_GUNS = 20
 		#Nobu Spawn And Fire Freq
 		# Default: 2
-		# Range: 0 ~ 10000000
+		# Range: 1 ~ 10000000
 		NOBU_SPAWN_AND_FIRE_FREQ = 2
 		#Nobu Enabled
 		NOBU_ENABLED = true
@@ -777,13 +773,13 @@
 		ALCHEMICAL_GRASS_CLASS = ["minecraft:grass_block", "minecraft:mycelium"]
 		#This is a list of blocks available in the fluid-class exchange.
 		ALCHEMICAL_FLUID_CLASS = ["minecraft:lava", "minecraft:water"]
-		#This is a list of blocks available in the moving-fluid-class exchange.
-		ALCHEMICAL_MOVING_FLUID_CLASS = []
+		#This is an empty-by-default user-defined exchange class for arbitrary blocks and block tags.
+		ALCHEMICAL_WILDCARD_CLASS = []
 
 	[exchange.catalyst]
 		#This is how often the circle checks for catalysts on top to change
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		CATALYST_EXCHANGE_BLOCK_CYCLE = 4
 		#This is the cost for each catalyst exchanged by the circle
 		# Default: 50
@@ -803,7 +799,7 @@
 	[exchange.durability]
 		#This is how often the circle restores mana
 		# Default: 20
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		DURABILITY_EXCHANGE_BLOCK_CYCLE = 20
 		#This is the limit on mana restored per cycle
 		# Default: 10
@@ -845,7 +841,7 @@
 		CONTRACT_MANA_COST = 10
 		#This is how often the block checks for players on top of it
 		# Default: 4
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		CONTRACT_BLOCK_CYCLE = 4
 		#This is the max distance between contract circles.
 		# Default: 10
@@ -939,7 +935,7 @@
 		MYSTIC_STAFF_AOE_SIZE = 4
 		#Delay between firing on AOE Mode of Explosion Staff
 		# Default: 3
-		# Range: 0 ~ 10000000
+		# Range: 1 ~ 10000000
 		MYSTIC_STAFF_AOE_DELAY = 3
 
 	[mystic.beam]
@@ -1013,7 +1009,7 @@
 		# Default: 3.0
 		# Range: 0.0 ~ 1.0E8
 		AUTHORITY_DAMAGE_TO_OTHER = 3.0
-		#This is the slowdown factor when a punched thing hits a wall. Lower is slower
+		#Reserved setting; extra slowdown after breaking blocks is currently disabled
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0E8
 		AUTHORITY_BREAK_SLOW_DOWN_FACTOR = 0.5
@@ -1049,12 +1045,12 @@
 		# Default: 30
 		# Range: 0 ~ 100000000
 		HEAVENS_CUP_NETWORK_DISTANCE = 30
-		#Iterations per tick for Heavens Cup
-		# Default: 10
-		# Range: 0 ~ 100000000
-		HEAVENS_CUP_MAX_ITERS = 10
 		#List of effects, in order, achievable by the cup of heaven
 		HEAVENS_CUP_EFFECTS = ["poison", "weakness", "blindness", "slowness", "wither", "levitation"]
+		#Number of Cup network nodes processed per traversal work step
+		# Default: 10
+		# Range: 1 ~ 100000000
+		HEAVENS_CUP_BATCH_SIZE = 10
 
 	[eyes.clairvoyance]
 		#This is the cost of using the scroll
@@ -1133,11 +1129,11 @@
 		DEATH_COLLECTION_REVIVE_VALUE = 12.0
 		#Max Souls possible for Death Collection
 		# Default: 1.0E7
-		# Range: -1.0E7 ~ 1.0E7
+		# Range: 0.0 ~ 1.0E7
 		DEATH_COLLECTION_MAX = 1.0E7
 		#Mana drained per soul held
 		# Default: 1.0
-		# Range: -1.0E7 ~ 1.0E7
+		# Range: 0.0 ~ 1.0E7
 		DEATH_COLLECTION_DRAIN_PER_SOUL = 1.0
 		#Souls drain with negative mana regen
 		DEATH_COLLECTION_NEGATIVE_REGEN_PUNISHMENT = true
@@ -1157,11 +1153,11 @@
 		BLACK_FLAME_RANGE_FROM_USER = 30
 		#Something is lit on fire every this many ticks, from the player's eyes
 		# Default: 1
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		BLACK_FLAME_IGNITION_TICKS = 1
 		#How often flames do an update (in ticks)
 		# Default: 1
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		BLACK_FLAME_UPDATE_TICKS = 1
 		#Control the speed at which flames die (number between 0 and 3, probably)
 		# Default: 6
@@ -1199,7 +1195,7 @@
 		LEY_FLAT = false
 		#How far away ley points are from each other
 		# Default: 300
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		LEY_DISTANCE = 300
 		#An offset in case you don't want 0,0 to be a leyline
 		# Default: 0
@@ -1253,7 +1249,7 @@
 		SUMMON_FAMILIAR_MANA_COST = 200
 		#How often the familiar tries to talk to you
 		# Default: 400
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		FAMILIAR_REPORT_SURROUNDINGS_TIME = 400
 		#How much health the familiar has
 		# Default: 10
@@ -1261,12 +1257,16 @@
 		FAMILIAR_HEALTH = 10
 		#The chance that a familiar will complain about being hurt.
 		# Default: 0.3
-		# Range: 0.0 ~ 1.0E8
+		# Range: 0.0 ~ 1.0
 		FAMILIAR_OUCH_CHANCE = 0.3
 		#Messages are sent to Action Bar as opposed to the Chat window
 		FAMILIAR_ACTION_BAR_MESSAGES = false
 		#Familiar chunk loads
 		FAMILIAR_CHUNKLOADS = true
+		#How far from the familiar interesting blocks are highlighted
+		# Default: 8
+		# Range: 1 ~ 64
+		FAMILIAR_INTERESTING_BLOCK_RENDER_RANGE = 8
 
 	[familiar."butterfly effect"]
 		#This is the cost of using the scroll
@@ -1335,7 +1335,7 @@
 		RIPPER_FOG_RANGE = 20
 		#Ripper Fog Distance
 		# Default: 5
-		# Range: 0 ~ 100000000
+		# Range: 1 ~ 100000000
 		RIPPER_FOG_DISTANCE = 5
 		#Ripper Invis Cooldown
 		# Default: 40
@@ -1573,7 +1573,7 @@
 		CHARACTER_RATIO_POINTS = 10
 		#William Plethora Frequency in Ticks
 		# Default: 100
-		# Range: 0 ~ 10000
+		# Range: 1 ~ 10000
 		WILLIAM_PLETHORA_FREQUENCY = 100
 		#William Nearby Mana Range
 		# Default: 30
@@ -1665,7 +1665,7 @@
 	MAX_MANA_CAP = 200000
 	#How much mana is spent before it increases
 	# Default: 100
-	# Range: 0 ~ 100000000
+	# Range: 1 ~ 100000000
 	MANA_UP_COUNTER = 100
 	#Mana required for increase, as a percentage of the max mana
 	# Default: 0.0

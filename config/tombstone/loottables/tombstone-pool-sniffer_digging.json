@@ -10,21 +10,11 @@
         }
       ],
       "name": "tombstone:grave_dust",
-      "weight": 10,
-      "type": "minecraft:item"
-    },
-    {
-      "functions": [
-        {
-          "function": "tombstone:check_enabled"
-        }
-      ],
-      "name": "tombstone:ritual_flute",
       "weight": 5,
       "type": "minecraft:item"
     },
     {
-      "weight": 85,
+      "weight": 95,
       "type": "minecraft:empty"
     }
   ]

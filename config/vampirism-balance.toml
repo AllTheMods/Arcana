@@ -250,10 +250,6 @@
 		# Default: 0.15
 		# Range: 0.0 ~ 3.0
 		speedBoost = 0.15
-		#Damage added to base damage
-		# Default: 1.0
-		# Range: 0.0 ~ 10.0
-		smallAttackDamageModifier = 1.0
 		#Reduced percentage of the downed timer required to resurrect
 		# Default: 0.5
 		# Range: 0.0 ~ 1024.0

@@ -20,16 +20,6 @@
     {
       "functions": [
         {
-          "function": "tombstone:check_enabled"
-        }
-      ],
-      "name": "tombstone:ritual_flute",
-      "weight": 30,
-      "type": "minecraft:item"
-    },
-    {
-      "functions": [
-        {
           "function": "tombstone:delayed_nbt_loot"
         }
       ],
@@ -76,7 +66,7 @@
     {
       "functions": [
         {
-          "type": "WEAPON",
+          "type": "weapon",
           "enchanted_chance": 50,
           "random_enchantability": 60,
           "function": "tombstone:enchanted_equipment"
@@ -89,7 +79,7 @@
     {
       "functions": [
         {
-          "type": "TOOL",
+          "type": "tool",
           "enchanted_chance": 50,
           "random_enchantability": 60,
           "function": "tombstone:enchanted_equipment"
@@ -102,7 +92,7 @@
     {
       "functions": [
         {
-          "type": "ARMOR",
+          "type": "armor",
           "enchanted_chance": 50,
           "random_enchantability": 60,
           "function": "tombstone:enchanted_equipment"

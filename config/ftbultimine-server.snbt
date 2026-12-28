@@ -16,6 +16,10 @@
 		# Range: 0.0 ~ 20000.0
 		experience_per_block: 0.0d
 		
+		# If true, ultimining operations will never mine outside the world border, if one is set
+		# Default: true
+		limit_to_world_border: true
+		
 		# Max amount of blocks that can be ultimined at once
 		# If FTB Ranks is installed, the 'ftbultimine.max_blocks' ranks node can override this
 		# This value can also be modified with the 'ftbultimine:max_blocks_modifier' entity attribute
@@ -81,7 +85,9 @@
 		# Default: ["*"]
 		merge_tags_shaped: ["*"]
 		
-		# This will stop mining if tool reaches X durability. It's possible this won't work with some modded tools if they use non-standard durability handling.
+		# This will stop mining if tool reaches X durability.
+		# It's possible this won't work with some modded tools if they use non-standard durability handling.
+		# Also applies to farmland tilling, axe stripping and shovel flattening operations.
 		# Default: 0
 		# Range: 0 ~ 100
 		prevent_tool_break: 0

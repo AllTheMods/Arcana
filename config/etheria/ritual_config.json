@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "info": {
     "etheria:ice_crystal": {
       "id": "etheria:ice_crystal",
@@ -16,6 +17,23 @@
       "ritualDifficulty": "EASY",
       "result": "CREATE_ITEM",
       "resultItem": "etheria:ice_crystal"
+    },
+    "etheria:wind_dust": {
+      "id": "etheria:wind_dust",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:raw_iron_block\"}",
+      "ingredients": {
+        "item.minecraft.gunpowder_1": "{\"item\":\"minecraft:gunpowder\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:wind_dust"
     },
     "etheria:flame_fragment": {
       "id": "etheria:flame_fragment",
@@ -44,10 +62,30 @@
       "mainIngredient": "{\"item\":\"etheria:ether_crystal\"}",
       "ingredients": {},
       "runes": {},
-      "element": "ETHER",
+      "element": "ENIGMA",
       "ritualDifficulty": "ADVANCED",
       "result": "ENIGMA",
       "resultItem": "etheria:enigma_orb"
+    },
+    "etheria:crystal_hymn": {
+      "id": "etheria:crystal_hymn",
+      "requiredLevel": 0,
+      "requiredEther": 120,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:writable_book\"}",
+      "ingredients": {
+        "item.etheria.frozen_star_3": "{\"item\":\"etheria:frozen_star\"}",
+        "item.etheria.ice_crystal_2": "{\"item\":\"etheria:ice_crystal\"}",
+        "item.etheria.ice_shard_1": "{\"item\":\"etheria:ice_shard\"}",
+        "item.etheria.essence_ether_4": "{\"item\":\"etheria:essence_ether\"}"
+      },
+      "runes": {},
+      "element": "CRYO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:crystal_hymn"
     },
     "etheria:frozen_star": {
       "id": "etheria:frozen_star",
@@ -66,46 +104,67 @@
       "result": "CREATE_ITEM",
       "resultItem": "etheria:frozen_star"
     },
-    "etheria:ether_fragment": {
-      "id": "etheria:ether_fragment",
+    "cryo_emblem": {
+      "id": "cryo_emblem",
       "requiredLevel": 0,
-      "requiredEther": 40,
+      "requiredEther": 50,
       "isEnigma": false,
       "crashChance": 0.0,
       "description": "",
-      "mainIngredient": "{\"item\":\"etheria:ether_core\"}",
+      "mainIngredient": "{\"item\":\"etheria:elemental_emblem\"}",
       "ingredients": {
-        "item.etheria.ether_shard_6": "{\"item\":\"etheria:ether_shard\"}",
-        "block.etheria.ether_block_2": "{\"item\":\"etheria:ether_block\"}",
-        "block.etheria.ether_block_8": "{\"item\":\"etheria:ether_block\"}",
-        "item.etheria.ether_shard_1": "{\"item\":\"etheria:ether_shard\"}",
-        "block.etheria.ether_block_5": "{\"item\":\"etheria:ether_block\"}",
-        "item.etheria.ether_shard_3": "{\"item\":\"etheria:ether_shard\"}",
-        "item.etheria.ether_shard_4": "{\"item\":\"etheria:ether_shard\"}",
-        "block.etheria.ether_block_7": "{\"item\":\"etheria:ether_block\"}"
+        "item.etheria.ice_shard_1": "{\"item\":\"etheria:ice_shard\"}",
+        "block.minecraft.diorite_3": "{\"item\":\"minecraft:diorite\"}",
+        "item.minecraft.blue_dye_4": "{\"item\":\"minecraft:blue_dye\"}",
+        "item.etheria.frost_heart_2": "{\"item\":\"etheria:frost_heart\"}"
       },
       "runes": {},
-      "element": "ETHER",
-      "ritualDifficulty": "BASIC",
-      "result": "CREATE_ITEM",
-      "resultItem": "etheria:ether_fragment"
+      "element": "CRYO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "EMBLEM",
+      "resultItem": "etheria:elemental_emblem"
     },
-    "etheria:emberite": {
-      "id": "etheria:emberite",
+    "aero_emblem": {
+      "id": "aero_emblem",
       "requiredLevel": 0,
-      "requiredEther": 20,
+      "requiredEther": 50,
       "isEnigma": false,
       "crashChance": 0.0,
       "description": "",
-      "mainIngredient": "{\"item\":\"minecraft:basalt\"}",
+      "mainIngredient": "{\"item\":\"etheria:elemental_emblem\"}",
       "ingredients": {
-        "item.minecraft.magma_cream_1": "{\"item\":\"minecraft:magma_cream\"}"
+        "item.etheria.aero_lens_1": "{\"item\":\"etheria:aero_lens\"}",
+        "item.etheria.glide_crystal_2": "{\"item\":\"etheria:glide_crystal\"}",
+        "item.minecraft.sugar_4": "{\"item\":\"minecraft:sugar\"}",
+        "item.minecraft.feather_3": "{\"item\":\"minecraft:feather\"}"
       },
       "runes": {},
-      "element": "PYRO",
-      "ritualDifficulty": "EASY",
+      "element": "AERO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "EMBLEM",
+      "resultItem": "etheria:elemental_emblem"
+    },
+    "etheria:resonator_of_source": {
+      "id": "etheria:resonator_of_source",
+      "requiredLevel": 0,
+      "requiredEther": 250,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:gold_ingot\"}",
+      "ingredients": {
+        "item.etheria.grain_of_source_3": "{\"item\":\"etheria:grain_of_source\"}",
+        "item.etheria.enigma_shard_5": "{\"item\":\"etheria:enigma_shard\"}",
+        "item.etheria.tear_of_source_1": "{\"item\":\"etheria:tear_of_source\"}",
+        "item.etheria.grain_of_source_4": "{\"item\":\"etheria:grain_of_source\"}",
+        "item.etheria.tear_of_source_2": "{\"item\":\"etheria:tear_of_source\"}",
+        "item.etheria.enigma_shard_6": "{\"item\":\"etheria:enigma_shard\"}"
+      },
+      "runes": {},
+      "element": "SOURCE",
+      "ritualDifficulty": "ELEMENTARY",
       "result": "CREATE_ITEM",
-      "resultItem": "etheria:emberite"
+      "resultItem": "etheria:resonator_of_source"
     },
     "etheria:ice_shard": {
       "id": "etheria:ice_shard",
@@ -156,10 +215,7 @@
         "item.etheria.flame_fragment_3": "{\"item\":\"etheria:flame_fragment\"}",
         "item.etheria.emberite_5": "{\"item\":\"etheria:emberite\"}"
       },
-      "runes": {
-        "item.etheria.rune_wisdom_2": "etheria:rune_wisdom",
-        "item.etheria.rune_knowledge_1": "etheria:rune_knowledge"
-      },
+      "runes": {},
       "element": "PYRO",
       "ritualDifficulty": "ELEMENTARY",
       "result": "CREATE_ITEM",
@@ -180,14 +236,268 @@
         "item.etheria.frost_heart_3": "{\"item\":\"etheria:frost_heart\"}",
         "item.etheria.frost_heart_4": "{\"item\":\"etheria:frost_heart\"}"
       },
-      "runes": {
-        "item.etheria.rune_wisdom_2": "etheria:rune_wisdom",
-        "item.etheria.rune_knowledge_1": "etheria:rune_knowledge"
-      },
+      "runes": {},
       "element": "CRYO",
       "ritualDifficulty": "ELEMENTARY",
       "result": "CREATE_ITEM",
       "resultItem": "etheria:scroll_cryo"
+    },
+    "etheria:scroll_hydro": {
+      "id": "etheria:scroll_hydro",
+      "requiredLevel": 1,
+      "requiredEther": 45,
+      "isEnigma": false,
+      "crashChance": 10.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:scroll\"}",
+      "ingredients": {
+        "item.etheria.tide_crystal_2": "{\"item\":\"etheria:tide_crystal\"}",
+        "item.etheria.tide_crystal_1": "{\"item\":\"etheria:tide_crystal\"}",
+        "item.etheria.mirror_tear_4": "{\"item\":\"etheria:mirror_tear\"}",
+        "item.etheria.mirror_tear_3": "{\"item\":\"etheria:mirror_tear\"}",
+        "item.etheria.essence_ether_5": "{\"item\":\"etheria:essence_ether\"}"
+      },
+      "runes": {},
+      "element": "HYDRO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:scroll_hydro"
+    },
+    "etheria:ember_grimoire": {
+      "id": "etheria:ember_grimoire",
+      "requiredLevel": 0,
+      "requiredEther": 120,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:writable_book\"}",
+      "ingredients": {
+        "item.etheria.fire_seal_3": "{\"item\":\"etheria:fire_seal\"}",
+        "item.etheria.flame_fragment_1": "{\"item\":\"etheria:flame_fragment\"}",
+        "item.etheria.essence_ether_4": "{\"item\":\"etheria:essence_ether\"}",
+        "item.etheria.thawing_crystal_2": "{\"item\":\"etheria:thawing_crystal\"}"
+      },
+      "runes": {},
+      "element": "PYRO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:ember_grimoire"
+    },
+    "etheria:frost_heart": {
+      "id": "etheria:frost_heart",
+      "requiredLevel": 0,
+      "requiredEther": 30,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:snow_block\"}",
+      "ingredients": {
+        "item.etheria.ice_shard_1": "{\"item\":\"etheria:ice_shard\"}"
+      },
+      "runes": {},
+      "element": "CRYO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:frost_heart"
+    },
+    "etheria:anchor_of_source": {
+      "id": "etheria:anchor_of_source",
+      "requiredLevel": 0,
+      "requiredEther": 1500,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:ether_core\"}",
+      "ingredients": {
+        "item.etheria.enigma_shard_5": "{\"item\":\"etheria:enigma_shard\"}",
+        "item.etheria.tear_of_source_1": "{\"item\":\"etheria:tear_of_source\"}",
+        "item.etheria.grain_of_source_4": "{\"item\":\"etheria:grain_of_source\"}",
+        "item.etheria.tear_of_source_2": "{\"item\":\"etheria:tear_of_source\"}",
+        "block.minecraft.gold_block_7": "{\"item\":\"minecraft:gold_block\"}",
+        "item.etheria.enigma_shard_6": "{\"item\":\"etheria:enigma_shard\"}",
+        "block.minecraft.gold_block_8": "{\"item\":\"minecraft:gold_block\"}",
+        "block.etheria.solar_lotus_3": "{\"item\":\"etheria:solar_lotus\"}"
+      },
+      "runes": {},
+      "element": "SOURCE",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:anchor_of_source"
+    },
+    "etheria:aero_lens": {
+      "id": "etheria:aero_lens",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:amethyst_shard\"}",
+      "ingredients": {
+        "item.etheria.drift_feather_1": "{\"item\":\"etheria:drift_feather\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:aero_lens"
+    },
+    "etheria:enigma_anchor": {
+      "id": "etheria:enigma_anchor",
+      "requiredLevel": 0,
+      "requiredEther": 650,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:ether_core\"}",
+      "ingredients": {
+        "item.etheria.enigma_shard_2": "{\"item\":\"etheria:enigma_shard\"}",
+        "item.etheria.enigma_shard_1": "{\"item\":\"etheria:enigma_shard\"}"
+      },
+      "runes": {},
+      "element": "ENIGMA",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:enigma_anchor"
+    },
+    "pyro_emblem": {
+      "id": "pyro_emblem",
+      "requiredLevel": 0,
+      "requiredEther": 50,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:elemental_emblem\"}",
+      "ingredients": {
+        "item.minecraft.gunpowder_3": "{\"item\":\"minecraft:gunpowder\"}",
+        "item.etheria.flame_fragment_1": "{\"item\":\"etheria:flame_fragment\"}",
+        "item.minecraft.blaze_powder_4": "{\"item\":\"minecraft:blaze_powder\"}",
+        "item.etheria.thawing_crystal_2": "{\"item\":\"etheria:thawing_crystal\"}"
+      },
+      "runes": {},
+      "element": "PYRO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "EMBLEM",
+      "resultItem": "etheria:elemental_emblem"
+    },
+    "etheria:ether_fragment": {
+      "id": "etheria:ether_fragment",
+      "requiredLevel": 0,
+      "requiredEther": 40,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:ether_core\"}",
+      "ingredients": {
+        "item.etheria.ether_shard_6": "{\"item\":\"etheria:ether_shard\"}",
+        "block.etheria.ether_block_2": "{\"item\":\"etheria:ether_block\"}",
+        "block.etheria.ether_block_8": "{\"item\":\"etheria:ether_block\"}",
+        "item.etheria.ether_shard_1": "{\"item\":\"etheria:ether_shard\"}",
+        "block.etheria.ether_block_5": "{\"item\":\"etheria:ether_block\"}",
+        "item.etheria.ether_shard_3": "{\"item\":\"etheria:ether_shard\"}",
+        "item.etheria.ether_shard_4": "{\"item\":\"etheria:ether_shard\"}",
+        "block.etheria.ether_block_7": "{\"item\":\"etheria:ether_block\"}"
+      },
+      "runes": {},
+      "element": "ETHER",
+      "ritualDifficulty": "BASIC",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:ether_fragment"
+    },
+    "etheria:scroll_of_source": {
+      "id": "etheria:scroll_of_source",
+      "requiredLevel": 0,
+      "requiredEther": 850,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:paper\"}",
+      "ingredients": {
+        "item.etheria.congealed_source_5": "{\"item\":\"etheria:congealed_source\"}",
+        "item.etheria.tear_of_source_1": "{\"item\":\"etheria:tear_of_source\"}",
+        "item.etheria.congealed_source_6": "{\"item\":\"etheria:congealed_source\"}",
+        "block.etheria.solar_lotus_4": "{\"item\":\"etheria:solar_lotus\"}",
+        "block.etheria.solar_lotus_3": "{\"item\":\"etheria:solar_lotus\"}",
+        "item.etheria.grain_of_source_2": "{\"item\":\"etheria:grain_of_source\"}"
+      },
+      "runes": {},
+      "element": "SOURCE",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:scroll_of_source"
+    },
+    "etheria:drift_feather": {
+      "id": "etheria:drift_feather",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:feather\"}",
+      "ingredients": {
+        "item.etheria.glide_crystal_1": "{\"item\":\"etheria:glide_crystal\"}"
+      },
+      "runes": {},
+      "element": "ETHER",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:drift_feather"
+    },
+    "etheria:emberite": {
+      "id": "etheria:emberite",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:basalt\"}",
+      "ingredients": {
+        "item.minecraft.magma_cream_1": "{\"item\":\"minecraft:magma_cream\"}"
+      },
+      "runes": {},
+      "element": "PYRO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:emberite"
+    },
+    "etheria:scroll_aero": {
+      "id": "etheria:scroll_aero",
+      "requiredLevel": 1,
+      "requiredEther": 45,
+      "isEnigma": false,
+      "crashChance": 10.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:scroll\"}",
+      "ingredients": {
+        "item.etheria.glide_crystal_1": "{\"item\":\"etheria:glide_crystal\"}",
+        "item.etheria.zephyr_core_5": "{\"item\":\"etheria:zephyr_core\"}",
+        "item.etheria.glide_crystal_2": "{\"item\":\"etheria:glide_crystal\"}",
+        "item.etheria.wind_dust_4": "{\"item\":\"etheria:wind_dust\"}",
+        "item.etheria.wind_dust_3": "{\"item\":\"etheria:wind_dust\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:scroll_aero"
+    },
+    "enigma_emblem": {
+      "id": "enigma_emblem",
+      "requiredLevel": 0,
+      "requiredEther": 50,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:elemental_emblem\"}",
+      "ingredients": {
+        "item.minecraft.gold_ingot_2": "{\"item\":\"minecraft:gold_ingot\"}",
+        "item.minecraft.gold_ingot_3": "{\"item\":\"minecraft:gold_ingot\"}",
+        "item.etheria.grain_of_source_1": "{\"item\":\"etheria:grain_of_source\"}"
+      },
+      "runes": {},
+      "element": "ENIGMA",
+      "ritualDifficulty": "EASY",
+      "result": "EMBLEM",
+      "resultItem": "etheria:elemental_emblem"
     },
     "etheria:snow_stone": {
       "id": "etheria:snow_stone",
@@ -206,6 +516,100 @@
       "result": "CREATE_ITEM",
       "resultItem": "etheria:snow_stone"
     },
+    "etheria:glide_crystal": {
+      "id": "etheria:glide_crystal",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:quartz\"}",
+      "ingredients": {
+        "item.minecraft.string_1": "{\"item\":\"minecraft:string\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:glide_crystal"
+    },
+    "etheria:gale_dance": {
+      "id": "etheria:gale_dance",
+      "requiredLevel": 0,
+      "requiredEther": 270,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"etheria:whispering_codex\"}",
+      "ingredients": {
+        "item.etheria.essence_ether_2": "{\"item\":\"etheria:essence_ether\"}",
+        "item.minecraft.phantom_membrane_4": "{\"item\":\"minecraft:phantom_membrane\"}",
+        "item.etheria.storm_heart_1": "{\"item\":\"etheria:storm_heart\"}",
+        "item.minecraft.phantom_membrane_3": "{\"item\":\"minecraft:phantom_membrane\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "ADVANCED",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:gale_dance"
+    },
+    "etheria:whispering_codex": {
+      "id": "etheria:whispering_codex",
+      "requiredLevel": 0,
+      "requiredEther": 120,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:writable_book\"}",
+      "ingredients": {
+        "item.etheria.drift_feather_1": "{\"item\":\"etheria:drift_feather\"}",
+        "item.etheria.aero_lens_3": "{\"item\":\"etheria:aero_lens\"}",
+        "item.etheria.wind_dust_2": "{\"item\":\"etheria:wind_dust\"}",
+        "item.etheria.essence_ether_4": "{\"item\":\"etheria:essence_ether\"}"
+      },
+      "runes": {},
+      "element": "AERO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:whispering_codex"
+    },
+    "etheria:tide_crystal": {
+      "id": "etheria:tide_crystal",
+      "requiredLevel": 0,
+      "requiredEther": 20,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:amethyst_shard\"}",
+      "ingredients": {
+        "item.minecraft.lapis_lazuli_1": "{\"item\":\"minecraft:lapis_lazuli\"}"
+      },
+      "runes": {},
+      "element": "HYDRO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:tide_crystal"
+    },
+    "etheria:tide_caller": {
+      "id": "etheria:tide_caller",
+      "requiredLevel": 0,
+      "requiredEther": 120,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:writable_book\"}",
+      "ingredients": {
+        "item.etheria.tide_crystal_2": "{\"item\":\"etheria:tide_crystal\"}",
+        "item.etheria.tide_crystal_1": "{\"item\":\"etheria:tide_crystal\"}",
+        "item.etheria.mirror_tear_4": "{\"item\":\"etheria:mirror_tear\"}",
+        "item.etheria.mirror_tear_3": "{\"item\":\"etheria:mirror_tear\"}"
+      },
+      "runes": {},
+      "element": "HYDRO",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:tide_caller"
+    },
     "etheria:ether_prism": {
       "id": "etheria:ether_prism",
       "requiredLevel": 8,
@@ -216,10 +620,27 @@
       "mainIngredient": "{\"item\":\"etheria:ether_prism\"}",
       "ingredients": {},
       "runes": {},
-      "element": "ETHER",
+      "element": "ENIGMA",
       "ritualDifficulty": "ADVANCED",
       "result": "ENIGMA",
       "resultItem": "etheria:ether_prism"
+    },
+    "etheria:mirror_tear": {
+      "id": "etheria:mirror_tear",
+      "requiredLevel": 0,
+      "requiredEther": 30,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:lapis_lazuli\"}",
+      "ingredients": {
+        "item.minecraft.light_blue_dye_1": "{\"item\":\"minecraft:light_blue_dye\"}"
+      },
+      "runes": {},
+      "element": "HYDRO",
+      "ritualDifficulty": "EASY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:mirror_tear"
     },
     "etheria:thawing_crystal": {
       "id": "etheria:thawing_crystal",
@@ -265,27 +686,47 @@
       "mainIngredient": "{\"item\":\"etheria:ether_collector\"}",
       "ingredients": {},
       "runes": {},
-      "element": "ETHER",
+      "element": "ENIGMA",
       "ritualDifficulty": "ADVANCED",
       "result": "ENIGMA",
       "resultItem": "etheria:ether_collector"
     },
-    "etheria:frost_heart": {
-      "id": "etheria:frost_heart",
+    "etheria:lens_of_source": {
+      "id": "etheria:lens_of_source",
+      "requiredLevel": 0,
+      "requiredEther": 150,
+      "isEnigma": false,
+      "crashChance": 0.0,
+      "description": "",
+      "mainIngredient": "{\"item\":\"minecraft:glass\"}",
+      "ingredients": {
+        "item.minecraft.gold_ingot_2": "{\"item\":\"minecraft:gold_ingot\"}",
+        "item.minecraft.gold_ingot_4": "{\"item\":\"minecraft:gold_ingot\"}",
+        "item.minecraft.gold_ingot_3": "{\"item\":\"minecraft:gold_ingot\"}",
+        "item.etheria.grain_of_source_1": "{\"item\":\"etheria:grain_of_source\"}"
+      },
+      "runes": {},
+      "element": "ETHER",
+      "ritualDifficulty": "ELEMENTARY",
+      "result": "CREATE_ITEM",
+      "resultItem": "etheria:lens_of_source"
+    },
+    "etheria:zephyr_core": {
+      "id": "etheria:zephyr_core",
       "requiredLevel": 0,
       "requiredEther": 30,
       "isEnigma": false,
       "crashChance": 0.0,
       "description": "",
-      "mainIngredient": "{\"item\":\"minecraft:snow_block\"}",
+      "mainIngredient": "{\"item\":\"etheria:aero_lens\"}",
       "ingredients": {
-        "item.etheria.ice_shard_1": "{\"item\":\"etheria:ice_shard\"}"
+        "item.etheria.drift_feather_1": "{\"item\":\"etheria:drift_feather\"}"
       },
       "runes": {},
-      "element": "CRYO",
+      "element": "AERO",
       "ritualDifficulty": "EASY",
       "result": "CREATE_ITEM",
-      "resultItem": "etheria:frost_heart"
+      "resultItem": "etheria:zephyr_core"
     }
   }
 }

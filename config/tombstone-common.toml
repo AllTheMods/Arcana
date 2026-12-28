@@ -57,14 +57,14 @@
 	# Default: -20
 	# Range: -500 ~ 0
 	points_zombify_villager = -20
-	#Points for killing a villager [-500..0|default:-15]
-	# Default: -15
+	#Points for killing some entities decreasing alignment [-500..0|default:-10]
+	# Default: -10
 	# Range: -500 ~ 0
-	points_kill_villager = -15
-	#Points for killing a raider [0..500|default:5]
-	# Default: 5
+	points_kill_decreasing_alignment = -10
+	#Points for killing some entities increasing alignment [0..500|default:10]
+	# Default: 10
 	# Range: 0 ~ 500
-	points_kill_raider = 5
+	points_kill_increasing_alignment = 10
 	#Points for tablet of cupidity [-500..0|default:-10]
 	# Default: -10
 	# Range: -500 ~ 0
@@ -100,14 +100,14 @@
 	# Default: -1
 	# Range: -1 ~ 1440
 	cooldown_teleport_death = -1
-	#Rarity for Easter Eggs to spawn during Easter [1000..100000|default:5000]
-	# Default: 5000
-	# Range: 1000 ~ 100000
-	easter_egg_spawn_rarity = 5000
 	#Beneficial effects that can't used by certain features such as ankh of prayer, lollipop, scroll of preservation, alchemy perk and magic siphon enchantment
 	unhandled_beneficial_effects = ["minecraft:hero_of_the_village", "irons_spellbooks:ascension", "relics:immortality"]
 	#Harmful effects that can't used by certain features such as tablet of cupidity and the enchantment plague bringer
 	unhandled_harmful_effects = ["minecraft:nausea"]
+	#Allows to limit the damages done by Decrepitude
+	# Default: 2147483647
+	# Range: > 1
+	decrepitude_max_damage = 2147483647
 
 #Allows to define the conditions for a village siege to begin
 [village_siege]
@@ -169,18 +169,14 @@
 	# Default: 60
 	# Range: 1 ~ 1000
 	restock_time_grave_guardian = 60
-	#Time in minutes to check if a soul appears on a grave [1..10000|default:30]
-	# Default: 30
+	#Time in minutes to check if a soul appears on a grave [1..10000|default:10]
+	# Default: 10
 	# Range: 1 ~ 10000
-	time_soul = 30
-	#Chance on 1000 that a soul appears on a grave [0..1000|default:100]
-	# Default: 100
-	# Range: 0 ~ 1000
-	chance_soul = 100
-	#Chance to receive a random beneficial spell effect when praying near a grave [0..100|default:30]
-	# Default: 30
+	soul_time = 10
+	#Chance on 1000 that a soul appears on a grave [0..100|default:25]
+	# Default: 25
 	# Range: 0 ~ 100
-	chance_pray_reward = 30
+	soul_chance = 25
 
 #Options related to the command recovery and auto-save of players
 [recovery]
@@ -205,6 +201,10 @@
 	# Default: 2000
 	# Range: 100 ~ 200000
 	max_xp_lost_page = 2000
+	#Denied mods for equipment drops
+	denied_modid_for_equipment = ["tombstone"]
+	#Only vanilla drops for equipment [false/true|default:false]
+	only_vanilla_for_equipment = false
 
 #Allows to enable some features related to others mods
 [compatibility]
@@ -214,3 +214,15 @@
 	keep_cosmetic_armor = true
 	#Ensure the potion effects to stay on the player after returning from end conquered [false/true|default:true]
 	preserve_effects_on_return_end_conquered = true
+
+#Allows to enable special events
+[special_events]
+	#Allows Halloween [false/true|default:true]
+	allow_halloween = false
+	#Allows Christmas [false/true|default:true]
+	allow_christmas = false
+	#Allows Spring Bloom [false/true|default:true]
+	allow_spring_bloom = false
+	#Allows you to set a Special Event as permanent [NONE/HALLOWEEN/CHRISTMAS/SPRING_BLOOM|default:NONE]
+	#Allowed Values: NONE, HALLOWEEN, CHRISTMAS, SPRING_BLOOM
+	force_special_event = "NONE"

@@ -29,6 +29,16 @@
           "function": "tombstone:check_enabled"
         }
       ],
+      "name": "tombstone:ritual_flute",
+      "weight": 20,
+      "type": "minecraft:item"
+    },
+    {
+      "functions": [
+        {
+          "function": "tombstone:check_enabled"
+        }
+      ],
       "name": "tombstone:gemstone_of_familiar",
       "weight": 20,
       "type": "minecraft:item"
@@ -81,7 +91,7 @@
       "type": "minecraft:item"
     },
     {
-      "weight": 510,
+      "weight": 2550,
       "type": "minecraft:empty"
     }
   ]
