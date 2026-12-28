@@ -61,13 +61,13 @@
     "curseForgeHash": 17749550,
     "modrinthHash": "265ef9d825d217e4dd6bf9b0c0824da982cc5c22"
   },
-  "alltheleaks-1.1.16-1.21.1-neoforge.jar": {
-    "jarName": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+  "alltheleaks-2.0.0-1.21.1-neoforge.jar": {
+    "jarName": "alltheleaks-2.0.0-1.21.1-neoforge.jar",
     "modId": "alltheleaks",
     "name": "All The Leaks",
-    "version": "1.1.16+1.21.1-neoforge",
-    "curseForgeHash": 2468504565,
-    "modrinthHash": "216772b6278e0d99208517a9207721318903f1e5"
+    "version": "2.0.0+1.21.1-neoforge",
+    "curseForgeHash": 3293343653,
+    "modrinthHash": "1f4b2a957a63b04791c238734a6bdaa714d79251"
   },
   "allthemodium-3.2.1_mc_1.21.1.jar": {
     "jarName": "allthemodium-3.2.1_mc_1.21.1.jar",
@@ -109,13 +109,13 @@
     "curseForgeHash": 3405725010,
     "modrinthHash": "1e0f808ab82cd4242aaf77f233adb30440faf2ec"
   },
-  "amendments-1.21-2.3.7-neoforge.jar": {
-    "jarName": "amendments-1.21-2.3.7-neoforge.jar",
+  "amendments-1.21-2.3.8-neoforge.jar": {
+    "jarName": "amendments-1.21-2.3.8-neoforge.jar",
     "modId": "amendments",
     "name": "Amendments",
-    "version": "1.21-2.3.7",
-    "curseForgeHash": 2364256114,
-    "modrinthHash": "33e4f9052ea1110c628a6b16cea73c9934b6a43e"
+    "version": "1.21-2.3.8",
+    "curseForgeHash": 3448913458,
+    "modrinthHash": "7331436cabbf4e99c769a5572b36f15a375b2589"
   },
   "ancientreforging-1.8.6.jar": {
     "jarName": "ancientreforging-1.8.6.jar",
@@ -365,13 +365,13 @@
     "curseForgeHash": 3214476906,
     "modrinthHash": "2a27027b3c95823e4bf7e0aa635b92742ca407e0"
   },
-  "azurelib-neo-1.21.1-3.2.16.jar": {
-    "jarName": "azurelib-neo-1.21.1-3.2.16.jar",
+  "azurelib-neo-1.21.1-3.2.17.jar": {
+    "jarName": "azurelib-neo-1.21.1-3.2.17.jar",
     "modId": "azurelib",
     "name": "AzureLib",
-    "version": "3.2.16",
-    "curseForgeHash": 2830694172,
-    "modrinthHash": "3651b805cbb76fb417bf8a299ffe22fc34ac2f9c"
+    "version": "3.2.17",
+    "curseForgeHash": 2994491513,
+    "modrinthHash": "2347eee9bf45425a7d1329fe50392191fc21607a"
   },
   "balm-neoforge-1.21.1-21.0.68.jar": {
     "jarName": "balm-neoforge-1.21.1-21.0.68.jar",
@@ -733,21 +733,21 @@
     "curseForgeHash": 522093599,
     "modrinthHash": "0e97e49837bed766e6f28a4c95b04885d6acc353"
   },
-  "create-enchantment-industry-2.5.4c.jar": {
-    "jarName": "create-enchantment-industry-2.5.4c.jar",
+  "create-enchantment-industry-2.5.5.jar": {
+    "jarName": "create-enchantment-industry-2.5.5.jar",
     "modId": "create_enchantment_industry",
     "name": "Create: Enchantment Industry",
-    "version": "2.5.4c",
-    "curseForgeHash": 1984408965,
-    "modrinthHash": "da01949e0c2785b325660f38519e32170e8eab4b"
+    "version": "2.5.5",
+    "curseForgeHash": 2993354638,
+    "modrinthHash": "4b6905845ff7c0483d216b6d334dc55a060192fd"
   },
-  "CreateDragonsPlus-1.11.9.jar": {
-    "jarName": "CreateDragonsPlus-1.11.9.jar",
+  "CreateDragonsPlus-1.11.10.jar": {
+    "jarName": "CreateDragonsPlus-1.11.10.jar",
     "modId": "create_dragons_plus",
     "name": "Create: Dragons Plus",
-    "version": "1.11.9",
-    "curseForgeHash": 916066222,
-    "modrinthHash": "67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb"
+    "version": "1.11.10",
+    "curseForgeHash": 2899617240,
+    "modrinthHash": "23b51613302186856432a1b95934eeeb844c5925"
   },
   "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar": {
     "jarName": "CreeperOverhaul-neoforge-1.21.1-4.0.6.jar",
