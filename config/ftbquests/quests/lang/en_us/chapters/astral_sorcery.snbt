@@ -17,7 +17,7 @@
 	quest.1D78EAC9026DA98B.title: "AllRightsReserved"
 	quest.1F760FC8ABD5C1C4.quest_desc: ["To send starlight further or around corners, pass it along. A &bLens&r sends everything on to one target. A &bPrism&r splits it evenly between as many as you like.\\n\\nHere &epurity&r is what counts. Impure crystals lose a bit of light at every stop."]
 	quest.1F760FC8ABD5C1C4.title: "Lenses and Prisms"
-	quest.235686A9D03684F9.quest_desc: ["&bMarble&r forms pale veins in ordinary stone, from deep underground up into the hills. Any pickaxe will do.\\n\\nEvery structure in this mod is built from it, so keep a stack or two around. It cuts into bricks, pillars, chiseled, engraved and runed forms, and the structures care about which one you use."]
+	quest.235686A9D03684F9.quest_desc: ["&bMarble&r forms pale veins in ordinary stone, from deep underground up into the hills. You'll need a stone pickaxe or better.\\n\\nEvery structure in this mod is built from it, so keep a stack or two around. It cuts into bricks, pillars, chiseled, engraved and runed forms, and the structures care about which one you use."]
 	quest.235686A9D03684F9.title: "A Stone That Listens"
 	quest.238109FB4FDEAE19.quest_desc: ["A &bFocus Relay&r holds one item in the air, and an altar can use it as an extra ingredient. Right-click to place or take an item, and keep the space above it clear.\\n\\nYou don't link them to anything. The altar finds them by position, so put them exactly where the structure in your &bTome&r shows."]
 	quest.238109FB4FDEAE19.title: "Focus Relays"
@@ -69,11 +69,11 @@
 	quest.46B682B2D2EA9A5A.title: "Conversion Wand"
 	quest.48EFA319FCE79C1A.quest_desc: ["Leave &bIron Ore&r at a &dfocal point&r and it turns into &bStarmetal Ore&r. You can place it as a block or drop it on the ground. Raw iron works too, but more slowly.\\n\\nSmelt the result into &bStarmetal Ingots&r."]
 	quest.48EFA319FCE79C1A.title: "Iron Under Starlight"
-	quest.4BE571F32FB68A23.quest_desc: ["The &bLinking Tool&r connects anything that sends starlight to anything that uses it. Right-click the source, then right-click the target. Do it again to remove the link.\\n\\nLinks only reach a short way and need a clear line of sight."]
+	quest.4BE571F32FB68A23.quest_desc: ["The &bLinking Tool&r connects anything that sends starlight to anything that uses it. Right-click the source, then right-click the target. Do it again to remove the link.\\n\\nMaking it takes an &aAevitas&r focus, which you keep. Links only reach a short way and need a clear line of sight."]
 	quest.4BE571F32FB68A23.title: "Linking Tool"
 	quest.4FBA383D82AE46FE.quest_desc: ["A &bPerk Seal&r switches a perk off but keeps the path through it open. A &bPerk Nullifier&r removes the perk and gives you the point back.\\n\\nDrag either one from the corner of the Perks page onto a perk."]
 	quest.4FBA383D82AE46FE.title: "Changing Your Mind"
-	quest.4FD8009FD4C4EC36.quest_desc: ["Right-click to place a small light with the &bIllumination Wand&r, as often as you like. Craft it with a dye to change the colour.\\n\\n&eSneak + right-click&r a solid block to turn it see-through, and again to turn it back. Use it on a &bCave Illuminator&r to make that work much faster for a while."]
+	quest.4FD8009FD4C4EC36.quest_desc: ["Right-click to place a small light with the &bIllumination Wand&r, as often as you like. Craft it with a dye to change the colour. Making it takes a &eLucerna&r focus, which you keep.\\n\\n&eSneak + right-click&r a solid block to turn it see-through, and again to turn it back. Use it on a &bCave Illuminator&r to make that work much faster for a while."]
 	quest.4FD8009FD4C4EC36.title: "Illumination Wand"
 	quest.517ADCB75BAB6E7F.quest_desc: ["&bRock Crystals&r make fine tools that mine as deep as diamond. The better the crystals you use, the better the tool, so a large and well-cut one is worth saving up for."]
 	quest.517ADCB75BAB6E7F.title: "Crystal Tools"
@@ -81,7 +81,7 @@
 	quest.53E7150CE6F9CF33.title: "A Tuning Fork for Starlight"
 	quest.569A149207BCB521.quest_desc: ["The &bTraversal Wand&r has two modes. &eSneak + right-click&r switches between them.\\n\\nIn the first, hold right-click and release to &elaunch yourself&r where you're looking, with a safe landing. In the second, it &eteleports&r you straight there.\\n\\nFill it with &dVicio&r lumen to go much further."]
 	quest.569A149207BCB521.title: "Traversal Wand"
-	quest.575B266F0346F3F4.quest_desc: ["Place four &bStellar Filaments&r around a &bStarlight Focus Crystal&r, all on the same level, to make its beam brighter and wider. Every correct layer adds more, until you can see it from far away.\\n\\nEach constellation has its own rule for where they go. Your &bTome&r has the details."]
+	quest.575B266F0346F3F4.quest_desc: ["Place four &bStellar Filaments&r around a &bStarlight Focus Crystal&r, all on the same level, to make its beam brighter and wider. Making them takes an &aAevitas&r focus, which you keep. Every correct layer adds more, until you can see it from far away.\\n\\nEach constellation has its own rule for where they go. Your &bTome&r has the details."]
 	quest.575B266F0346F3F4.title: "Stellar Filament"
 	quest.5CA37D58C665108D.quest_desc: ["Reach &eperk level 30&r. By now your perk map should look like a constellation of its own."]
 	quest.5CA37D58C665108D.title: "All So Different"
@@ -113,7 +113,7 @@
 	quest.74C833031985A7FD.title: "Resonating Gem"
 	quest.7809EB639B5F5309.quest_desc: ["Drop a &bStarmetal Ingot&r and hit it with the &bStarmetal Chisel&r to get &bStardust&r. The ingot usually breaks, so bring plenty.\\n\\nAlmost everything from here on uses it."]
 	quest.7809EB639B5F5309.title: "Stardust"
-	quest.7853A55937D0721F.quest_desc: ["Each &bCrystal Tool&r can be upgraded with a focus of the right constellation. The focus is destroyed.\\n\\n&bPickaxe&r - mines a wide area and can reveal nearby ores\\n&bAxe&r - fells whole trees\\n&bShovel&r - digs whole veins\\n&bSword&r - charges up a slash or a strike from the sky\\n\\nHold &eSneak&r with the axe or shovel to break just one block."]
+	quest.7853A55937D0721F.quest_desc: ["Each &bCrystal Tool&r can be upgraded with a focus of one constellation. The focus is destroyed.\\n\\n&bPickaxe&r (&aAevitas&r) - mines a wide area and can reveal nearby ores\\n&bAxe&r (&6Evorsio&r) - fells whole trees\\n&bShovel&r (&bVicio&r) - digs whole veins\\n&bSword&r (&cDiscidia&r) - charges up a slash or a strike from the sky\\n\\nHold &eSneak&r with the axe or shovel to break just one block."]
 	quest.7853A55937D0721F.title: "Iridescent Tools"
 	quest.796D0881086BC4D2.quest_desc: ["&bAquamarine&r is where it all starts. Look along &eriverbeds and shallow shores&r for single blocks of pale &bAquamarine Shale&r sitting in the sand. A stone shovel or better will dig them up."]
 	quest.796D0881086BC4D2.title: "Gifts of the River"
