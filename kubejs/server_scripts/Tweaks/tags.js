@@ -66,17 +66,6 @@ ServerEvents.tags(`entity_type`, ATM => {
     ATM.add(`ars_nouveau:jar_blacklist`, `the_bumblezone:bee_queen`)
     ATM.add(`productivebees:bee_encase_blacklist`, `the_bumblezone:bee_queen`)
     ATM.add(`ars_nouveau:drygmy_blacklist`, `#ars_nouveau:jar_blacklist`)
-
-    // Removes tag entries whose target is never registered. A missing required entry makes
-    // vanilla drop the whole tag and every tag referencing it.
-    let missingEntities = [
-        `cataclysm_spellbooks:summoned_draugr`,
-        `cataclysm_spellbooks:summoned_elite_draugr`,
-        `cataclysm_spellbooks:summoned_royal_draugr`,
-    ]
-    missingEntities.forEach(id => {
-        ATM.removeAllTagsFrom(id)
-    })
 })
 
 ServerEvents.tags(`item`, ATM => {
@@ -176,22 +165,9 @@ ServerEvents.tags(`item`, ATM => {
         })
     }
 
-    let missingItems = [
-        `allthemodium:allthemodium_bow`,
-        `allthemodium:unobtainium_crossbow`,
-        `allthemodium:vibranium_shield`,
-        `reliquified_irons_spells_and_spellbooks:bloodied_voodoo_doll`,
-        `ars_zero:staff_convergence`,
-        `ars_zero:staff_demonbane`,
-        `ars_zero:staff_geometrize`,
-        `ars_zero:staff_lakes`,
-        `ars_zero:staff_switcheroo`,
-        `arsdelight:dawnberry_pie`,
-        `arsdelight:lightchee_pie`,
-    ]
-    missingItems.forEach(id => {
-        ATM.removeAllTagsFrom(id)
-    })
+    // Removes tag entries whose target is never registered. A missing required entry makes
+    // vanilla drop the whole tag and every tag referencing it.
+    ATM.removeAllTagsFrom(`reliquified_irons_spells_and_spellbooks:bloodied_voodoo_doll`)
 
     ATM.remove("reliquified_artifacts:anglers_hat_valuables", ["#c:raw_materials"]);
 })
@@ -214,15 +190,6 @@ ServerEvents.tags(`block`, ATM => {
     for (b = 0; b < pumpkinBlockTags.length; b++) {
         ATM.remove(pumpkinBlockTags[b], /chromacarvings/)
     }
-
-    // farmersdelight:pies is both a block and an item tag
-    let missingBlocks = [
-        `arsdelight:dawnberry_pie`,
-        `arsdelight:lightchee_pie`,
-    ]
-    missingBlocks.forEach(id => {
-        ATM.removeAllTagsFrom(id)
-    })
 })
 
 ServerEvents.tags(`fluid`, ATM => {
