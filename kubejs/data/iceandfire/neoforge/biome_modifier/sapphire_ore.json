@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:none",
+  "biomes": "#iceandfire:ore_gen/sapphire",
+  "features": "iceandfire:sapphire_ore",
+  "step": "underground_ores"
+}
