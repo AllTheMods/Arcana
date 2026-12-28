@@ -53,7 +53,6 @@
 				"76F69C44F0F00414"
 				"40E2137932E62FEB"
 				"702520F18627BE24"
-				"5E2FFDB60A999377"
 				"4B2352B055D51D7C"
 				"7D73CE6654EDEC25"
 				"5177A629813BDF0D"
@@ -258,6 +257,7 @@
 		{
 			dependencies: ["735164D456F485D9"]
 			id: "5E2FFDB60A999377"
+			optional: true
 			rewards: [
 				{
 					id: "420EBD82AF888E1F"
@@ -565,6 +565,7 @@
 		{
 			dependencies: ["5D91262B9FF0D862"]
 			id: "735164D456F485D9"
+			optional: true
 			rewards: [
 				{
 					count: 5

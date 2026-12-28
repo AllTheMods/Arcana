@@ -19,7 +19,7 @@
 			id: "733FF533FCEF9909"
 			item: {
 				count: 1
-				id: "alltheores:enderium_ingot"
+				id: "minecraft:netherite_ingot"
 			}
 			random_bonus: 3
 			weight: 5.0f

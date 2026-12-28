@@ -1298,7 +1298,6 @@
 			size: 1.5d
 			tasks: [
 				{
-					count: 3L
 					id: "01ED52CC3C6D512C"
 					item: { count: 1, id: "minecraft:wither_rose" }
 					type: "item"
@@ -1650,7 +1649,7 @@
 				{
 					count: 2L
 					id: "3621D48E2CFAF2C2"
-					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:wools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:wool)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 					type: "item"
 				}
 			]
