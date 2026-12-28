@@ -1,0 +1,24 @@
+{
+	quest.0152938EE5651409.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
+	quest.0C856BBB1679A7DD.quest_desc: ["このページでは、あなたの旅の役に立つアイテムや情報を掲示します！"]
+	quest.0C856BBB1679A7DD.quest_subtitle: "そして他の有用なアイテム！"
+	quest.0F8F37D7E12078F5.quest_subtitle: "すべてのヒントを完了する！"
+	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpet の近くで行商人がスポーンすると即座に倒されます！\n\nこれはパック内で最高のアイテムの1つかもしれません"]
+	quest.219AA017149C36E2.quest_subtitle: "もう迷惑な行商人はいない！"
+	quest.28E60192912BEBAD.quest_desc: [
+		"バニラの村人は扱いにくいことが多いですよね。取引をサイクルするのは簡単ではなく、職業も時々厄介です"
+		""
+		"&aEasy Villagers&rはこれらをすべて簡単にするMODです！まず、村人をスニークしながら右クリックで拾うことができます。その後、簡単に世界に配置したり、Easy Villager MODの特定のブロックに配置できます！"
+		""
+		"JEIで&d@EasyVillagers&rを検索して、MODが提供するブロックを確認してみてください！"
+	]
+	quest.28E60192912BEBAD.quest_subtitle: "村人をお手元に"
+	quest.28E60192912BEBAD.title: "&aちょろい村人&r"
+	quest.51538F4DCE24E3E7.quest_desc: ["&5Multi&f-&2Piston&r は、ブロックを動かすために作られた、少し分かりにくいけれど便利な小さなマシンです！\n\n&2Piston&r を右クリックして GUI を開くと、サイド、間隔、速度を設定できます。\n\nサイドはピストンの色を表します：&eイエロー&r は &e上&r、&6オレンジ&r は &6下&r、&9ブルー&r は &9北&r、&2グリーン&r は &2東&r、&4レッド&r は &4南&r、&5パープル&r は &5西&r です。\n\nブロックを移動させたい入力側と出力側の色を設定する必要があります！\n\n間隔は、その側から移動させたいブロックの数です。3に設定すると、3ブロックが一方から他方に移動します。30に設定すると、30ブロックが移動します。\n\n速度は、単にブロックを移動させる速さです。\n\n実際に動作させるには &cレッドストーン信号&r が必要で、チェストなどの一部のブロックは移動させることができません"]
+	quest.51538F4DCE24E3E7.title: "&l&5Multi&f-&2Piston"
+	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
+	task.3DC008A578A93CCF.title: "ヒントとコツ!"
+	task.42DA8E971B27ACED.title: "Tipped Out"
+	task.4AEB792F6A939B3A.title: "AllRightsReserved"
+	task.6A965CD027BF762F.title: "AllRightsReserved"
+}

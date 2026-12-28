@@ -1,0 +1,15 @@
+{
+	quest.0C856BBB1679A7DD.quest_desc: ["På denne siden vil du finne noen nyttige gjenstander og informasjon som kan hjelpe deg på reisen din!"]
+	quest.0C856BBB1679A7DD.quest_subtitle: "And Other Useful Items!"
+	quest.0C856BBB1679A7DD.title: "Tips og Tricks!"
+	quest.0F8F37D7E12078F5.quest_subtitle: "Complete all of the tips!"
+	quest.0F8F37D7E12078F5.title: "Tippet ut"
+	quest.28E60192912BEBAD.quest_desc: [
+		"In Vanilla, Villagers can be really frustrating to deal with. Cycling trades is not easy at all, and professions can sometimes be tough to deal with. "
+		""
+		"&aEasy Villagers&r is a mod to make all of it much easier to deal with! For starters, you can pick up a villager by sneak-right clicking them. They can then be easily placed in the world, or in specific blocks from the Easy Villager mod! "
+		""
+		"You can search &d@EasyVillagers&r in JEI to see blocks the mod offers!"
+	]
+	quest.28E60192912BEBAD.title: "&aEasy Villagers&r"
+}

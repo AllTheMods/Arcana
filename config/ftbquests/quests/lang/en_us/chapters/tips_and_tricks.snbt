@@ -1,0 +1,67 @@
+{
+	quest.0152938EE5651409.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks.\\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission.\\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
+	quest.01EC5DB1A4A25B0B.quest_desc: ["&aGateways&r are a great way to get Loot, if you can beat them! \\n\\nUse a &aGate Pearl&r on a Block to open one, then Fight off waves of &cMonsters&r before the time runs out. Stay close, because the &aGateway&r fails if the &cMonsters&r get too far away. \\n\\nThere are many different &aGate Pearls&r to Craft, each with its own &cMonsters&r and Rewards. Look them up in JEI!"]
+	quest.01EC5DB1A4A25B0B.quest_subtitle: "Fight for your Loot"
+	quest.01EC5DB1A4A25B0B.title: "&l&aGateways"
+	quest.030DCC13171C3E16.quest_desc: [
+		"Unlike other quests in this chapter, this one does not focus on any particular items. Do you have too many keybinds, but don't have enough physical keys on your keyboard for all of them. Are you tired of constantly changing rarely used keys to other bindings? Is it too hard to remember what each key does? Allow me to introduce Keybind Bundles!\\n\\n&lCreating Bundles&r\\n\\nTo create a new bundle, go to Options, then to Controls, then open the Keybinds screen and under the KeyBind Bundles category (which should be the first) click the &lAdd key bundle&r button, and then enter a name for your bundle.\\nAfter that, click the Edit button on the bundle. In the new screen hover over the radial menu in the middle and click on Add entry. This will open the keybinds screen again but now each keybind has a select button. Here you can select the bindings you want to add to the bundle. After selecting the bindings you may edit each entry in the radial menu and give it a custom name and item icon. Exit the edit menu by pressing escape and bind the bundle to a key."
+		"{@pagebreak}"
+		"&lUsing Bundles&r\\n\\nWhile in-game you can press and hold the key you assigned to bring up the radial menu. Hover and left click over an entry to trigger that keybind. It's that simple!\\nYou can also bookmark a key mapping by right clicking it. Once bookmarked, pressing the key assigned to the bundle will immediately trigger that mapping without opening the radial menu. When a key is bookmarked, the radial menu can be opened again by holding the &lRadial menu modifier&r, which is &lLeft alt&r by default. The current bookmarked key will be highlighted red in the radial menu."
+	]
+	quest.030DCC13171C3E16.quest_subtitle: "Radial Menus for Keybinds"
+	quest.0C856BBB1679A7DD.quest_desc: ["On this page, you'll find some useful items and info to help you on your journey!"]
+	quest.0C856BBB1679A7DD.quest_subtitle: "And Other Useful Items!"
+	quest.0F8F37D7E12078F5.quest_subtitle: "Complete all the tips!"
+	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpets will kill any Wandering Traders that spawn near it instantly!\\n\\nThese might be the best items in the entire pack."]
+	quest.219AA017149C36E2.quest_subtitle: "No more Annoying Traders!"
+	quest.28E60192912BEBAD.quest_desc: ["In &l&2Vanilla&r, Villagers can be really frustrating to deal with. Cycling trades is not easy at all, and professions can sometimes be tough to deal with.\\n\\n&l&2Easy Villagers&r is a mod to make all of it much easier to deal with! For starters, you can pick up a villager by sneak-right clicking them. They can then be easily placed in the world, or in specific blocks from the &l&2Easy Villager&r mod!\\n\\nYou can search &d@EasyVillagers&r in JEI to see blocks the mod offers!"]
+	quest.28E60192912BEBAD.quest_subtitle: "Villagers, made easy"
+	quest.28E60192912BEBAD.title: "&l&2Easy Villagers"
+	quest.33D37244544DA0B4.quest_desc: ["You will find a lot of Loot in this pack, so get a &6Backpack&r early! \\n\\nYou can wear it in the Back slot of your Curios and open it with &aB&r. \\n\\nUpgrades can make it pick up Items, feed you, and a lot more. Check out the &eBasic Storage&r chapter to see them all."]
+	quest.33D37244544DA0B4.quest_subtitle: "More room for Loot"
+	quest.33D37244544DA0B4.title: "&l&6Backpacks"
+	quest.47043AF7D1FABC43.quest_desc: [
+		"There are many ways to move Enchantments from Items onto Books. You only need one of them for this quest. \\n\\n&5&lApothic Enchanting Tomes&r: Combine them with an Enchanted Item in an Anvil. \\nThe &8Tome of Scrapping&r saves half of the Enchantments, and the &8Tome of Superior Scrapping&r saves all of them. Both destroy the Item. \\nThe &8Tome of Extraction&r saves all of them and keeps the Item. \\nCheck out the &5&lApothic Enchanting&r chapter to learn how to make them."
+		"{@pagebreak}"
+		"&cEvilCraft Purifier&r: Fill it with &cBlood&r, then put in an Enchanted Item and a &cBlook&r. It moves one random Enchantment to the &cBlook&r at a time. \\n\\n&8Book of Disenchantment&r: Find a Grave Soul on a Decorative Grave. Right Click it with the Book in your offhand and the Enchanted Item in your main hand. \\n\\n&dHexlicht Charm&r: Use it on an Enchanting Table to make a Disenchanting Altar. It needs Source, Greater Experience Gems and Books. Be careful, as it can fail and destroy the Item!"
+	]
+	quest.47043AF7D1FABC43.quest_subtitle: "Save those Enchantments"
+	quest.47043AF7D1FABC43.title: "&l&bDisenchanting Methods"
+	quest.50F8C3D8F975FF1D.quest_desc: ["Tired of &cMonsters&r showing up in your base? \\n\\nThe &6Mega Torch&r stops &cMonsters&r from Spawning naturally within 64 Blocks in every direction. It does not stop Mob Spawners. \\n\\nThe &5Dread Lamp&r does the same for passive Mobs, and the &eFeral Flare Lantern&r lights up the area around it with invisible lights."]
+	quest.50F8C3D8F975FF1D.quest_subtitle: "Keep the Monsters out"
+	quest.50F8C3D8F975FF1D.title: "&l&6Mega Torch"
+	quest.51538F4DCE24E3E7.quest_desc: ["The &5Multi&f-&2Piston&r is a confusing but helpful little Machine made for moving Blocks! \\n\\nRight Click the &2Piston&r to open its GUI, there we can set the Sides, Spacing, and Speed. \\n\\nThe Sides are the Colors of the Piston: &eYellow&r is &eUp&r, &6Orange&r is &6Down&r, &9Blue&r is &9North&r, &2Green&r is &2East&r, &4Red&r is &4South&r, and &5Purple&r is &5West&r. \\n\\nYou'll need to set the Colors of the Input and Output, which sides you want the Blocks to move from and to! \\n\\nSpacing is how many Blocks you want moved from that side, if you make it 3, it'll move 3 Blocks from one side to the other. If you set it to 30, 30 Blocks will be moved. \\n\\nSpeed is just how quickly it moves them. \\n\\nIt will need a &cRedstone Signal&r to actually work, and some Blocks like Chests, it can't move."]
+	quest.51538F4DCE24E3E7.title: "&l&5Multi&f-&2Piston"
+	quest.54598E6723C75C97.quest_desc: ["Why Mine one Block when you can Mine up to 64? \\n\\nHold the &6Ultimine&r key while you break a Block, and the matching Blocks connected to it will break too. The key is &a`&r by default, and you can change it in your Controls. \\n\\nHold &aShift&r as well and Scroll to pick another shape, like a Tunnel or a 3x3 Square. \\n\\nIt also works for Harvesting Crops! Just keep some Food on you, since it makes you Hungry."]
+	quest.54598E6723C75C97.quest_subtitle: "Mine more than one Block"
+	quest.54598E6723C75C97.title: "&l&6FTB Ultimine"
+	quest.5EE945A1185E8336.quest_desc: ["&l&7Storage Drawers&r adds &7Drawers&r that can hold many stacks of the same Item. Storage Upgrades make them hold even more! \\n\\nRight Click with an Item to put it in, and Left Click to take it out. \\n\\nPlace a &7Drawer Controller&r next to your &7Drawers&r to use all of them from one Block. \\n\\nThis is great for Items you get a lot of, like Cobblestone or Seeds!"]
+	quest.5EE945A1185E8336.quest_subtitle: "Lots of one Item"
+	quest.5EE945A1185E8336.title: "&l&7Storage Drawers&r"
+	quest.70B6C9409AE69284.quest_desc: ["Looking for something? These Compasses can point you to it! \\n\\n&2Nature's Compass&r finds Biomes. Right Click to open the list, select a Biome, then hit 'Search'. \\n\\nThe &6Structure Compass&r finds Structures. Shift Right Click to select a Structure, then Right Click to locate it. It searches up to 10,000 Blocks away. \\n\\nYou only need one of them for this quest."]
+	quest.70B6C9409AE69284.quest_subtitle: "Find Biomes and Structures"
+	quest.70B6C9409AE69284.title: "Compasses for Searching"
+	quest.722978AC0C1B2649.quest_desc: ["The &9Sink&r from Cooking for Blockheads never runs out of &9Water&r. \\n\\nRight Click it with a Bucket to fill it, or connect pipes to it to send &9Water&r to your Machines. \\n\\nNeed more &9Water&r? Make another!"]
+	quest.722978AC0C1B2649.quest_subtitle: "One Sink is all you need"
+	quest.722978AC0C1B2649.title: "Infinite &9Water&r"
+	quest.76F8D6AE5F75EA6B.quest_desc: ["Building something big? A &bConstruction Stick&r can place several Blocks at once! \\n\\nRight Click the side of a Block, and it will extend it with matching Blocks from your Inventory. \\n\\nBetter Sticks place more Blocks: Copper can do 9, Iron 27, and Diamond 128!"]
+	quest.76F8D6AE5F75EA6B.quest_subtitle: "Build faster"
+	quest.76F8D6AE5F75EA6B.title: "&l&bConstruction Sticks"
+	quest.7AAB59221D358BD2.quest_desc: ["&5Waystones&r let you Teleport between places you have already visited. \\n\\nRight Click a &5Waystone&r to activate it. After that you can Teleport to it from any other &5Waystone&r, and it costs no &aExperience&r in this pack. \\n\\nYou can find them in Villages and out in the World, or Craft your own for your base. \\n\\nA &5Warp Stone&r lets you Teleport from anywhere!"]
+	quest.7AAB59221D358BD2.quest_subtitle: "Teleporting is free!"
+	quest.7AAB59221D358BD2.title: "&l&5Waystones"
+	task.0D5203048B6E068C.title: "Trapped Trader Carpets"
+	task.169222212F1F1EE4.title: "Construction Stick"
+	task.19E660235EADB8AA.title: "Keybind Bundles"
+	task.1AC1ADAD6D5F7F5D.title: "Waystones"
+	task.279AB1DAAFD60C52.title: "Disenchanting Methods"
+	task.34337AE853ADA818.title: "FTB Ultimine"
+	task.3B1F1A7CAC8B7BC7.title: "Drawers"
+	task.3DC008A578A93CCF.title: "Tips and Tricks!"
+	task.42DA8E971B27ACED.title: "Tipped Out"
+	task.4410E4942D7C15E9.title: "Gate Pearl"
+	task.4AEB792F6A939B3A.title: "AllRightsReserved"
+	task.53B986CB2427543B.title: "Backpack"
+	task.58E3131A3EA2661E.title: "Compasses"
+	task.6A965CD027BF762F.title: "AllRightsReserved"
+}

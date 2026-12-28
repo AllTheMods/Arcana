@@ -1,0 +1,25 @@
+{
+	quest.0152938EE5651409.quest_desc: ["Bu Görev, AllTheMods Mod Paketlerinde kullanılmak üzere &6AllTheMods Ekibi&r veya bir &2Topluluk katılımcısı&r tarafından hazırlanmıştır.\\n\\nTüm &6AllTheMods&r paketleri &eTüm Hakları Saklıdır&r lisanslı olduğundan, bu Görevin açık izin alınmadan &6AllTheMods Ekibi&r tarafından yayınlanmayan hiçbir halka açık pakette kullanılmasına izin verilmez.\\n\\nBu görev bilerek gizlenmiştir, eğer bunu görüyorsanız düzenleme modundasınız demektir."]
+	quest.030DCC13171C3E16.quest_desc: [
+				"Bu bölümdeki diğer görevlerin aksine, bu görev belirli bir eşyaya odaklanmıyor. Çok fazla tuş atamanız var ama klavyenizde hepsi için yeterli fiziksel tuş yok mu? Nadiren kullanılan tuşları sürekli olarak başka atamalara değiştirmekten bıktınız mı? Hangi tuşun ne yaptığını hatırlamak çok mu zor? Size Tuş Atama Paketlerini tanıtmama izin verin!\\n\\n&lPaket Oluşturma&r\\n\\nYeni bir paket oluşturmak için Ayarlar'a, ardından Kontroller'e gidin, sonra Tuş Atamaları ekranını açın ve KeyBind Bundles kategorisi altında (ilk sırada olmalı) &lAdd key bundle&r düğmesine tıklayın, ardından paketiniz için bir isim girin.\\nBunun ardından paketteki Edit (Düzenle) düğmesine tıklayın. Yeni ekranda ortadaki dairesel menünün üzerine gelin ve Add entry seçeneğine tıklayın. Bu, tuş atamaları ekranını tekrar açacaktır, ancak şimdi her tuş atamasının bir seçme düğmesi var. Buradan pakete eklemek istediğiniz atamaları seçebilirsiniz. Atamaları seçtikten sonra dairesel menüdeki her girdiyi düzenleyebilir ve ona özel bir ad ve eşya simgesi verebilirsiniz. Escape'e basarak düzenleme menüsünden çıkın ve paketi bir tuşa atayın."
+				"{@pagebreak}"
+				"&lPaketleri Kullanma&r\\n\\nOyundayken dairesel menüyü açmak için atadığınız tuşa basılı tutabilirsiniz. Bir girdinin üzerine gelip sol tıklayarak o tuş atamasını tetikleyebilirsiniz. Bu kadar basit!\\nAyrıca sağ tıklayarak bir tuş atamasını yer imlerine ekleyebilirsiniz. Yer imlerine eklendiğinde, pakete atanan tuşa basmak dairesel menüyü açmadan hemen o atamayı tetikleyecektir. Bir tuş yer imlerine eklendiğinde, dairesel menü, varsayılan olarak &lSol alt&r olan &lRadial menu modifier&r tuşuna basılı tutularak tekrar açılabilir. Mevcut yer imlerine eklenmiş tuş, dairesel menüde kırmızı olarak vurgulanacaktır."
+			]
+	quest.030DCC13171C3E16.quest_subtitle: "Tuş Atamaları İçin Dairesel Menüler"
+	quest.0C856BBB1679A7DD.quest_desc: ["Bu sayfada, yolculuğunda size yardımcı olacak bazı yararlı eşyalar ve bilgiler bulacaksın!"]
+	quest.0C856BBB1679A7DD.quest_subtitle: "Ve Diğer Faydalı Eşyalar!"
+	quest.0F8F37D7E12078F5.quest_subtitle: "Tüm ipuçlarını tamamla!"
+	quest.219AA017149C36E2.quest_desc: ["Trapped Trader Carpet'lar, yakınında beliren Seyyar Tüccarları anında öldürecektir!\\n\\nBunlar tüm paketteki en iyi eşyalar olabilir."]
+	quest.219AA017149C36E2.quest_subtitle: "Artık Sinir Bozucu Tüccarlar Yok!"
+	quest.28E60192912BEBAD.quest_desc: ["&l&2Vanilla&r'da Köylülerle uğraşmak gerçekten sinir bozucu olabiliyor. Takas tekliflerini yenilemek hiç de kolay değil ve mesleklerle uğraşmak bazen zor olabilir.\\n\\n&l&2Easy Villagers&r tüm bunlarla başa çıkmayı çok daha kolay hale getirecek bir mod! Yeni başlayanlar için, bir köylüye eğilip sağ tıklayarak onu alabilirsin. Daha sonra kolayca dünyaya veya &l&2Easy Villager&r modundaki belirli bloklara yerleştirebilirsin!\\n\\nModun sunduğu blokları görmek için JEI'de &d@EasyVillagers&r yazarak arama yapabilirsin!"]
+	quest.28E60192912BEBAD.quest_subtitle: "Köylüler, artık daha da kolaylaştırıldı"
+	quest.28E60192912BEBAD.title: "&l&2Easy Villagers"
+	quest.51538F4DCE24E3E7.quest_desc: ["&5Multi&f-&2Piston&r Blokları hareket ettirmek için yapılmış kafa karıştırıcı ama yararlı küçük bir Makinedir! \\n\\nGUI'sini açmak için &2Piston&r'a Sağ Tıkla, buradan Tarafları, Spacing'i ve Hızı ayarlayabiliriz. \\n\\nTaraflar Pistonun Renkleridir: &eSarı Yukarı&r, &6Turuncu Aşağı&r, &9Mavi Kuzey&r, &2Yeşil Doğu&r, &4Kırmızı Güney&r ve &5Mor Batı&r. \\n\\nGiriş ve Çıkış Renklerini, Blokların hangi taraftan hangi tarafa hareket etmesini istediğini ayarlaman gerekir!  \\n\\nSpacing, o taraftan kaç blok taşınmasını istediğini belirtir, eğer 3 yaparsan, bir taraftan diğerine 3 blok taşınacaktır. Eğer 30 olarak ayarlarsan, 30 blok taşınacaktır. \\n\\nHız, onları ne kadar çabuk hareket ettirdiğidir. \\n\\nGerçekten çalışması için &cRedstone Sinyaline&r ihtiyaç duyacaktır ve Sandıklar gibi bazı Blokları hareket ettiremez."]
+	quest.51538F4DCE24E3E7.title: "&l&5Multi&f-&2Piston"
+	task.0D5203048B6E068C.title: "Trapped Trader Carpet'lar"
+	task.19E660235EADB8AA.title: "Tuş Atama Paketleri"
+	task.3DC008A578A93CCF.title: "İpuçları ve Püf Noktaları"
+	task.42DA8E971B27ACED.title: "İpuçları Verildi"
+	task.4AEB792F6A939B3A.title: "Tüm hakları saklıdır"
+	task.6A965CD027BF762F.title: "Tüm hakları saklıdır"
+}

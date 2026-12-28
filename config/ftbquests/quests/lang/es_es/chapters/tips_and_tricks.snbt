@@ -1,0 +1,18 @@
+{
+	quest.0152938EE5651409.quest_desc: ["Esta Misión ha sido creada por el &6Personal de AllTheMods&r, o un &2contribuidor de la Comunidad&r para su uso en los Modpacks de AllTheMods.\\n\\nComo todos los packs de &6AllTheMods&r están licenciados bajo &eTodos los Derechos Reservados&r, esta Misión no puede ser utilizada en ningún pack público no lanzado por el &6Equipo de AllTheMods&r sin permiso explícito.\\n\\nEsta misión está intencionalmente oculta, si estás viendo esto, estás en modo edición."]
+	quest.0C856BBB1679A7DD.quest_desc: ["¡En esta página, encontrarás algunos objetos útiles e información para ayudarte en tu viaje!"]
+	quest.0C856BBB1679A7DD.quest_subtitle: "¡Y Otros Objetos Útiles!"
+	quest.0F8F37D7E12078F5.quest_subtitle: "¡Completa todos los consejos!"
+	quest.219AA017149C36E2.quest_desc: ["¡Las Alfombras de Comerciante Atrapado matarán instantáneamente a cualquier Comerciante Ambulante que aparezca cerca!\\n\\nEstos podrían ser los mejores objetos de todo el pack."]
+	quest.219AA017149C36E2.quest_subtitle: "¡No más Comerciantes Molestos!"
+	quest.28E60192912BEBAD.quest_desc: ["En &l&2Vainilla&r, los Aldeanos pueden ser realmente frustrantes de tratar. Ciclar intercambios no es nada fácil, y las profesiones a veces pueden ser difíciles de manejar.\\n\\n¡&l&2Easy Villagers&r es un mod para hacer que todo sea mucho más fácil de manejar! Para empezar, puedes recoger a un aldeano haciendo shift-clic derecho en ellos. ¡Luego pueden colocarse fácilmente en el mundo, o en bloques específicos del mod &l&2Easy Villager&r!\\n\\nPuedes buscar &d@EasyVillagers&r en JEI para ver los bloques que ofrece el mod!"]
+	quest.28E60192912BEBAD.quest_subtitle: "Aldeanos, hechos fáciles"
+	quest.28E60192912BEBAD.title: "&l&2Easy Villagers"
+	quest.51538F4DCE24E3E7.quest_desc: ["¡El &5Multi&f-&2Pistón&r es una pequeña Máquina confusa pero útil hecha para mover Bloques!\n\\nHaz Clic Derecho en el &2Pistón&r para abrir su GUI, allí podemos configurar los Lados, Espaciado y Velocidad.\n\\nLos Lados son los Colores del Pistón: &eAmarillo&r es &eArriba&r, &6Naranja&r es &6Abajo&r, &9Azul&r es &9Norte&r, &2Verde&r es &2Este&r, &4Rojo&r es &4Sur&r y &5Morado&r es &5Oeste&r.\n\\n¡Necesitarás configurar los Colores de la Entrada y Salida, qué lados quieres que los Bloques se muevan desde y hacia!\n\\nEl Espaciado es cuántos Bloques quieres que se muevan desde ese lado, si lo pones en 3, moverá 3 Bloques de un lado a otro.\nSi lo pones en 30, se moverán 30 Bloques. \\n\\nLa Velocidad es simplemente qué tan rápido los mueve.\n\\nNecesitará una &cSeñal de Redstone&r para funcionar realmente, y algunos Bloques como Cofres, no los puede mover."]
+	quest.51538F4DCE24E3E7.title: "&l&5Multi&f-&2Pistón"
+	task.0D5203048B6E068C.title: "Alfombras de Comerciante Atrapado"
+	task.3DC008A578A93CCF.title: "¡Consejos y Trucos!"
+	task.42DA8E971B27ACED.title: "Volcado"
+	task.4AEB792F6A939B3A.title: "TodosLosDerechosReservados"
+	task.6A965CD027BF762F.title: "TodosLosDerechosReservados"
+}
