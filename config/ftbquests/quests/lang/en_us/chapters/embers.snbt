@@ -1,0 +1,172 @@
+{
+	quest.126889B7F7695DCE.quest_desc: ["Need regular power? The &bEmber Dynamo&r turns Ember into &cFE&r, at &e100 FE for every Ember&r. That makes a single &6Ember Crystal&r worth 240,000 FE.\\n\\nPlace it on the machine or cable you want to power and link an &bEmber Emitter&r to it, the same way you would with a Receptor."]
+	quest.126889B7F7695DCE.title: "&cEmber Dynamo"
+	quest.16A08D955A52E257.quest_desc: ["Fit a &bCatalytic Plug&r to a machine and feed it &esteam&r to double the machine's speed. Two plugs make it four times as fast. More than that isn't worth it."]
+	quest.16A08D955A52E257.title: "Catalytic Plug"
+	quest.1B2F877E3E6BA9F0.quest_desc: ["&bCrystal Seeds&r turn up in small ruins around the Overworld. Transmute one with other metals to change what it grows.\\n\\nPlace the seed, point &bEmber Injectors&r at it and power them. It grows, then drops nuggets, and gets purer and more generous the longer it runs.\\n\\n&cBreaking the seed resets its purity&r, so choose its spot carefully."]
+	quest.1B2F877E3E6BA9F0.title: "Growing Metal"
+	quest.1B3EEECF357C06E2.quest_desc: ["An &bEmber Ejector&r is an Emitter that sends ten times as much at once. A normal Receptor can't always keep up, and whatever doesn't fit is lost."]
+	quest.1B3EEECF357C06E2.title: "Ember Ejector"
+	quest.1D3D10D27C23BF94.quest_desc: ["Deep under the world, something burns. &6Embers&r is about digging that heat up, turning it into power and building machines that run on it.\\n\\nYou'll start with clay and metal and work up to &6Dawnstone&r. From there the chapter splits three ways: &emachines&r above, &etransmutation&r below and &eaugments&r to the right."]
+	quest.1D3D10D27C23BF94.title: "&6Embers"
+	quest.1EE7B3A3173B9195.quest_desc: ["Place a &bField Chart&r to see a map of how much Ember lies under the land around you. Much quicker than walking about with a gauge."]
+	quest.1EE7B3A3173B9195.title: "Field Chart"
+	quest.21B2FF3CF7DEB5EE.quest_desc: ["The &bEmber Kinetic Generator&r turns Ember into rotation for your &bCreate&r machines. No water wheels needed."]
+	quest.21B2FF3CF7DEB5EE.title: "Spinning Up"
+	quest.22CA96F8ED7C4985.quest_desc: ["This Quest has been authored by &6AllTheMods Staff&r, or a &2Community contributor&r for use in AllTheMods Modpacks. \\n\\nAs all &6AllTheMods&r packs are licensed under &eAll Rights Reserved&r, this Quest is not allowed to be used in any public packs not released by &6AllTheMods Team&r without explicit permission. \\n\\nThis quest is intentionally hidden, if you're seeing this, you're in editing mode."]
+	quest.22CA96F8ED7C4985.title: "AllRightsReserved"
+	quest.23A75CEC5BB6BEC6.quest_desc: ["A &bBin&r holds one stack and catches what the machine above it makes. A &bFluid Vessel&r holds 16 buckets and keeps them when you pick it up."]
+	quest.23A75CEC5BB6BEC6.title: "Bins and Tanks"
+	quest.2513A43D64275159.quest_desc: ["The &bCodebreaking Slate&r keeps up to seven pieces of &bAlchemical Waste&r and shows each guess next to its result, which makes harder recipes a lot easier to crack."]
+	quest.2513A43D64275159.title: "Codebreaking Slate"
+	quest.256564BA94704716.quest_desc: ["Put an &bEmber Siphon&r under a &bCopper Charger&r and it works backwards, draining the container instead of filling it."]
+	quest.256564BA94704716.title: "Ember Siphon"
+	quest.25F72BE7A960973C.quest_desc: ["&e[Ember weapons]&r Fireballs chase their target, and rays go straight through.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot."]
+	quest.25F72BE7A960973C.title: "Focal Lens"
+	quest.2699D9828EB8DC27.quest_desc: ["The &bCrystal Cell&r starts small and grows. Feed it Ember Crystals or shards to raise its capacity, and watch the crystal on top get bigger."]
+	quest.2699D9828EB8DC27.title: "Crystal Cell"
+	quest.277609F41DA65292.quest_desc: ["Right-click a &bCopper Charger&r with an Ember container to put it in, and send it some Ember to fill it up."]
+	quest.277609F41DA65292.title: "Copper Charger"
+	quest.2959892C0D40DEE8.quest_desc: ["&e[Armor]&r Whoever hits you gets set on fire.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.2959892C0D40DEE8.title: "Flame Barrier"
+	quest.2A29855D439394A0.quest_desc: ["The &bStamper&r presses molten metal into shape. Leave &eone empty block&r between the Stamper above and the &bStamp Base&r below, put in a stamp, and give the Stamper Ember.\\n\\nPipe metal into the base and put a &bBin&r underneath to catch the results. For stamps, shape &bCaminite Blend&r and smelt it."]
+	quest.2A29855D439394A0.title: "Stamper"
+	quest.2B3D3A9F082F064F.quest_desc: ["For serious storage, build a &bReservoir&r and stack &bCaminite Rings&r on top. Each ring adds 40 buckets. Fill and empty it from the bottom."]
+	quest.2B3D3A9F082F064F.title: "Reservoir"
+	quest.2B7B1986CF8496AC.quest_desc: ["Attach a &bMini Boiler&r to a machine that uses or makes Ember and it turns water into steam with the spare heat.\\n\\n&cLet the pressure build too high and it explodes.&r Keep the steam moving."]
+	quest.2B7B1986CF8496AC.title: "Mini Boiler"
+	quest.2EE6D341A5871B1A.quest_desc: ["Transmute an &6Ember Crystal&r with gunpowder and shards into an &6Ember Crystal Cluster&r. It holds 4,400 Ember, and the strongest machines are built with it."]
+	quest.2EE6D341A5871B1A.title: "Ember Crystal Cluster"
+	quest.3077DA474C2F66E7.quest_desc: ["Hold an &bInflictor Gem&r while you take damage and it remembers &ewhat hurt you&r. Craft it onto your &bAshen Armor&r with string to take about a third less of that damage.\\n\\nPut the armor in a crafting grid by itself to get the gems back."]
+	quest.3077DA474C2F66E7.title: "Inflictor Gems"
+	quest.3126A5F698CFE284.quest_desc: ["Transmute one &bArchaic Brick&r with soul sand and clay and you get five back. No more golem hunting.\\n\\nWith a few more you can make your own &bAncient Motive Cores&r too."]
+	quest.3126A5F698CFE284.title: "Archaic Bricks"
+	quest.31B07D5EBAF03AFD.quest_desc: ["Made from lead, iron and a stick, the &bTinker's Hammer&r does three jobs:\\n\\n- Craft it with ingots to make &eplates&r\\n- Right-click with it to &elink&r Ember devices together\\n- Use it on pipes to disconnect them"]
+	quest.31B07D5EBAF03AFD.title: "Tinker's Hammer"
+	quest.365EBB2822399EDF.quest_desc: ["Big machines only have one spot where you can put things in or take them out. A &bMechanical Core&r placed against that spot passes it along, so you can connect from somewhere easier to reach. You can chain up to three."]
+	quest.365EBB2822399EDF.title: "Mechanical Core"
+	quest.368C6C354DB3E831.quest_desc: ["Place an item on the &bDawnstone Anvil&r, then its repair material, and hit it with your &bTinker's Hammer&r to fix it.\\n\\n&cHitting an item with nothing on top breaks it down into parts.&r Handy, unless you didn't mean to."]
+	quest.368C6C354DB3E831.title: "&6Dawnstone Anvil"
+	quest.38573BDA53E4E8E6.quest_desc: ["Right-click with a &bGlimmer Crystal&r to place a light. It slowly recharges in sunlight. Build it into a &bGlimmer Lamp&r to throw the light further."]
+	quest.38573BDA53E4E8E6.title: "Glimmer Crystal"
+	quest.394F8FD0228ABA0D.quest_desc: ["Aim the &bBeam Cannon&r at your &bExchange Tablet&r, fill it with Ember and give it a redstone signal to start the transmutation.\\n\\n&cDon't stand in front of it.&r"]
+	quest.394F8FD0228ABA0D.title: "Beam Cannon"
+	quest.3A17AE9EC469BD34.quest_desc: ["&e[Tools]&r Every swing throws a small bolt of Ember.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.3A17AE9EC469BD34.title: "Caster Orb"
+	quest.3AA964B284E6FB18.quest_desc: ["Too far for one burst? An &bEmber Relay&r passes it on. Link it with the hammer just like the others."]
+	quest.3AA964B284E6FB18.title: "Ember Relay"
+	quest.3AD92648F969D598.quest_desc: ["It looks like a gun and works like artillery. The &bBlazing Ray&r fires a straight beam of Ember at whatever you point it at."]
+	quest.3AD92648F969D598.title: "Blazing Ray"
+	quest.3B8BBB9DDCDF4911.quest_desc: ["Time to try it. Put a &bClay Ball&r on the tablet and &bBone Meal&r on two pedestals to make &bAdhesive&r, which works as slime.\\n\\nThe catch: which aspectus goes where is &edifferent in every world&r. JEI tells you which kinds a recipe can use, but not the order. Guess wrong and you get &bAlchemical Waste&r.\\n\\nRight-click the waste for a clue:\\n&eGlowing spot&r - right aspectus, right place\\n&7Pale spot&r - right aspectus, wrong place"]
+	quest.3B8BBB9DDCDF4911.title: "&dTransmutation"
+	quest.3C8D9E5D3410D700.quest_desc: ["Wear &bDawnstone Mail&r and nothing can knock you back."]
+	quest.3C8D9E5D3410D700.title: "Dawnstone Mail"
+	quest.3DCF1360FE17321A.quest_desc: ["The &bMixer Centrifuge&r blends molten metals into alloys. Each side of the bottom block is a separate tank, so pipe one metal into each. Give the top block Ember and take the alloy out of the top."]
+	quest.3DCF1360FE17321A.title: "Mixer Centrifuge"
+	quest.3FD7E95828240851.quest_desc: ["There are three upgrades for the &bHearth Coil&r:\\n\\n&bHeat Insulation&r - gets hotter and cools down slower\\n&bAtmospheric Bellows&r - blasting recipes only, at double speed\\n&bChar Instiller&r - smoking recipes only, at double speed\\n\\nThe last two don't work together."]
+	quest.3FD7E95828240851.title: "Hotter, Faster, Cheaper"
+	quest.400E177C93B038BE.quest_desc: ["The &bEmber Activator&r burns shards and crystals and releases the Ember inside. Send them into the &ebottom&r of the machine with a hopper or pipe, and the Ember collects in the cage on top.\\n\\n&6Ember Shard&r - 400 Ember\\n&6Ember Crystal&r - 2,400 Ember"]
+	quest.400E177C93B038BE.title: "Ember Activator"
+	quest.4321BF083EFC678C.quest_desc: ["Mix clay and sand into &bCaminite Blend&r, then smelt it. The bricks and plates go into nearly every machine in this mod, so make plenty."]
+	quest.4321BF083EFC678C.title: "Caminite"
+	quest.442A7A8F2788C686.quest_desc: ["The &bWildfire Stirling&r is the plug's thrifty cousin. Fit it to a machine and feed it steam to &ehalve the Ember&r it uses. Two of them bring that down to a quarter."]
+	quest.442A7A8F2788C686.title: "Wildfire Stirling"
+	quest.47ACDD363D160524.quest_desc: ["The &bPressure Refinery&r gets much more out of each crystal than an Activator: &e1.5 times&r as much, as long as it has water.\\n\\nPut it on a metal block with lava or fire around it and that climbs to as much as &e3 times&r."]
+	quest.47ACDD363D160524.title: "Pressure Refinery"
+	quest.4867A051E81E542B.quest_desc: ["Hold a &bTinker's Lens&r and look at a machine to see what each side is for. It also shows what's moving through your pipes and what your Emitters are linked to.\\n\\nIf something isn't working, look at it through this first."]
+	quest.4867A051E81E542B.title: "Tinker's Lens"
+	quest.496D16212227A69B.quest_desc: ["Place the &bIgnem Reactor&r against the &etop&r of both chambers and feed it crystals.\\n\\nIt multiplies their Ember by both chamber levels added together, plus one. With blaze powder and glowstone that's &e9 times&r the normal amount.\\n\\nPoint a few &bEmber Dynamos&r at that and you'll never be short on power."]
+	quest.496D16212227A69B.title: "&cIgnem Reactor"
+	quest.49C3F9D71EE1B635.quest_desc: ["&bIsolated Materia&r can stand in for any repair material. Use it at the &bDawnstone Anvil&r to fix almost anything."]
+	quest.49C3F9D71EE1B635.title: "Isolated Materia"
+	quest.4B423936A9B1D2CE.quest_desc: ["Place a &bGeologic Separator&r next to a &bMelter&r, with its tap facing the bottom block, to get a little extra out of every ore you melt."]
+	quest.4B423936A9B1D2CE.title: "Geologic Separator"
+	quest.4B958D751B3E184C.quest_desc: ["&e[Armor]&r Some monsters become too scared to attack you, unless you hit them first.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot."]
+	quest.4B958D751B3E184C.title: "Eldritch Insignia"
+	quest.4D17482997A256F6.quest_desc: ["Transmute wool, string and &bAsh&r into &bAshen Fabric&r, then make armor from it. It's decent as it is, and it takes both &bInflictor Gems&r and augments."]
+	quest.4D17482997A256F6.title: "Ashen Armor"
+	quest.4E62AEBD1387FBCE.quest_desc: ["Give your arm a rest. The &bAutomatic Hammer&r works the anvil for you, using Ember and a redstone signal."]
+	quest.4E62AEBD1387FBCE.title: "Automatic Hammer"
+	quest.50BF59BE3AAF1608.quest_desc: ["Hold right-click with the &bCinder Staff&r to charge a ball of fire. The longer you hold it, the harder it hits."]
+	quest.50BF59BE3AAF1608.title: "Cinder Staff"
+	quest.52757C4DB560BF05.quest_desc: ["&e[Armor]&r Everything you kill gives more experience.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.52757C4DB560BF05.title: "Intelligent Apparatus"
+	quest.55054B8BA25B6914.quest_desc: ["&e[Armor]&r Start sprinting to dash forward in a burst of flame.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.55054B8BA25B6914.title: "Cinder Jet"
+	quest.573951BAE9999BB7.quest_desc: ["Attach &bExcavation Buckets&r to a bore and it can dig up gravel and flint, or snow, as well. Put the gravel or snow right against the blades."]
+	quest.573951BAE9999BB7.title: "Excavation Buckets"
+	quest.586C2AB1DFBEF96C.quest_desc: ["An &bAspectus&r steers a transmutation. Put an &6Ember Shard&r in the &bStamp Base&r and stamp molten metal over it with the &bIngot Stamp&r.\\n\\nMake one of each: iron, copper, silver, lead and Dawnstone. You'll soon want several."]
+	quest.586C2AB1DFBEF96C.title: "Metal Aspecti"
+	quest.586DE3C5EBB96917.quest_desc: ["Attach a &bHeat Exchanger&r to the bottom of an &bEmber Activator&r and even &6Ember Grit&r gives Ember, a flat 300 each. Shards gain from it as well. Crystals only just come out ahead."]
+	quest.586DE3C5EBB96917.title: "Waste Not"
+	quest.58D8E5E2D13CA614.quest_desc: ["Transmute an &bAncient Motive Core&r with &6Dawnstone&r, a copper plate and an &6Ember Crystal Cluster&r into a &cWildfire Core&r.\\n\\nIt uses four kinds of aspectus, so have your &bCodebreaking Slate&r ready. The best machines in the mod all need one."]
+	quest.58D8E5E2D13CA614.title: "&cWildfire Core"
+	quest.596D0BB4C4BA6D18.quest_desc: ["The &bCinder Plinth&r uses Ember to burn anything you put in it down to &bAsh&r. Put a &bBin&r underneath to collect it."]
+	quest.596D0BB4C4BA6D18.title: "Ashes to Ashes"
+	quest.5AC9191F6DD5E3DF.quest_desc: ["Ember travels through the air. Put an &bEmber Emitter&r on the machine that has it and an &bEmber Receptor&r on the machine that needs it.\\n\\nRight-click the Emitter with your &bTinker's Hammer&r, then the Receptor, and give the Emitter a &eredstone signal&r.\\n\\nBursts fly straight through walls, but they fade if they have to go too far. Another Receptor in the way will catch them."]
+	quest.5AC9191F6DD5E3DF.title: "Sending It Across"
+	quest.5ADDD69990245A4D.quest_desc: ["Attach a &bMnemonic Inscriber&r to the tablet and give it paper. It writes down every transmutation that works, so you only have to solve each one once."]
+	quest.5ADDD69990245A4D.title: "Write It Down"
+	quest.5B9576F5932E23B1.quest_desc: ["The reactor needs both of these beside it.\\n\\n&bCombustion Chamber&r - burns coal (2) or blaze powder (4)\\n&bCatalysis Chamber&r - uses Ember Grit (2), gunpowder (3) or glowstone dust (4)\\n\\nThe numbers are their power levels. Keep the two close together."]
+	quest.5B9576F5932E23B1.title: "Two Chambers"
+	quest.5B9AC6DCDCFC5C19.quest_desc: ["The &bMelter&r turns ores and metals into liquid. It's two blocks tall: Ember goes into the bottom, items go into the top, and you pipe the molten metal out."]
+	quest.5B9AC6DCDCFC5C19.title: "Melter"
+	quest.5C071BA4B0F0AAEB.quest_desc: ["&e[Tools]&r Smelts everything you mine and cooks everything you kill. Burns enemies too.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.5C071BA4B0F0AAEB.title: "Superheater"
+	quest.5F7CD9ABDB9CF699.quest_desc: ["&e[Armor]&r Stand still and you grow scales that soak up the next hits.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot."]
+	quest.5F7CD9ABDB9CF699.title: "Shifting Scales"
+	quest.5FC1B7821E71A1E6.quest_desc: ["A sword made for one job. The more armor your enemy wears, the harder &bTyrfing&r hits. Transmute it from a &bLead Sword&r."]
+	quest.5FC1B7821E71A1E6.title: "Tyrfing"
+	quest.600E1710400BD547.quest_desc: ["Ember isn't spread evenly. Hold an &bAtmospheric Gauge&r and walk around to see how much there is where you're standing. The more there is, the better the spot for a bore."]
+	quest.600E1710400BD547.title: "Reading the Ground"
+	quest.606B07DBD926E3BA.quest_desc: ["&e[Tools and armor]&r On tools it breaks nearby blocks as well. On weapons it makes hits explode. On armor it blows attackers back.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.606B07DBD926E3BA.title: "Blasting Core"
+	quest.608CB2F0C06600A1.quest_desc: ["Place a tool, weapon or piece of armor on the &bDawnstone Anvil&r, put an &bAncient Motive Core&r on it and hammer them together.\\n\\nThat item now builds up &6Heat&r whenever you use it.\\n\\nIt can no longer be broken down by accident, either."]
+	quest.608CB2F0C06600A1.title: "Give It a Heart"
+	quest.639CD55F1B5F3D64.quest_desc: ["Mix equal parts &emolten copper&r and &emolten gold&r and you get &6Dawnstone&r, metal with Ember in its bones. Stamp it into ingots.\\n\\nEverything opens up from here:\\n\\n&eUp&r - better power and weapons\\n&eDown&r - transmutation\\n&eRight&r - augments for your gear"]
+	quest.639CD55F1B5F3D64.title: "&6Dawnstone"
+	quest.63B61BCA8D14E03F.quest_desc: ["&bItem Pipes&r are lead and &bFluid Pipes&r are iron. They push into anything they touch, but to pull something out you need an &bExtractor&r with a redstone signal.\\n\\nIf a pipe starts to smoke, it's clogged. Right-click it with a stick."]
+	quest.63B61BCA8D14E03F.title: "Pipes"
+	quest.6C0C70E034BEC0D7.quest_desc: ["The &bHearth Coil&r is a large hot plate. Give it Ember and it smelts whatever lies on top, faster and faster as it heats up. Take the results out from the bottom."]
+	quest.6C0C70E034BEC0D7.title: "Hearth Coil"
+	quest.6CABEC47EC21AAEC.quest_desc: ["The refinery drinks a lot of water, and a &bMechanical Pump&r keeps it coming. It's slow on Ember alone, so build a few."]
+	quest.6CABEC47EC21AAEC.title: "Mechanical Pump"
+	quest.6E1F5707146291B4.quest_desc: ["&e[Tools]&r Right-click a block to light up others of the same kind nearby. Very good for finding ore.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot. It only works while you have Ember in your inventory."]
+	quest.6E1F5707146291B4.title: "Resonating Bell"
+	quest.6EC1E18285CB1E21.quest_desc: ["Wear these in your curio slots.\\n\\n&bEmber Ring, Belt and Amulet&r - your Ember gear uses less, and they stack\\n&bMantle Bulb&r - carries a little Ember without taking up inventory space"]
+	quest.6EC1E18285CB1E21.title: "Ember Jewelry"
+	quest.70779CCEF8A5CE1A.quest_desc: ["These run on Ember and &enever break&r. They set enemies on fire too.\\n\\n&bClockwork Pickaxe&r - pickaxe and shovel in one\\n&bClockwork Axe&r - a powerful axe\\n&bGrandhammer&r - hits very hard, but destroys blocks without dropping them"]
+	quest.70779CCEF8A5CE1A.title: "Clockwork Tools"
+	quest.71442684FDE2C216.quest_desc: ["The &bCopper Cell&r stores Ember for later. Fill it with a Receptor, empty it with an Emitter. It keeps its charge if you break it and move it."]
+	quest.71442684FDE2C216.title: "Copper Cell"
+	quest.71C7F99E246240DE.quest_desc: ["When an item's Heat bar is full, open the hatch of the &bInferno Forge&r and drop the item in with some Ember crystals. More crystals mean a better chance.\\n\\nIf it works, the item goes up a level and gains an &eaugment slot&r. Fill the slots with anything from the list on the right.\\n\\nIt takes a &cWildfire Core&r to build, so head down the transmutation branch first."]
+	quest.71C7F99E246240DE.title: "&cInferno Forge"
+	quest.75C2159FDD735183.quest_desc: ["&e[Tools and boots]&r Right-click to wind up. Tools mine faster and attack by themselves while you hold the button. On boots you jump higher and land softly, as long as you're holding a wound-up tool.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot."]
+	quest.75C2159FDD735183.title: "Winding Gears"
+	quest.75F9992D30ED6FF4.quest_desc: ["Strange stone constructs wander the Overworld. &bAncient Golems&r hit hard and shoot beams of heat, so come prepared.\\n\\nEach one drops &bArchaic Bricks&r and an &bAncient Motive Core&r. Keep at least one brick, because you'll need it to make more later."]
+	quest.75F9992D30ED6FF4.title: "Ancient Golems"
+	quest.77146299A0F7BB6B.quest_desc: ["Your bore brings up &6Ember Shards&r, &6Ember Crystals&r and some &6Ember Grit&r. The first two hold real power. Six shards make a crystal, and you can split it back again."]
+	quest.77146299A0F7BB6B.title: "Frozen Fire"
+	quest.783B51CB3EB2506D.quest_desc: ["Ember tools and weapons need Ember on you.\\n\\n&bMantle Jar&r - works from anywhere in your inventory\\n&bMantle Cartridge&r - holds more, but has to be in your hand"]
+	quest.783B51CB3EB2506D.title: "Ember to Go"
+	quest.7A126ED0D216828D.quest_desc: ["The &bEmber Bore&r digs into the bottom of the world and brings up Ember. Place it so that its blades &etouch bedrock&r. The floor of the Nether works too.\\n\\nFeed it furnace fuel with a hopper, and use another hopper or pipe to take out what it finds."]
+	quest.7A126ED0D216828D.title: "&6Ember Bore"
+	quest.7A3E85F02C22F5F6.quest_desc: ["The &bPlate Stamp&r makes plates with no hammering. The &bFlat Stamp&r crushes: crystals into shards, shards into grit, blaze rods into powder."]
+	quest.7A3E85F02C22F5F6.title: "More Stamps"
+	quest.7AF7D09F3888F044.quest_desc: ["The &bExchange Tablet&r holds the item you want to change. Around it go &bAlchemy Pedestals&r, one for each ingredient.\\n\\nEvery pedestal takes an &eingredient on top&r and an &easpectus at the bottom&r."]
+	quest.7AF7D09F3888F044.title: "Exchange Tablet"
+	quest.7B3BD514C8C2E019.quest_desc: ["A &bBeam Splitter&r shares incoming Ember between two outputs. Link each of its larger ports to a different target."]
+	quest.7B3BD514C8C2E019.title: "Beam Splitter"
+	quest.7E28BB99B3DD83E7.quest_desc: ["Combine an &bAncient Motive Core&r with &bArchaic Bricks&r to make the &bAncient Codex&r. It explains every machine in the mod, and more sections open as you work through it."]
+	quest.7E28BB99B3DD83E7.title: "The Ancient Codex"
+	quest.7EDA2AECE15EA2C1.quest_desc: ["&e[Ember weapons]&r Turns your shot into a spread, like a shotgun. Works on the &bBlazing Ray&r, the &bCinder Staff&r and anything with a &bCaster Orb&r.\\n\\nAttach it at the &bDawnstone Anvil&r to anything with a free augment slot."]
+	quest.7EDA2AECE15EA2C1.title: "Diffraction Barrel"
+	task.25E1646C9A367F71.title: "Any Hearth Coil Upgrade"
+	task.39A0F42D4C17532D.title: "Any Crystal Seed"
+	task.3CC81A5AB5B04311.title: "Any Ashen Armor"
+	task.57119C2513CC19D8.title: "Attach a Motive Core to your gear"
+	task.61F3F0033C67C1A6.title: "Any Ember Jewelry"
+	task.63761914008D2CC5.title: "Any Clockwork Tool"
+	task.6FE89D15712FF9AF.title: "Any Portable Ember Container"
+	task.79526C38FCAE8C2C.title: "Feel the heat"
+}
