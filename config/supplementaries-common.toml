@@ -498,7 +498,7 @@
 	feather_block = true
 	statue = true
 	doormat = true
-	flint_block = true
+	flint_block = false
 	fine_wood = true
 	candle_holder = true
 	fire_pit = true
@@ -772,7 +772,7 @@
 		[tweaks.map_tweaks.random_adventurer_maps]
 			#Cartographers will sell 'adventurer maps' that will lead to a random vanilla structure (choosen from a thought out preset list).
 			#Best kept disabled if you are adding custom adventurer maps with datapack (check the wiki for more)
-			enabled = true
+			enabled = false
 			#Maximum number of structure types from the tag that road signs will attempt to look for every time. Decrease to speed up search at the cost of making them not point to the nearest structure out of all. Also if made too low and in cases it were to pick a structure that only spawns very rarely, this would actually slow down the search
 			# Default: 100
 			# Range: 1 ~ 1000
@@ -846,7 +846,7 @@
 		#If true, pistons can push blocks that have a block entity (e.g. chests, furnaces). Blocks whose push reaction is BLOCK are still immovable regardless of this setting.
 		#Quark takes priority here: while its 'pistons move tile entities' module is enabled this option does nothing and Quark handles piston moves instead, since the two implementations would otherwise both rebuild the moved block entity and wipe its contents. Turn that module off to use this one, which supports more cases (pulleys, cauldron filling, cooperative pistons).
 		#Pulleys and ropes follow whichever implementation is active, so turning both off stops them from moving block entities too.
-		push_block_entities = true
+		push_block_entities = false
 		#If true, adjacent pistons facing the same direction can pool their 12-block push budget to move structures larger than a single piston could handle alone (e.g. two side-by-side pistons pushing a 24-block slime contraption). Only triggers when a single piston's vanilla resolve would fail.
 		cooperative_pistons = true
 		#If true, pushing an empty cauldron into a water or lava source (with a piston or a pulley) fills it with that fluid, instead of leaving it empty. Also tops up cauldrons being moved.
